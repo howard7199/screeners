@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T06:02:24",
+  "updated_at": "2026-11-30T22:09:26",
   "daily": {
-    "temperature": 49.62,
+    "temperature": 49.59,
     "label": "中性",
     "components": {
       "army_alignment": {
@@ -20,9 +20,9 @@
         "detail": "柱狀圖為正 172/501"
       },
       "vix_inverse": {
-        "value": 51.67,
+        "value": 51.52,
         "weight": 15,
-        "detail": "VIX 23.81"
+        "detail": "VIX 23.85"
       },
       "turtle_net": {
         "value": 52.0,
@@ -37,7 +37,7 @@
     }
   },
   "1h": {
-    "temperature": 60.82,
+    "temperature": 60.8,
     "label": "偏熱",
     "components": {
       "army_alignment": {
@@ -56,9 +56,9 @@
         "detail": "柱狀圖為正 430/507"
       },
       "vix_inverse": {
-        "value": 51.67,
+        "value": 51.52,
         "weight": 15,
-        "detail": "VIX 23.81"
+        "detail": "VIX 23.85"
       },
       "turtle_net": {
         "value": 53.94,
@@ -73,8 +73,8 @@
     }
   },
   "market_data": {
-    "vix_value": 23.809999465942383,
-    "vix_change_pct": -11.156715881481908,
+    "vix_value": 23.850000381469727,
+    "vix_change_pct": 0.1680004889733858,
     "pc_ratio": 0.8
   }
 }
