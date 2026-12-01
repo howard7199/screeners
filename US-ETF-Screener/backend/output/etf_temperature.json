@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-02T05:06:42",
+  "updated_at": "2026-12-02T06:12:01",
   "daily": {
-    "temperature": 54.93,
+    "temperature": 54.85,
     "label": "中性",
     "components": {
       "above_ma": {
-        "value": 42.81,
+        "value": 43.04,
         "weight": 25,
-        "detail": ">20: 2177 | >60: 1470 | >240: 2234"
+        "detail": ">20: 2188 | >60: 1483 | >240: 2238"
       },
       "macd_positive": {
-        "value": 60.91,
+        "value": 60.23,
         "weight": 20,
-        "detail": "MACD+ 2789/4579"
+        "detail": "MACD+ 2756/4576"
       },
       "turtle_net": {
-        "value": 48.66,
+        "value": 48.65,
         "weight": 15,
-        "detail": "突破 47 | 破低 170"
+        "detail": "突破 51 | 破低 175"
       },
       "vix_inverse": {
         "value": 65.0,
@@ -32,23 +32,23 @@
     }
   },
   "1h": {
-    "temperature": 58.87,
+    "temperature": 58.59,
     "label": "中性",
     "components": {
       "above_ma": {
-        "value": 51.55,
+        "value": 51.64,
         "weight": 25,
-        "detail": ">20: 3375 | >60: 3048 | >240: 1089"
+        "detail": ">20: 3356 | >60: 3061 | >240: 1104"
       },
       "macd_positive": {
-        "value": 65.53,
+        "value": 65.19,
         "weight": 20,
-        "detail": "MACD+ 3183/4857"
+        "detail": "MACD+ 3165/4855"
       },
       "turtle_net": {
-        "value": 54.14,
+        "value": 52.61,
         "weight": 15,
-        "detail": "突破 556 | 破低 154"
+        "detail": "突破 444 | 破低 191"
       },
       "vix_inverse": {
         "value": 65.0,
