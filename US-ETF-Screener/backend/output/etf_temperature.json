@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-01T23:07:00",
+  "updated_at": "2026-12-02T00:06:57",
   "daily": {
-    "temperature": 50.68,
+    "temperature": 54.56,
     "label": "中性",
     "components": {
       "above_ma": {
-        "value": 40.14,
+        "value": 41.12,
         "weight": 25,
-        "detail": ">20: 1823 | >60: 1508 | >240: 2183"
+        "detail": ">20: 1981 | >60: 1482 | >240: 2185"
       },
       "macd_positive": {
-        "value": 61.26,
+        "value": 60.91,
         "weight": 20,
-        "detail": "MACD+ 2805/4579"
+        "detail": "MACD+ 2789/4579"
       },
       "turtle_net": {
-        "value": 49.3,
+        "value": 49.01,
         "weight": 15,
-        "detail": "突破 23 | 破低 87"
+        "detail": "突破 30 | 破低 121"
       },
       "vix_inverse": {
         "value": 65.0,
@@ -25,30 +25,30 @@
         "detail": "VIX 20.0"
       },
       "pc_ratio_inverse": {
-        "value": 40.0,
+        "value": 58.75,
         "weight": 20,
-        "detail": "買賣權比率 1.0"
+        "detail": "買賣權比率 0.85"
       }
     }
   },
   "1h": {
-    "temperature": 57.6,
-    "label": "中性",
+    "temperature": 60.85,
+    "label": "偏熱",
     "components": {
       "above_ma": {
-        "value": 52.23,
+        "value": 51.66,
         "weight": 25,
-        "detail": ">20: 3532 | >60: 2984 | >240: 1086"
+        "detail": ">20: 3504 | >60: 2950 | >240: 1067"
       },
       "macd_positive": {
-        "value": 73.68,
+        "value": 72.29,
         "weight": 20,
-        "detail": "MACD+ 3575/4852"
+        "detail": "MACD+ 3508/4853"
       },
       "turtle_net": {
-        "value": 58.69,
+        "value": 58.18,
         "weight": 15,
-        "detail": "突破 1369 | 破低 526"
+        "detail": "突破 1040 | 破低 246"
       },
       "vix_inverse": {
         "value": 65.0,
@@ -56,9 +56,9 @@
         "detail": "VIX 20.0"
       },
       "pc_ratio_inverse": {
-        "value": 40.0,
+        "value": 58.75,
         "weight": 20,
-        "detail": "買賣權比率 1.0"
+        "detail": "買賣權比率 0.85"
       }
     }
   }
