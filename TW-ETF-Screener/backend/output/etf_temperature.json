@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T15:42:31",
+  "updated_at": "2026-12-03T15:41:53",
   "daily": {
-    "temperature": 62.45,
+    "temperature": 63.98,
     "label": "偏熱",
     "components": {
       "premium_distribution": {
@@ -10,14 +10,14 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 47.36,
+        "value": 52.86,
         "weight": 20,
-        "detail": "站上前鋒 129 / 中軍 134 / 後衛 176"
+        "detail": "站上前鋒 161 / 中軍 140 / 後衛 189"
       },
       "institutional_net": {
         "value": 100,
         "weight": 20,
-        "detail": "法人淨買超 1,181,623,386 股"
+        "detail": "法人淨買超 367,927,030 股"
       },
       "yield_percentile_inverse": {
         "value": 70.49,
@@ -25,19 +25,19 @@
         "detail": "平均殖利率位階 29.5"
       },
       "macd_positive": {
-        "value": 49.19,
+        "value": 53.07,
         "weight": 10,
-        "detail": "MACD正向 152/309"
+        "detail": "MACD正向 164/309"
       },
       "turtle_net": {
-        "value": 49.84,
+        "value": 50.32,
         "weight": 10,
-        "detail": "突破 5 / 破低 6"
+        "detail": "突破 6 / 破低 4"
       }
     }
   },
   "1h": {
-    "temperature": 61.44,
+    "temperature": 64.23,
     "label": "偏熱",
     "components": {
       "premium_distribution": {
@@ -46,14 +46,14 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 48.19,
+        "value": 52.94,
         "weight": 20,
-        "detail": "站上前鋒 177 / 中軍 190 / 後衛 100"
+        "detail": "站上前鋒 195 / 中軍 209 / 後衛 109"
       },
       "institutional_net": {
         "value": 100,
         "weight": 20,
-        "detail": "法人淨買超 1,181,623,386 股"
+        "detail": "法人淨買超 367,927,030 股"
       },
       "yield_percentile_inverse": {
         "value": 70.49,
@@ -61,14 +61,14 @@
         "detail": "平均殖利率位階 29.5"
       },
       "macd_positive": {
-        "value": 37.77,
+        "value": 54.49,
         "weight": 10,
-        "detail": "MACD正向 122/323"
+        "detail": "MACD正向 176/323"
       },
       "turtle_net": {
-        "value": 49.54,
+        "value": 51.24,
         "weight": 10,
-        "detail": "突破 6 / 破低 9"
+        "detail": "突破 11 / 破低 3"
       }
     }
   }
