@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-04T05:08:46",
+  "updated_at": "2026-12-04T06:02:16",
   "daily": {
-    "temperature": 55.25,
+    "temperature": 55.26,
     "label": "中性",
     "components": {
       "army_alignment": {
-        "value": 38.92,
+        "value": 38.8,
         "weight": 25,
-        "detail": "多方 195 · 糾結 217 · 空方 89"
+        "detail": "多方 194 · 糾結 217 · 空方 89"
       },
       "above_ma": {
-        "value": 63.07,
+        "value": 62.93,
         "weight": 25,
-        "detail": "前鋒 307 · 中軍 323 · 後衛 318"
+        "detail": "前鋒 307 · 中軍 322 · 後衛 315"
       },
       "macd_positive": {
-        "value": 52.1,
+        "value": 52.2,
         "weight": 15,
-        "detail": "柱狀圖為正 261/501"
+        "detail": "柱狀圖為正 261/500"
       },
       "vix_inverse": {
-        "value": 68.45,
+        "value": 68.85,
         "weight": 15,
-        "detail": "VIX 18.62"
+        "detail": "VIX 18.46"
       },
       "turtle_net": {
         "value": 51.7,
@@ -37,7 +37,7 @@
     }
   },
   "1h": {
-    "temperature": 51.1,
+    "temperature": 51.16,
     "label": "中性",
     "components": {
       "army_alignment": {
@@ -46,9 +46,9 @@
         "detail": "多方 163 · 糾結 280 · 空方 64"
       },
       "above_ma": {
-        "value": 62.85,
+        "value": 62.79,
         "weight": 25,
-        "detail": "前鋒 294 · 中軍 355 · 後衛 307"
+        "detail": "前鋒 292 · 中軍 355 · 後衛 308"
       },
       "macd_positive": {
         "value": 35.5,
@@ -56,14 +56,14 @@
         "detail": "柱狀圖為正 180/507"
       },
       "vix_inverse": {
-        "value": 68.45,
+        "value": 68.85,
         "weight": 15,
-        "detail": "VIX 18.62"
+        "detail": "VIX 18.46"
       },
       "turtle_net": {
-        "value": 52.56,
+        "value": 52.76,
         "weight": 10,
-        "detail": "突破 30 · 破低 4"
+        "detail": "突破 31 · 破低 3"
       },
       "pc_ratio_inverse": {
         "value": 65.0,
@@ -73,8 +73,8 @@
     }
   },
   "market_data": {
-    "vix_value": 18.6200008392334,
-    "vix_change_pct": 1.3057763298438951,
+    "vix_value": 18.459999084472656,
+    "vix_change_pct": 0.4352553175128547,
     "pc_ratio": 0.8
   }
 }
