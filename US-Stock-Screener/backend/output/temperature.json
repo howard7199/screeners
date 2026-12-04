@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-04T22:09:06",
+  "updated_at": "2026-12-04T23:09:12",
   "daily": {
-    "temperature": 55.03,
+    "temperature": 56.33,
     "label": "中性",
     "components": {
       "army_alignment": {
-        "value": 38.8,
+        "value": 40.0,
         "weight": 25,
-        "detail": "多方 194 · 糾結 217 · 空方 89"
+        "detail": "多方 200 · 糾結 210 · 空方 90"
       },
       "above_ma": {
-        "value": 62.93,
+        "value": 65.53,
         "weight": 25,
-        "detail": "前鋒 307 · 中軍 322 · 後衛 315"
+        "detail": "前鋒 335 · 中軍 330 · 後衛 318"
       },
       "macd_positive": {
-        "value": 52.2,
+        "value": 57.0,
         "weight": 15,
-        "detail": "柱狀圖為正 261/500"
+        "detail": "柱狀圖為正 285/500"
       },
       "vix_inverse": {
-        "value": 67.3,
+        "value": 62.97,
         "weight": 15,
-        "detail": "VIX 19.08"
+        "detail": "VIX 20.58"
       },
       "turtle_net": {
-        "value": 51.7,
+        "value": 54.5,
         "weight": 10,
-        "detail": "突破 30 · 破低 13"
+        "detail": "突破 48 · 破低 3"
       },
       "pc_ratio_inverse": {
         "value": 65.0,
@@ -37,33 +37,33 @@
     }
   },
   "1h": {
-    "temperature": 50.89,
+    "temperature": 54.39,
     "label": "中性",
     "components": {
       "army_alignment": {
         "value": 32.15,
         "weight": 25,
-        "detail": "多方 163 · 糾結 280 · 空方 64"
+        "detail": "多方 163 · 糾結 277 · 空方 67"
       },
       "above_ma": {
-        "value": 62.79,
+        "value": 68.11,
         "weight": 25,
-        "detail": "前鋒 292 · 中軍 355 · 後衛 308"
+        "detail": "前鋒 317 · 中軍 402 · 後衛 317"
       },
       "macd_positive": {
-        "value": 35.31,
+        "value": 48.72,
         "weight": 15,
-        "detail": "柱狀圖為正 179/507"
+        "detail": "柱狀圖為正 247/507"
       },
       "vix_inverse": {
-        "value": 67.3,
+        "value": 62.97,
         "weight": 15,
-        "detail": "VIX 19.08"
+        "detail": "VIX 20.58"
       },
       "turtle_net": {
-        "value": 52.66,
+        "value": 60.75,
         "weight": 10,
-        "detail": "突破 31 · 破低 4"
+        "detail": "突破 162 · 破低 53"
       },
       "pc_ratio_inverse": {
         "value": 65.0,
@@ -73,8 +73,8 @@
     }
   },
   "market_data": {
-    "vix_value": 19.079999923706055,
-    "vix_change_pct": 3.3586179305658934,
+    "vix_value": 20.579999923706055,
+    "vix_change_pct": 11.484295473322122,
     "pc_ratio": 0.8
   }
 }
