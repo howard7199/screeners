@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:06:56",
+  "updated_at": "2026-12-05T23:06:43",
   "daily": {
     "temperature": 53.29,
     "label": "中性",
@@ -38,7 +38,7 @@
       "above_ma": {
         "value": 40.96,
         "weight": 25,
-        "detail": ">20: 2038 | >60: 2763 | >240: 1201"
+        "detail": ">20: 2038 | >60: 2762 | >240: 1201"
       },
       "macd_positive": {
         "value": 38.68,
