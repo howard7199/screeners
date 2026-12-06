@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T05:08:48",
+  "updated_at": "2026-12-07T06:02:17",
   "daily": {
-    "temperature": 54.8,
+    "temperature": 54.97,
     "label": "中性",
     "components": {
       "army_alignment": {
@@ -10,14 +10,14 @@
         "detail": "多方 199 · 糾結 210 · 空方 90"
       },
       "above_ma": {
-        "value": 63.66,
+        "value": 63.86,
         "weight": 25,
-        "detail": "前鋒 320 · 中軍 319 · 後衛 314"
+        "detail": "前鋒 321 · 中軍 321 · 後衛 314"
       },
       "macd_positive": {
-        "value": 55.51,
+        "value": 56.31,
         "weight": 15,
-        "detail": "柱狀圖為正 277/499"
+        "detail": "柱狀圖為正 281/499"
       },
       "vix_inverse": {
         "value": 59.15,
