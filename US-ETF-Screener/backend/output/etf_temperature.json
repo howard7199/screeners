@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-06T05:06:41",
+  "updated_at": "2026-12-07T06:12:08",
   "daily": {
-    "temperature": 53.29,
+    "temperature": 53.33,
     "label": "中性",
     "components": {
       "above_ma": {
-        "value": 42.25,
+        "value": 42.32,
         "weight": 25,
-        "detail": ">20: 2056 | >60: 1647 | >240: 2107"
+        "detail": ">20: 2066 | >60: 1647 | >240: 2108"
       },
       "macd_positive": {
-        "value": 71.66,
+        "value": 71.78,
         "weight": 20,
-        "detail": "MACD+ 3285/4584"
+        "detail": "MACD+ 3291/4585"
       },
       "turtle_net": {
         "value": 49.32,
@@ -32,18 +32,18 @@
     }
   },
   "1h": {
-    "temperature": 46.3,
+    "temperature": 46.29,
     "label": "中性",
     "components": {
       "above_ma": {
-        "value": 40.96,
+        "value": 40.93,
         "weight": 25,
-        "detail": ">20: 2038 | >60: 2763 | >240: 1201"
+        "detail": ">20: 2038 | >60: 2763 | >240: 1196"
       },
       "macd_positive": {
-        "value": 38.7,
+        "value": 38.68,
         "weight": 20,
-        "detail": "MACD+ 1890/4884"
+        "detail": "MACD+ 1889/4884"
       },
       "turtle_net": {
         "value": 48.82,
