@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:12:08",
+  "updated_at": "2026-12-07T22:06:55",
   "daily": {
     "temperature": 53.33,
     "label": "中性",
@@ -46,9 +46,9 @@
         "detail": "MACD+ 1889/4884"
       },
       "turtle_net": {
-        "value": 48.82,
+        "value": 48.83,
         "weight": 15,
-        "detail": "突破 71 | 破低 186"
+        "detail": "突破 72 | 破低 186"
       },
       "vix_inverse": {
         "value": 65.0,
