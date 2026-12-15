@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-15T23:07:03",
+  "updated_at": "2026-12-16T00:07:15",
   "daily": {
-    "temperature": 40.72,
-    "label": "中性",
+    "temperature": 36.06,
+    "label": "偏冷",
     "components": {
       "above_ma": {
-        "value": 24.15,
+        "value": 23.2,
         "weight": 25,
-        "detail": ">20: 1035 | >60: 1062 | >240: 1236"
+        "detail": ">20: 1001 | >60: 1028 | >240: 1173"
       },
       "macd_positive": {
-        "value": 34.07,
+        "value": 33.04,
         "weight": 20,
-        "detail": "MACD+ 1567/4600"
+        "detail": "MACD+ 1520/4600"
       },
       "turtle_net": {
-        "value": 45.8,
+        "value": 42.67,
         "weight": 15,
-        "detail": "突破 72 | 破低 458"
+        "detail": "突破 68 | 破低 742"
       },
       "vix_inverse": {
         "value": 65.0,
@@ -25,30 +25,30 @@
         "detail": "VIX 20.0"
       },
       "pc_ratio_inverse": {
-        "value": 40.0,
+        "value": 21.25,
         "weight": 20,
-        "detail": "買賣權比率 1.0"
+        "detail": "買賣權比率 1.15"
       }
     }
   },
   "1h": {
-    "temperature": 37.34,
+    "temperature": 32.28,
     "label": "偏冷",
     "components": {
       "above_ma": {
-        "value": 18.92,
+        "value": 18.04,
         "weight": 25,
-        "detail": ">20: 1060 | >60: 938 | >240: 807"
+        "detail": ">20: 968 | >60: 912 | >240: 795"
       },
       "macd_positive": {
-        "value": 28.91,
+        "value": 25.31,
         "weight": 20,
-        "detail": "MACD+ 1429/4943"
+        "detail": "MACD+ 1251/4943"
       },
       "turtle_net": {
-        "value": 38.86,
+        "value": 36.39,
         "weight": 15,
-        "detail": "突破 128 | 破低 1229"
+        "detail": "突破 68 | 破低 1413"
       },
       "vix_inverse": {
         "value": 65.0,
@@ -56,9 +56,9 @@
         "detail": "VIX 20.0"
       },
       "pc_ratio_inverse": {
-        "value": 40.0,
+        "value": 21.25,
         "weight": 20,
-        "detail": "買賣權比率 1.0"
+        "detail": "買賣權比率 1.15"
       }
     }
   }
