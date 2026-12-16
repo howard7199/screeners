@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T15:41:49",
+  "updated_at": "2026-12-16T15:42:22",
   "daily": {
-    "temperature": 43.49,
+    "temperature": 42.62,
     "label": "中性",
     "components": {
       "premium_distribution": {
@@ -10,34 +10,34 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 45.05,
+        "value": 43.88,
         "weight": 20,
-        "detail": "站上前鋒 142 / 中軍 132 / 後衛 149"
+        "detail": "站上前鋒 144 / 中軍 131 / 後衛 137"
       },
       "institutional_net": {
         "value": 0,
         "weight": 20,
-        "detail": "法人淨買超 -928,922,407 股"
+        "detail": "法人淨買超 -878,184,449 股"
       },
       "yield_percentile_inverse": {
-        "value": 70.9,
+        "value": 71.16,
         "weight": 15,
-        "detail": "平均殖利率位階 29.1"
+        "detail": "平均殖利率位階 28.8"
       },
       "macd_positive": {
-        "value": 56.87,
+        "value": 59.74,
         "weight": 10,
-        "detail": "MACD正向 178/313"
+        "detail": "MACD正向 187/313"
       },
       "turtle_net": {
-        "value": 56.55,
+        "value": 46.96,
         "weight": 10,
-        "detail": "突破 61 / 破低 20"
+        "detail": "突破 14 / 破低 33"
       }
     }
   },
   "1h": {
-    "temperature": 40.57,
+    "temperature": 42.4,
     "label": "中性",
     "components": {
       "premium_distribution": {
@@ -46,29 +46,29 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 38.51,
+        "value": 42.86,
         "weight": 20,
-        "detail": "站上前鋒 129 / 中軍 129 / 後衛 114"
+        "detail": "站上前鋒 190 / 中軍 114 / 後衛 110"
       },
       "institutional_net": {
         "value": 0,
         "weight": 20,
-        "detail": "法人淨買超 -928,922,407 股"
+        "detail": "法人淨買超 -878,184,449 股"
       },
       "yield_percentile_inverse": {
-        "value": 70.9,
+        "value": 71.16,
         "weight": 15,
-        "detail": "平均殖利率位階 29.1"
+        "detail": "平均殖利率位階 28.8"
       },
       "macd_positive": {
-        "value": 45.34,
+        "value": 55.9,
         "weight": 10,
-        "detail": "MACD正向 146/322"
+        "detail": "MACD正向 180/322"
       },
       "turtle_net": {
-        "value": 52.02,
+        "value": 50.62,
         "weight": 10,
-        "detail": "突破 23 / 破低 10"
+        "detail": "突破 6 / 破低 2"
       }
     }
   }
