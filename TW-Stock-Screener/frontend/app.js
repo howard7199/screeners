@@ -28,6 +28,7 @@ const appState = {
     page: 1,
     pageSize: 50
 };
+window.appState = appState;
 
 // Utilities
 function debounce(fn, delay) {
@@ -193,6 +194,7 @@ function applyFilters() {
     
     if (!appState.screenerData?.stocks) return;
     if (window.updateWilliamsCounts) window.updateWilliamsCounts(appState.screenerData.stocks, tfKey);
+    if (window.updateRsLeaderCounts) window.updateRsLeaderCounts(appState.screenerData.stocks);
     
     appState.filteredData = appState.screenerData.stocks.filter(s => {
         if (!s) return false;
@@ -211,6 +213,9 @@ function applyFilters() {
         if (window.rsiPass && !window.rsiPass(s.__rsi)) return false;
         s.__lw_rank = window.williamsRank ? window.williamsRank(tech.williams) : 0;
         if (window.williamsPass && !window.williamsPass(tech.williams)) return false;
+        const rsDaily = s.technical_daily?.rs_leader;
+        s.__rs_rank = window.rsLeaderRank ? window.rsLeaderRank(rsDaily) : 0;
+        if (window.rsLeaderPass && !window.rsLeaderPass(rsDaily)) return false;
         if (f.army !== 'All' && tech.army?.alignment !== f.army) return false;
         if (f.macd !== 'All' && tech.macd?.status !== f.macd) return false;
         if (f.turtle !== 'All' && tech.turtle?.status !== f.turtle) return false;
@@ -280,11 +285,12 @@ function renderTable() {
             <td>${tech.macd?.status || (tech.macd?.positive ? '柱狀圖為正' : '柱狀圖為負')}</td>
             <td class="num">${tech.rsi?.value != null ? Number(tech.rsi.value).toFixed(1) : '--'}</td>
             <td>${window.renderWilliamsBadge ? window.renderWilliamsBadge(tech.williams) : '--'}</td>
+            <td>${window.renderRsLeaderBadge ? window.renderRsLeaderBadge(s.technical_daily?.rs_leader) : '--'}</td>
         `;
         
         const trDetail = document.createElement('tr');
         trDetail.className = 'detail-row';
-        const cols = 15; // updated column count
+        const cols = 16; // updated column count
         
         const momStr = s.revenue?.mom_pct != null ? `${s.revenue.mom_pct > 0 ? '+' : ''}${s.revenue.mom_pct}%` : '--';
         const momClass = s.revenue?.mom_pct > 0 ? 'pos' : (s.revenue?.mom_pct < 0 ? 'neg' : 'neu');
@@ -316,6 +322,7 @@ function renderTable() {
                         <div class="detail-item"><span class="lbl">MACD Hist</span><span class="val">${formatNum(tech.macd?.histogram)}</span></div>
                     </div>
                     ${window.renderWilliamsDetail ? window.renderWilliamsDetail(tech.williams) : ''}
+                    ${window.renderRsLeaderDetail ? window.renderRsLeaderDetail(s.technical_daily?.rs_leader) : ''}
                     <div class="detail-group">
                         <h4>回測表現 (${appState.filters.timeframe === 'daily' ? '日線' : '1H'} 三軍陣列)</h4>
                         ${s[btKey]?.army ? `
@@ -558,6 +565,17 @@ function setupEventListeners() {
     
     // Quick Filters
     const qfSetup = [
+        ['qf-rs-leader', () => {
+            resetFilters();
+            appState.filters.timeframe = 'daily';
+            const selTf = document.getElementById('filter-timeframe');
+            if (selTf) selTf.value = 'daily';
+            const bDaily = document.getElementById('temp-tf-daily');
+            const bHourly = document.getElementById('temp-tf-hourly');
+            if (bDaily && bHourly) { bDaily.classList.add('active'); bHourly.classList.remove('active'); }
+            if (window.setRsLeaderMode) window.setRsLeaderMode('any');
+            appState.sort = { column: '__rs_rank', direction: 'desc' };
+        }],
         ['qf-momentum', () => { resetFilters(); appState.filters.momentum = 80; }],
         ['qf-value', () => { resetFilters(); appState.filters.valuation = 70; }],
         ['qf-growth', () => { resetFilters(); appState.filters.quality = 70; appState.filters.growth = 70; }],
