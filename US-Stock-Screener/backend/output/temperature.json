@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T06:02:16",
+  "updated_at": "2026-12-18T22:09:17",
   "daily": {
-    "temperature": 44.5,
+    "temperature": 44.36,
     "label": "中性",
     "components": {
       "army_alignment": {
@@ -20,9 +20,9 @@
         "detail": "柱狀圖為正 127/503"
       },
       "vix_inverse": {
-        "value": 63.67,
+        "value": 62.69,
         "weight": 15,
-        "detail": "VIX 20.38"
+        "detail": "VIX 20.66"
       },
       "turtle_net": {
         "value": 51.99,
@@ -37,18 +37,18 @@
     }
   },
   "1h": {
-    "temperature": 49.07,
+    "temperature": 48.89,
     "label": "中性",
     "components": {
       "army_alignment": {
         "value": 8.84,
         "weight": 25,
-        "detail": "多方 45 · 糾結 158 · 空方 306"
+        "detail": "多方 45 · 糾結 159 · 空方 305"
       },
       "above_ma": {
-        "value": 47.48,
+        "value": 47.41,
         "weight": 25,
-        "detail": "前鋒 394 · 中軍 175 · 後衛 156"
+        "detail": "前鋒 393 · 中軍 175 · 後衛 156"
       },
       "macd_positive": {
         "value": 90.18,
@@ -56,14 +56,14 @@
         "detail": "柱狀圖為正 459/509"
       },
       "vix_inverse": {
-        "value": 63.67,
+        "value": 62.69,
         "weight": 15,
-        "detail": "VIX 20.38"
+        "detail": "VIX 20.66"
       },
       "turtle_net": {
-        "value": 54.13,
+        "value": 53.93,
         "weight": 10,
-        "detail": "突破 43 · 破低 1"
+        "detail": "突破 41 · 破低 1"
       },
       "pc_ratio_inverse": {
         "value": 65.0,
@@ -73,8 +73,8 @@
     }
   },
   "market_data": {
-    "vix_value": 20.3799991607666,
-    "vix_change_pct": -14.261679561263282,
+    "vix_value": 20.65999984741211,
+    "vix_change_pct": 1.3738994022361652,
     "pc_ratio": 0.8
   }
 }
