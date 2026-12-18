@@ -98,6 +98,7 @@
                     <div class="section-header">
                         <h2>篩選條件</h2>
                         <div class="quick-filters">
+                            <button class="btn btn-primary" id="qf-rs-leader" style="background:linear-gradient(135deg,#dc2626,#7c3aed);border-color:#a855f7;font-weight:700;">⚡ 抗跌領漲三態</button>
                             <button class="btn btn-primary" id="qf-momentum">動能強勢</button>
                             <button class="btn btn-primary" id="qf-value">價值低估</button>
                             <button class="btn btn-primary" id="qf-growth">高品質成長</button>
@@ -210,6 +211,7 @@
                                 <th>MACD</th>
                                 <th class="sortable" data-sort="__rsi">RSI</th>
                                 <th class="sortable" data-sort="__lw_rank">威廉斯</th>
+                                <th class="sortable" data-sort="__rs_rank">領漲三態</th>
                             </tr>
                         </thead>
                         <tbody id="table-body">
@@ -244,6 +246,7 @@
     <script src="themes.js?v=20261120"></script>
     <script src="rsi_filter.js?v=20261119b"></script>
     <script src="williams_filter.js?v=20261126"></script>
-    <script src="app.js?v=20261126w"></script>
+    <script src="rs_leader_filter.js?v=20261218"></script>
+    <script src="app.js?v=20261218"></script>
 </body>
 </html>
