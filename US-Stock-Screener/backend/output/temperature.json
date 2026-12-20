@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:08:30",
+  "updated_at": "2026-12-21T06:02:23",
   "daily": {
     "temperature": 48.39,
     "label": "中性",
@@ -7,7 +7,7 @@
       "army_alignment": {
         "value": 36.18,
         "weight": 25,
-        "detail": "多方 182 · 糾結 203 · 空方 118"
+        "detail": "多方 182 · 糾結 204 · 空方 117"
       },
       "above_ma": {
         "value": 48.44,
@@ -43,7 +43,7 @@
       "army_alignment": {
         "value": 16.11,
         "weight": 25,
-        "detail": "多方 82 · 糾結 148 · 空方 279"
+        "detail": "多方 82 · 糾結 149 · 空方 278"
       },
       "above_ma": {
         "value": 58.61,
