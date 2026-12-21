@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T05:08:42",
+  "updated_at": "2026-12-22T06:02:25",
   "daily": {
-    "temperature": 49.61,
+    "temperature": 49.7,
     "label": "中性",
     "components": {
       "army_alignment": {
-        "value": 37.18,
+        "value": 37.38,
         "weight": 25,
-        "detail": "多方 187 · 糾結 193 · 空方 123"
+        "detail": "多方 188 · 糾結 192 · 空方 123"
       },
       "above_ma": {
-        "value": 48.71,
+        "value": 48.91,
         "weight": 25,
-        "detail": "前鋒 219 · 中軍 235 · 後衛 281"
+        "detail": "前鋒 222 · 中軍 234 · 後衛 282"
       },
       "macd_positive": {
         "value": 37.38,
@@ -20,9 +20,9 @@
         "detail": "柱狀圖為正 188/503"
       },
       "vix_inverse": {
-        "value": 72.55,
+        "value": 72.5,
         "weight": 15,
-        "detail": "VIX 16.98"
+        "detail": "VIX 17.00"
       },
       "turtle_net": {
         "value": 51.49,
@@ -37,28 +37,28 @@
     }
   },
   "1h": {
-    "temperature": 50.84,
+    "temperature": 50.83,
     "label": "中性",
     "components": {
       "army_alignment": {
         "value": 20.24,
         "weight": 25,
-        "detail": "多方 103 · 糾結 216 · 空方 190"
+        "detail": "多方 103 · 糾結 215 · 空方 191"
       },
       "above_ma": {
-        "value": 57.43,
+        "value": 57.3,
         "weight": 25,
-        "detail": "前鋒 353 · 中軍 321 · 後衛 203"
+        "detail": "前鋒 351 · 中軍 320 · 後衛 204"
       },
       "macd_positive": {
-        "value": 59.14,
+        "value": 59.33,
         "weight": 15,
-        "detail": "柱狀圖為正 301/509"
+        "detail": "柱狀圖為正 302/509"
       },
       "vix_inverse": {
-        "value": 72.55,
+        "value": 72.5,
         "weight": 15,
-        "detail": "VIX 16.98"
+        "detail": "VIX 17.00"
       },
       "turtle_net": {
         "value": 51.67,
@@ -73,8 +73,8 @@
     }
   },
   "market_data": {
-    "vix_value": 16.979999542236328,
-    "vix_change_pct": -2.3576760310651057,
+    "vix_value": 17.0,
+    "vix_change_pct": -2.242664769042996,
     "pc_ratio": 0.8
   }
 }
