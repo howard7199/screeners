@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T15:42:49",
+  "updated_at": "2026-12-22T15:42:09",
   "daily": {
-    "temperature": 45.67,
-    "label": "中性",
+    "temperature": 64.95,
+    "label": "偏熱",
     "components": {
       "premium_distribution": {
         "value": 50.0,
@@ -10,35 +10,35 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 57.19,
+        "value": 52.46,
         "weight": 20,
-        "detail": "站上前鋒 219 / 中軍 146 / 後衛 172"
+        "detail": "站上前鋒 183 / 中軍 144 / 後衛 164"
       },
       "institutional_net": {
-        "value": 0,
+        "value": 100,
         "weight": 20,
-        "detail": "法人淨買超 -17,209,400 股"
+        "detail": "法人淨買超 250,484,719 股"
       },
       "yield_percentile_inverse": {
-        "value": 70.63,
+        "value": 70.77,
         "weight": 15,
-        "detail": "平均殖利率位階 29.4"
+        "detail": "平均殖利率位階 29.2"
       },
       "macd_positive": {
-        "value": 57.51,
+        "value": 58.97,
         "weight": 10,
-        "detail": "MACD正向 180/313"
+        "detail": "MACD正向 184/312"
       },
       "turtle_net": {
-        "value": 53.83,
+        "value": 54.49,
         "weight": 10,
-        "detail": "突破 26 / 破低 2"
+        "detail": "突破 30 / 破低 2"
       }
     }
   },
   "1h": {
-    "temperature": 46.01,
-    "label": "中性",
+    "temperature": 62.16,
+    "label": "偏熱",
     "components": {
       "premium_distribution": {
         "value": 50.0,
@@ -46,29 +46,29 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 54.8,
+        "value": 47.1,
         "weight": 20,
-        "detail": "站上前鋒 206 / 中軍 210 / 後衛 115"
+        "detail": "站上前鋒 156 / 中軍 186 / 後衛 113"
       },
       "institutional_net": {
-        "value": 0,
+        "value": 100,
         "weight": 20,
-        "detail": "法人淨買超 -17,209,400 股"
+        "detail": "法人淨買超 250,484,719 股"
       },
       "yield_percentile_inverse": {
-        "value": 70.63,
+        "value": 70.77,
         "weight": 15,
-        "detail": "平均殖利率位階 29.4"
+        "detail": "平均殖利率位階 29.2"
       },
       "macd_positive": {
-        "value": 66.25,
+        "value": 47.52,
         "weight": 10,
-        "detail": "MACD正向 214/323"
+        "detail": "MACD正向 153/322"
       },
       "turtle_net": {
-        "value": 53.25,
+        "value": 48.76,
         "weight": 10,
-        "detail": "突破 24 / 破低 3"
+        "detail": "突破 4 / 破低 12"
       }
     }
   }
