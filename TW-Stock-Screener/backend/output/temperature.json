@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-21T15:40:10",
+  "updated_at": "2026-12-22T15:39:35",
   "daily": {
-    "temperature": 43.24,
+    "temperature": 43.75,
     "label": "中性",
     "components": {
       "army_alignment": {
-        "value": 5.63,
+        "value": 5.76,
         "weight": 25,
-        "detail": "多方 133 | 糾結 763 | 空方 1467"
+        "detail": "多方 136 | 糾結 754 | 空方 1473"
       },
       "above_ma": {
-        "value": 31.97,
+        "value": 32.26,
         "weight": 25,
-        "detail": "前鋒 1342 | 中軍 461 | 後衛 463"
+        "detail": "前鋒 1329 | 中軍 493 | 後衛 465"
       },
       "macd_positive": {
-        "value": 81.76,
+        "value": 84.68,
         "weight": 15,
-        "detail": "柱狀圖為正 1932/2363"
+        "detail": "柱狀圖為正 2001/2363"
       },
       "volatility_inverse": {
         "value": 65.0,
@@ -25,9 +25,9 @@
         "detail": "波動率 15.00"
       },
       "turtle_net": {
-        "value": 53.24,
+        "value": 52.98,
         "weight": 10,
-        "detail": "突破 170 | 破低 17"
+        "detail": "突破 168 | 破低 27"
       },
       "institutional_sentiment": {
         "value": 65.0,
@@ -37,23 +37,23 @@
     }
   },
   "1h": {
-    "temperature": 49.94,
+    "temperature": 46.85,
     "label": "中性",
     "components": {
       "army_alignment": {
-        "value": 9.28,
+        "value": 10.73,
         "weight": 25,
-        "detail": "多方 206 | 糾結 729 | 空方 1284"
+        "detail": "多方 238 | 糾結 1112 | 空方 868"
       },
       "above_ma": {
-        "value": 55.57,
+        "value": 50.87,
         "weight": 25,
-        "detail": "前鋒 1813 | 中軍 1401 | 後衛 485"
+        "detail": "前鋒 1462 | 中軍 1403 | 後衛 520"
       },
       "macd_positive": {
-        "value": 82.47,
+        "value": 67.94,
         "weight": 15,
-        "detail": "柱狀圖為正 1830/2219"
+        "detail": "柱狀圖為正 1507/2218"
       },
       "volatility_inverse": {
         "value": 65.0,
@@ -61,9 +61,9 @@
         "detail": "波動率 15.00"
       },
       "turtle_net": {
-        "value": 51.08,
+        "value": 50.07,
         "weight": 10,
-        "detail": "突破 60 | 破低 12"
+        "detail": "突破 31 | 破低 28"
       },
       "institutional_sentiment": {
         "value": 65.0,
@@ -73,9 +73,9 @@
     }
   },
   "market_data": {
-    "taiex_close": 39520.69,
-    "taiex_change_pct": 2.82,
-    "volatility_20d": 55.09,
+    "taiex_close": 38667.49,
+    "taiex_change_pct": -2.16,
+    "volatility_20d": 45.43,
     "institutional_sentiment": 0.5
   }
 }
