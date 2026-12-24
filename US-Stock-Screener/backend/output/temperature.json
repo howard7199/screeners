@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-24T06:02:18",
+  "updated_at": "2026-12-24T22:08:49",
   "daily": {
-    "temperature": 53.04,
+    "temperature": 54.04,
     "label": "中性",
     "components": {
       "army_alignment": {
-        "value": 38.42,
+        "value": 38.61,
         "weight": 25,
-        "detail": "多方 194 · 糾結 190 · 空方 121"
+        "detail": "多方 195 · 糾結 189 · 空方 121"
       },
       "above_ma": {
-        "value": 53.8,
+        "value": 53.93,
         "weight": 25,
-        "detail": "前鋒 259 · 中軍 263 · 後衛 293"
+        "detail": "前鋒 260 · 中軍 263 · 後衛 294"
       },
       "macd_positive": {
-        "value": 45.35,
+        "value": 51.29,
         "weight": 15,
-        "detail": "柱狀圖為正 229/505"
+        "detail": "柱狀圖為正 259/505"
       },
       "vix_inverse": {
-        "value": 75.8,
+        "value": 76.35,
         "weight": 15,
-        "detail": "VIX 15.68"
+        "detail": "VIX 15.46"
       },
       "turtle_net": {
-        "value": 53.17,
+        "value": 52.57,
         "weight": 10,
-        "detail": "突破 34 · 破低 2"
+        "detail": "突破 27 · 破低 1"
       },
       "pc_ratio_inverse": {
         "value": 65.0,
@@ -37,7 +37,7 @@
     }
   },
   "1h": {
-    "temperature": 56.69,
+    "temperature": 56.8,
     "label": "中性",
     "components": {
       "army_alignment": {
@@ -51,14 +51,14 @@
         "detail": "前鋒 419 · 中軍 429 · 後衛 232"
       },
       "macd_positive": {
-        "value": 58.9,
+        "value": 59.1,
         "weight": 15,
-        "detail": "柱狀圖為正 301/511"
+        "detail": "柱狀圖為正 302/511"
       },
       "vix_inverse": {
-        "value": 75.8,
+        "value": 76.35,
         "weight": 15,
-        "detail": "VIX 15.68"
+        "detail": "VIX 15.46"
       },
       "turtle_net": {
         "value": 54.7,
@@ -73,8 +73,8 @@
     }
   },
   "market_data": {
-    "vix_value": 15.680000305175781,
-    "vix_change_pct": -7.764704087201286,
+    "vix_value": 15.460000038146973,
+    "vix_change_pct": -1.4030629001721966,
     "pc_ratio": 0.8
   }
 }
