@@ -799,11 +799,283 @@ a:hover {
   gap: 10px;
 }
 
+/* Mobile Radar Showcase & Phone Mockup */
+.mobile-showcase {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.phone-frame {
+  background: #080f18;
+  border: 2px solid rgba(78, 229, 196, 0.35);
+  border-radius: 34px;
+  padding: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(255, 255, 255, 0.03);
+  max-width: 340px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.phone-notch {
+  width: 96px;
+  height: 16px;
+  background: #03070c;
+  border-radius: 999px;
+  margin: 0 auto 10px;
+}
+
+.phone-screen {
+  background: #0d1624;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.phone-topbar {
+  background: #132235;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.phone-topbar .oa-tag {
+  font-size: 0.7rem;
+  background: rgba(16, 185, 129, 0.2);
+  color: var(--accent);
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(78, 229, 196, 0.35);
+}
+
+.phone-chat {
+  padding: 12px;
+  background: linear-gradient(180deg, #0c1828 0%, #09121e 100%);
+}
+
+.chat-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(78, 229, 196, 0.22);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--text-sub);
+}
+
+.chat-card-title {
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 0.82rem;
+  margin-bottom: 4px;
+}
+
+.chat-pill-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.chat-pill {
+  font-size: 0.68rem;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(245, 193, 71, 0.14);
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.richmenu-box {
+  background: #060b12;
+  padding: 10px 8px 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.rm-grid-6 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.rm-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 9px 4px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-main);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.2s ease;
+}
+
+.rm-tile:hover {
+  transform: translateY(-1px);
+  color: #ffffff;
+}
+
+.rm-tile .rm-ico { font-size: 1.05rem; line-height: 1; margin-bottom: 4px; }
+.rm-tile .rm-lbl { font-size: 0.72rem; font-weight: 700; line-height: 1.2; }
+.rm-tile .rm-sub { font-size: 0.58rem; color: var(--text-muted); margin-top: 2px; line-height: 1.15; }
+
+.rm-cyan   { border-color: rgba(34, 211, 238, 0.55); background: rgba(34, 211, 238, 0.08); }
+.rm-purple { border-color: rgba(192, 132, 252, 0.55); background: rgba(192, 132, 252, 0.08); }
+.rm-coral  { border-color: rgba(248, 113, 113, 0.55); background: rgba(248, 113, 113, 0.08); }
+.rm-green  { border-color: rgba(74, 222, 128, 0.55); background: rgba(74, 222, 128, 0.08); }
+.rm-violet { border-color: rgba(167, 139, 250, 0.55); background: rgba(167, 139, 250, 0.08); }
+.rm-amber  { border-color: rgba(251, 191, 36, 0.55); background: rgba(251, 191, 36, 0.08); }
+
+.rm-radars-5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.rm-circle-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+}
+
+.rm-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.02rem;
+  border: 1.5px solid var(--accent);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.rm-circle.c-purple { border-color: #c084fc; }
+.rm-circle.c-red    { border-color: #f87171; }
+.rm-circle.c-gold   { border-color: #facc15; }
+.rm-circle.c-cyan   { border-color: #38bdf8; }
+.rm-circle.c-green  { border-color: #4ade80; }
+
+.rm-circle-lbl {
+  font-size: 0.62rem;
+  color: var(--text-sub);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.mobile-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mobile-feature-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.mobile-feature-card h3 {
+  font-size: 1.06rem;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.mobile-feature-card p {
+  font-size: 0.93rem;
+  color: var(--text-sub);
+}
+
+/* YouTube Channel Banner */
+.yt-banner {
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.14) 0%, rgba(15, 29, 46, 0.92) 48%, rgba(245, 193, 71, 0.12) 100%);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  border-radius: 20px;
+  padding: 34px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.yt-content {
+  flex: 1;
+  min-width: 280px;
+}
+
+.yt-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(248, 113, 113, 0.5);
+  color: #fca5a5;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.yt-content h2 {
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  margin-bottom: 10px;
+}
+
+.yt-content p {
+  color: var(--text-sub);
+  font-size: 0.97rem;
+  margin-bottom: 14px;
+}
+
+.yt-chips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.yt-chip {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.84rem;
+  color: var(--text-main);
+}
+
+.btn-youtube {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  color: #ffffff;
+  box-shadow: 0 10px 26px rgba(220, 38, 38, 0.35);
+  white-space: nowrap;
+}
+
+.btn-youtube:hover {
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(239, 68, 68, 0.5);
+}
+
 @media (max-width: 900px) {
   .grid-3 { grid-template-columns: 1fr; }
   .metrics-bar { grid-template-columns: repeat(2, 1fr); }
   .steps-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr; }
+  .mobile-showcase { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 680px) {
