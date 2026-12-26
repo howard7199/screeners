@@ -29,9 +29,20 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overscroll-behavior-x: none;
+  touch-action: pan-y;
 }
 
 body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  position: relative;
+  touch-action: pan-y;
   font-family: "Noto Sans TC", "Inter", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg-abyss);
   background-image:
@@ -54,6 +65,19 @@ a {
 
 a:hover {
   color: #93fce2;
+}
+
+main,
+.site-header,
+.site-footer {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+svg {
+  max-width: 100%;
 }
 
 .container {
@@ -225,6 +249,8 @@ a:hover {
   inset: 0;
   width: 100%;
   height: 100%;
+  overflow: hidden;
+  contain: paint;
   pointer-events: none;
   z-index: 0;
 }
@@ -251,8 +277,8 @@ a:hover {
 .hud-signboard-wrap::after {
   content: "";
   position: absolute;
-  left: -40px;
-  right: -40px;
+  left: 0;
+  right: 0;
   height: 1px;
   background: linear-gradient(90deg, transparent 0%, rgba(0, 225, 255, 0.45) 15%, rgba(52, 245, 197, 0.65) 50%, rgba(0, 225, 255, 0.45) 85%, transparent 100%);
   box-shadow: 0 0 12px rgba(52, 245, 197, 0.35);
@@ -630,7 +656,29 @@ a:hover {
   margin: 0 auto;
 }
 
-/* Shared HUD Corner Bracket Mixin Effect */
+/* Shared HUD Corner Bracket Mixin Effect + Grid Overflow Protection */
+.screener-card,
+.radar-card,
+.card,
+.price-card,
+.mobile-feature-card,
+.legal-card,
+.yt-ep-card,
+.step-card,
+.metric-item,
+.screener-info,
+.footer-col {
+  min-width: 0;
+}
+
+.footer-col,
+.footer-copy,
+.legal-card,
+.faq-item p {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 .screener-card,
 .radar-card,
 .card,
@@ -1038,6 +1086,40 @@ a:hover {
   transform: translateY(-2px);
   box-shadow: 0 14px 30px rgba(0, 225, 255, 0.14);
   color: #ffffff;
+}
+
+.yt-ep-card.top-hit {
+  border-color: rgba(245, 193, 71, 0.58);
+  box-shadow: 0 12px 30px rgba(245, 193, 71, 0.12);
+}
+
+.yt-ep-card.top-hit:hover {
+  border-color: var(--gold);
+  box-shadow: 0 14px 34px rgba(245, 193, 71, 0.24);
+}
+
+.yt-rank-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.02em;
+  backdrop-filter: blur(6px);
+}
+
+.yt-rank-new {
+  background: rgba(6, 24, 38, 0.88);
+  color: var(--accent);
+  border: 1px solid rgba(52, 245, 197, 0.55);
+}
+
+.yt-rank-hot {
+  background: linear-gradient(135deg, #f5c147, #e08e12);
+  color: #111827;
+  box-shadow: 0 4px 12px rgba(245, 193, 71, 0.4);
 }
 
 .yt-thumb-wrap {
@@ -1620,6 +1702,7 @@ a:hover {
 }
 
 @media (max-width: 1040px) {
+  .section-header h2 { white-space: normal; }
   .grid-4, .yt-grid { grid-template-columns: repeat(2, 1fr); }
   .screener-grid { grid-template-columns: 1fr; }
 }
@@ -1633,16 +1716,263 @@ a:hover {
 }
 
 @media (max-width: 680px) {
-  .nav-inner { flex-direction: column; align-items: flex-start; padding: 12px 0; }
-  .nav-links { gap: 12px; }
-  .hud-signboard { grid-template-columns: 1fr; text-align: left; }
-  .sb-title, .sb-sub, .hud-wing-text span { white-space: normal; }
-  .sb-qr-card { justify-self: center; margin: 4px auto 0; }
-  .hud-wing-left, .hud-wing-right { transform: none; }
-  .hud-wing-left .hud-wing-inner, .hud-wing-right .hud-wing-inner { transform: none; }
-  .metrics-bar, .grid-4, .grid-2, .pricing-grid, .steps-grid, .yt-grid { grid-template-columns: 1fr; }
+  .container { padding: 0 14px; }
+
+  /* Compact App-Like Mobile Sticky Header */
+  .nav-inner {
+    flex-direction: column;
+    align-items: stretch;
+    min-height: auto;
+    padding: 8px 0;
+    gap: 6px;
+  }
+  .brand { font-size: 1.04rem; gap: 9px; }
+  .brand-avatar { width: 34px; height: 34px; }
+  .brand-sub { font-size: 0.68rem; }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 6px;
+    width: 100%;
+    padding-top: 4px;
+    border-top: 1px solid rgba(0, 225, 255, 0.12);
+  }
+  .nav-links a {
+    font-size: 0.78rem;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(0, 225, 255, 0.06);
+    border: 1px solid rgba(52, 245, 197, 0.18);
+  }
+
+  /* Bespoke Mobile First-Screen HUD Signboard ("手機版一屏主扛棒") */
+  .hero-stage { padding: 16px 0 28px; }
+  .hud-signboard-wrap { padding: 16px 0 18px; margin-bottom: 18px; }
+  .hud-signboard {
+    display: grid;
+    grid-template-columns: 108px 1fr;
+    gap: 12px;
+    align-items: center;
+  }
+  /* Row 1 Left: Compact Mascot Radar Core */
+  .sb-core {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    order: 0;
+    width: 104px;
+    height: 104px;
+    margin: 0 auto;
+  }
+  .sb-core-emblem { width: 102px; height: 102px; }
+  .sb-core-ring { inset: -6px; }
+  .sb-core-ring-outer { display: none; }
+
+  /* Row 1 Right: Brand Title Callout right beside Mascot */
+  .sb-brand-callout {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    order: 0;
+    padding-left: 11px;
+    border-left-width: 2.5px;
+  }
+  .sb-pill { font-size: 0.7rem; padding: 2px 10px; margin-bottom: 6px; }
+  .sb-title {
+    font-size: 1.24rem;
+    line-height: 1.28;
+    white-space: normal;
+    margin-bottom: 6px;
+  }
+  .sb-sub {
+    font-size: 0.7rem;
+    letter-spacing: 0;
+    padding-top: 6px;
+    white-space: normal;
+  }
+
+  /* Row 2: Left & Right Wing Stacks sit side-by-side forming a crisp 2x2 HUD Grid! */
+  .sb-wing-stack {
+    gap: 10px;
+    min-width: 0;
+  }
+  .hud-signboard > .sb-wing-stack:nth-of-type(2) {
+    grid-column: 1 / 2;
+  }
+  /* Ensure both wing stacks span evenly 50% / 50% */
+  .hud-signboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sb-core {
+    justify-self: center;
+    width: 124px;
+    height: 124px;
+  }
+  .sb-core-emblem { width: 120px; height: 120px; }
+
+  .hud-wing-left, .hud-wing-right {
+    transform: none;
+    padding: 11px 10px;
+    border-radius: 10px;
+  }
+  .hud-wing-left .hud-wing-inner,
+  .hud-wing-right .hud-wing-inner {
+    transform: none;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+  /* Put icon consistently on the left for all 4 mobile HUD tiles */
+  .hud-wing-right .hud-wing-icon { order: -1; }
+  .hud-wing-icon { width: 34px; height: 34px; }
+  .hud-wing-icon svg { width: 18px; height: 18px; }
+  .hud-wing-text { min-width: 0; }
+  .hud-wing-text strong { font-size: 1.06rem; letter-spacing: 0.01em; }
+  .hud-wing-text span {
+    font-size: 0.64rem;
+    white-space: normal;
+    line-height: 1.25;
+    margin-top: 2px;
+  }
+
+  /* Row 3: Full-width Horizontal Compact LINE QR + Tap Strip (Static 1.0x QR) */
+  .sb-qr-card {
+    grid-column: 1 / -1;
+    order: 4;
+    width: 100%;
+    max-width: 100%;
+    margin: 2px 0 0;
+    display: grid;
+    grid-template-columns: auto 76px 1fr;
+    align-items: center;
+    text-align: left;
+    border-radius: 12px;
+  }
+  .sb-qr-head {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.72rem;
+    padding: 6px 6px;
+    letter-spacing: 0.08em;
+  }
+  .sb-qr-body {
+    padding: 7px;
+    width: 76px;
+    height: 76px;
+  }
+  .sb-qr-foot {
+    padding: 8px 12px 8px 6px;
+  }
+  .sb-qr-foot strong { font-size: 0.92rem; }
+  .sb-qr-foot span { font-size: 0.8rem; margin-top: 2px; }
+  .sb-qr-foot::after {
+    content: "點擊直接開啟 LINE 加入好友 →";
+    display: block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #0b7a40;
+    margin-top: 3px;
+  }
+
+  /* Hero Lead & CTA Buttons */
+  .hero-lead-bar { margin-bottom: 18px; }
+  .hero-lead-bar p { font-size: 0.91rem; line-height: 1.65; margin-bottom: 14px; text-align: left; }
+  .hero-actions { gap: 9px; }
+  .hero-actions .btn { width: 100%; padding: 11px 16px; font-size: 0.93rem; }
+
+  /* 2x2 Compact Metrics Bar on Mobile */
+  .metrics-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .metric-item { padding: 13px 8px; }
+  .metric-num { font-size: 1.12rem; }
+  .metric-label { font-size: 0.76rem; line-height: 1.35; }
+
+  /* Compact Section Rhythm on Mobile */
+  .section { padding: 44px 0; }
+  .section-header { margin-bottom: 26px; }
+  .section-tag { font-size: 0.72rem; padding: 3px 10px; letter-spacing: 0.06em; }
+  .section-header h2 { font-size: 1.38rem; line-height: 1.32; }
+  .section-header p { font-size: 0.9rem; line-height: 1.6; }
+
+  /* 4 Screeners: Sleek Side-by-Side Thumbnail + Details on Mobile */
+  .screener-grid { gap: 14px; }
+  .screener-card {
+    grid-template-columns: 112px 1fr;
+    gap: 13px;
+    padding: 16px 13px;
+  }
+  .screener-shot { max-width: 112px; margin: 0; border-radius: 9px; }
+  .screener-info h3 { font-size: 1.05rem; margin-bottom: 5px; }
+  .screener-info p { font-size: 0.85rem; line-height: 1.55; margin-bottom: 8px; }
+  .feature-list li { font-size: 0.84rem; line-height: 1.5; margin-bottom: 5px; padding-left: 17px; }
+
+  /* 8 Radars: 2-Column Compact HUD Grid on Mobile! */
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .radar-card { padding: 14px 11px; border-radius: 12px; }
+  .radar-top { flex-direction: column; align-items: flex-start; gap: 6px; margin-bottom: 8px; }
+  .radar-icon { width: 34px; height: 34px; font-size: 1.05rem; }
+  .radar-schedule { font-size: 0.66rem; padding: 1px 7px; }
+  .radar-card h3 { font-size: 0.88rem; line-height: 1.32; margin-bottom: 6px; }
+  .radar-card p { font-size: 0.8rem; line-height: 1.5; margin-bottom: 10px; }
+  .radar-cmd { font-size: 0.7rem; padding: 4px 7px; }
+
+  /* Tools & Pricing */
+  .grid-3, .grid-2, .pricing-grid { grid-template-columns: 1fr; gap: 16px; }
+  .card { padding: 18px 15px; }
+  .price-card { padding: 24px 18px; }
+  .price-amount { font-size: 2.15rem; }
+  .renewal-rule-box { padding: 16px 14px; }
+  .trial-banner { padding: 16px 15px; }
+  .trial-banner .btn { width: 100%; }
+
+  /* Mobile Radar Phone Screenshot */
+  .phone-real-frame { max-width: 268px; border-radius: 32px; padding: 8px; }
+  .phone-real-screen { border-radius: 24px; }
+  .qr-join-card { flex-direction: column; text-align: center; padding: 16px 14px; }
+
+  /* YouTube 12 Episodes: Crisp 2x2 Mobile App Grid! */
+  .yt-header-card { padding: 20px 16px; gap: 14px; margin-bottom: 22px; }
+  .yt-avatar { width: 92px; height: 92px; }
+  .yt-series-title { margin: 20px 0 12px; }
+  .yt-series-title h3 { font-size: 1.02rem; }
+  .yt-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .yt-ep-body { padding: 10px 10px 12px; }
+  .yt-tool-tag { font-size: 0.64rem; padding: 2px 6px; margin-bottom: 5px; }
+  .yt-ep-body h4 { font-size: 0.83rem; line-height: 1.38; margin-bottom: 5px; }
+  .yt-ep-body p {
+    font-size: 0.75rem;
+    line-height: 1.42;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* 4 Delivery Steps: 2x2 Grid on Mobile */
+  .steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .step-card { padding: 14px 12px; }
+  .step-card h3 { font-size: 0.94rem; }
+  .step-card p { font-size: 0.81rem; line-height: 1.5; }
+
+  .legal-card { padding: 20px 15px; }
+  .modal-panel { padding: 20px 15px; max-height: 90vh; overflow-y: auto; }
+}
+
+@media (max-width: 359px) {
   .screener-card { grid-template-columns: 1fr; }
-  .screener-shot { max-width: 240px; margin: 0 auto; }
-  .qr-join-card { flex-direction: column; text-align: center; }
-  .legal-card { padding: 22px 18px; }
+  .screener-shot { max-width: 180px; margin: 0 auto; }
+  .grid-4, .yt-grid, .steps-grid { grid-template-columns: 1fr; }
 }
