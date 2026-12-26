@@ -33,7 +33,7 @@ html {
   -moz-text-size-adjust: 100%;
   text-size-adjust: 100%;
   overscroll-behavior-x: none;
-  touch-action: pan-y;
+  touch-action: pan-y pinch-zoom;
 }
 
 body {
@@ -42,7 +42,7 @@ body {
   overflow-x: clip;
   overscroll-behavior-x: none;
   position: relative;
-  touch-action: pan-y;
+  touch-action: pan-y pinch-zoom;
   font-family: "Noto Sans TC", "Inter", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg-abyss);
   background-image:
@@ -190,15 +190,15 @@ svg {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #16cf9e, #0a8a73);
-  color: #ffffff;
-  border: 1px solid rgba(52, 245, 197, 0.5);
+  background: linear-gradient(135deg, #3cf7c8, #14cfa0);
+  color: #031715;
+  border: 1px solid rgba(110, 252, 217, 0.75);
   box-shadow: 0 8px 26px rgba(22, 207, 158, 0.35);
 }
 
 .btn-primary:hover {
-  color: #ffffff;
-  box-shadow: 0 12px 32px rgba(52, 245, 197, 0.5);
+  color: #021210;
+  box-shadow: 0 12px 32px rgba(52, 245, 197, 0.55);
 }
 
 .btn-outline {
@@ -213,9 +213,9 @@ svg {
 }
 
 .btn-youtube {
-  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  background: linear-gradient(135deg, #d92626, #991b1b);
   color: #ffffff;
-  border: 1px solid rgba(252, 165, 165, 0.35);
+  border: 1px solid rgba(252, 165, 165, 0.38);
   box-shadow: 0 10px 26px rgba(220, 38, 38, 0.35);
   white-space: nowrap;
 }
@@ -498,10 +498,10 @@ svg {
 }
 
 .sb-qr-head {
-  background: linear-gradient(90deg, #0eb860, #20d97b);
-  color: #ffffff;
+  background: linear-gradient(90deg, #1ce079, #31ee8b);
+  color: #031c0e;
   font-size: 0.84rem;
-  font-weight: 800;
+  font-weight: 900;
   padding: 6px 8px;
   letter-spacing: 0.04em;
 }
@@ -533,7 +533,7 @@ svg {
 
 .sb-qr-foot span {
   display: block;
-  color: #0ea356;
+  color: #087a3f;
   font-size: 0.78rem;
   font-weight: 800;
 }
@@ -1141,7 +1141,7 @@ svg {
   position: absolute;
   bottom: 8px;
   right: 8px;
-  background: rgba(220, 38, 38, 0.92);
+  background: rgba(168, 22, 22, 0.96);
   color: #ffffff;
   font-size: 0.72rem;
   font-weight: 700;
@@ -1638,8 +1638,10 @@ svg {
   filter: drop-shadow(0 0 10px rgba(52, 245, 197, 0.35));
 }
 
-.footer-col h4 {
+.footer-col h4,
+.footer-col .footer-heading {
   font-size: 1rem;
+  font-weight: 700;
   color: var(--text-main);
   margin-bottom: 12px;
 }
@@ -1674,7 +1676,7 @@ svg {
 .footer-copy {
   margin-top: 14px;
   font-size: 0.84rem;
-  color: #64748b;
+  color: var(--text-muted);
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
@@ -1732,14 +1734,14 @@ svg {
   .nav-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 5px 6px;
+    gap: 8px;
     width: 100%;
-    padding-top: 4px;
+    padding-top: 6px;
     border-top: 1px solid rgba(0, 225, 255, 0.12);
   }
   .nav-links a {
-    font-size: 0.78rem;
-    padding: 3px 8px;
+    font-size: 0.8rem;
+    padding: 5px 10px;
     border-radius: 6px;
     background: rgba(0, 225, 255, 0.06);
     border: 1px solid rgba(52, 245, 197, 0.18);
