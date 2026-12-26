@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /screeners/$
+Allow: /screeners/index.html
+Allow: /screeners/terms.html
+Allow: /screeners/privacy.html
+Allow: /screeners/refund.html
+Allow: /screeners/storefront.css
+Allow: /screeners/assets/
+Allow: /screeners/Screeners-Docs/
+Allow: /screeners/Risk-Control-Center/docs/
+Allow: /screeners/Trend-Compare/docs/
+
+# 排除需專屬加密 Token 授權之會員工具前端與資料目錄，避免爬蟲收錄權限提示頁
+Disallow: /screeners/TW-Stock-Screener/
+Disallow: /screeners/TW-ETF-Screener/
+Disallow: /screeners/US-Stock-Screener/
+Disallow: /screeners/US-ETF-Screener/
+Disallow: /screeners/Risk-Control-Center/frontend/
+Disallow: /screeners/Risk-Control-Center/backend/
+Disallow: /screeners/Trend-Compare/frontend/
+Disallow: /screeners/Trend-Compare/data/
+
+Sitemap: https://howard7199.github.io/screeners/sitemap.xml
