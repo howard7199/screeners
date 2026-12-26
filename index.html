@@ -2,26 +2,210 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>AI雷達助理 × 老趙理財局｜台美股公開數據篩選・八大盤勢雷達・風險試算軟體平台</title>
-  <meta name="description" content="AI雷達助理結合老趙理財局數據思維，提供台美股四大市場條件篩選器、八大自動化盤勢數據雷達、10年多檔歷史走勢比較、投資組合風控中心與官方手機雷達介面。純資訊數據軟體工具，非投資顧問。" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AI雷達助理 × 老趙理財局｜台美股與 ETF 篩選器・八大盤勢雷達・投資組合風控試算平台</title>
+  <meta name="description" content="AI雷達助理結合老趙理財局數據思維，提供台股篩選器、美股篩選器、台美股 ETF 折溢價篩選器、八大自動化盤勢數據雷達、10年多檔股票走勢比較與投資組合部位風控試算系統。免安裝 App，LINE 手機雷達一指直達（純公開數據軟體工具，非投資顧問）。" />
+  <meta name="keywords" content="AI雷達助理, 老趙理財局, 台股篩選器, 美股篩選器, ETF篩選器, ETF折溢價查詢, 市場溫度計, 多檔股票走勢比較, 投資組合風控試算, 股票部位試算, 公開金融數據工具" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="AI雷達助理 × 老趙理財局" />
   <meta name="theme-color" content="#030a13" />
+  <link rel="canonical" href="https://howard7199.github.io/screeners/" />
+
+  <!-- Open Graph / LINE / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="AI雷達助理 × 老趙理財局｜數據看懂趨勢・故事破開財富迷局" />
-  <meta property="og:description" content="橫跨 9,100+ 檔台美股與 ETF 公開數據篩選器、八大盤勢雷達與 10 秒部位風控試算系統。" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="AI雷達助理 × 老趙理財局" />
+  <meta property="og:url" content="https://howard7199.github.io/screeners/" />
+  <meta property="og:title" content="AI雷達助理 × 老趙理財局｜台美股四大篩選器・八大盤勢雷達・部位風控試算" />
+  <meta property="og:description" content="整合 9,100+ 檔台美股與 ETF 公開市場數據：四大條件篩選器、八大盤勢雷達、10 年多檔走勢比較與 10 秒部位風控試算中心。" />
   <meta property="og:image" content="https://howard7199.github.io/screeners/assets/brand_banner_wide.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="524" />
+  <meta property="og:image:alt" content="AI雷達助理 × 老趙理財局：數據看懂趨勢・故事破開財富迷局" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI雷達助理 × 老趙理財局｜台美股四大篩選器・八大盤勢雷達・部位風控試算" />
+  <meta name="twitter:description" content="整合 9,100+ 檔台美股與 ETF 公開市場數據：四大條件篩選器、八大盤勢雷達、10 年多檔走勢比較與 10 秒部位風控試算中心。" />
+  <meta name="twitter:image" content="https://howard7199.github.io/screeners/assets/brand_banner_wide.jpg" />
+
   <link rel="icon" type="image/png" href="assets/brand_logo_icon.png" />
+  <link rel="apple-touch-icon" href="assets/brand_logo_icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/brand_emblem.webp" type="image/webp" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap" rel="stylesheet" /></noscript>
   <link rel="stylesheet" href="storefront.css" />
+
+  <!-- Schema.org JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://howard7199.github.io/screeners/#organization",
+        "name": "AI雷達助理 × 老趙理財局",
+        "alternateName": ["AI雷達助理", "老趙理財局"],
+        "url": "https://howard7199.github.io/screeners/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://howard7199.github.io/screeners/assets/brand_logo.jpg",
+          "width": 640,
+          "height": 640
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+886-920-855-359",
+          "email": "chaosprite20050519@gmail.com",
+          "contactType": "customer support",
+          "areaServed": "TW",
+          "availableLanguage": ["zh-Hant"]
+        },
+        "sameAs": [
+          "https://www.youtube.com/@HVacation81",
+          "https://lin.ee/pdQqaKr"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://howard7199.github.io/screeners/#website",
+        "url": "https://howard7199.github.io/screeners/",
+        "name": "AI雷達助理 × 老趙理財局",
+        "inLanguage": "zh-Hant-TW",
+        "publisher": { "@id": "https://howard7199.github.io/screeners/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://howard7199.github.io/screeners/#software",
+        "name": "AI雷達助理",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web, iOS, Android",
+        "url": "https://howard7199.github.io/screeners/",
+        "image": "https://howard7199.github.io/screeners/assets/brand_banner_wide.jpg",
+        "description": "整合 9,100+ 檔台美股與 ETF 公開市場數據之視覺化軟體平台，包含四大市場條件篩選器、八大自動化盤勢雷達、10 年多檔走勢比較與投資組合風險試算中心。",
+        "featureList": [
+          "台股個股條件篩選器（2,370+ 檔）",
+          "台股 ETF 折溢價與籌碼篩選器（360+ 檔）",
+          "美股個股多因子篩選器（S&P 500）",
+          "美股 ETF 13 大策略篩選器（5,900+ 檔）",
+          "八大自動化盤勢與主題數據雷達",
+          "多檔歷史還原權息走勢與相關係數比較工具",
+          "投資組合部位風險試算中心"
+        ],
+        "publisher": { "@id": "https://howard7199.github.io/screeners/#organization" },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "TWD",
+          "lowPrice": "499",
+          "highPrice": "1000",
+          "offerCount": "2",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "月繳訂閱方案（每 30 天）",
+              "price": "499",
+              "priceCurrency": "TWD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://howard7199.github.io/screeners/#pricing"
+            },
+            {
+              "@type": "Offer",
+              "name": "季繳訂閱方案（每 90 天）",
+              "price": "1000",
+              "priceCurrency": "TWD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://howard7199.github.io/screeners/#pricing"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://howard7199.github.io/screeners/#faqpage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "請問「已經付款的當期」可以取消退費嗎？「取消續訂」又是什麼意思？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "本平台已提供 7 日先行體驗，依消費者保護法第 19 條數位內容合理例外規定，當期一旦扣款並開通權限後即無法取消當期訂單或退還當期費用（可使用至當期屆滿日止）。惟信用卡訂閱不綁約、零違約金，可隨時於下一期預定扣款日前至少 3 個工作日透過官方 LINE（@599erudf）或客服信箱申請取消下期自動續訂，次期起不再扣款。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "付款後多久可以開始使用？手機和電腦都能用嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "確認入帳後 24 小時內（通常為當日）即開通官方 LINE 帳號權限。免下載安裝任何 App，iPhone、Android 手機、平板或電腦瀏覽器皆可直接使用。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如果我不想綁定自動續約，可以只買單期嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。結帳時選擇 ATM 虛擬帳號轉帳或 7-ELEVEN ibon 超商代碼繳費即屬於單期購買，期滿自動停止，不會自動續扣。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "本平台有提供個股買賣推薦或代客操作服務嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "沒有。AI雷達助理與《老趙理財局》僅提供公開市場歷史與盤後數據之自動化整理、多因子統計篩選軟體、風險數學試算工具及商業財經知識影音，非證券投資顧問事業，不提供任何有價證券買賣建議或獲利保證。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://howard7199.github.io/screeners/#featured-videos",
+        "name": "老趙理財局 × AI雷達助理精選已上線影音節目",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "股價只跌三成！開融資為何 40 萬直接蒸發剩 10 萬？",
+            "url": "https://www.youtube.com/watch?v=72hQm9EG748"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "賺錢全買機器卻慘賠！巴菲特絕不碰這種股票！",
+            "url": "https://www.youtube.com/watch?v=qTrzRAU2jo4"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "別再盲信盲目抄底！劇烈回檔中看懂 3 大數據開關不接半山腰",
+            "url": "https://www.youtube.com/watch?v=HjorT1sIJew"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "最強戰艦首航 1,300 米就翻沉！明明全船早知道為何卻無人敢說？",
+            "url": "https://www.youtube.com/watch?v=6xJDrLS6U5M"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "機翼變蜂窩，數學家為何大喊快補沒洞的引擎！",
+            "url": "https://www.youtube.com/shorts/QP1MteWIEgQ"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- Sticky HUD Header -->
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <img class="brand-avatar" src="assets/brand_logo_icon.png" alt="AI雷達助理 × 老趙理財局 Logo" />
+        <img class="brand-avatar" src="assets/brand_logo_icon.png" width="44" height="44" alt="AI雷達助理 × 老趙理財局 Logo" />
         <span class="brand-text">
           <span>AI雷達助理</span>
           <span class="brand-sub">老趙理財局數據工具生態系</span>
@@ -139,7 +323,7 @@
             <div class="sb-core">
               <div class="sb-core-ring-outer" aria-hidden="true"></div>
               <div class="sb-core-ring" aria-hidden="true"></div>
-              <img class="sb-core-emblem" src="assets/brand_emblem.png" alt="老趙理財局 × AI雷達助理核心雷達標章" />
+              <img class="sb-core-emblem" src="assets/brand_emblem.webp" width="226" height="226" fetchpriority="high" alt="老趙理財局 × AI雷達助理核心雷達標章" />
             </div>
 
             <!-- Zone 4: Right Angled HUD Wings (商業邏輯 + 破局思維) -->
@@ -181,7 +365,7 @@
             <a class="sb-qr-card" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener" aria-label="掃碼或點擊加入 AI 雷達助理官方 LINE @599erudf">
               <div class="sb-qr-head">LINE 掃碼加入</div>
               <div class="sb-qr-body">
-                <img class="qr-static" src="assets/line_qr.png" alt="AI 雷達助理官方 LINE @599erudf QR Code" />
+                <img class="qr-static" src="assets/line_qr.png" width="130" height="130" alt="AI 雷達助理官方 LINE @599erudf QR Code" />
               </div>
               <div class="sb-qr-foot">
                 <strong>AI 雷達助理</strong>
@@ -236,7 +420,7 @@
 
         <div class="screener-grid">
           <article class="screener-card">
-            <img class="screener-shot" src="assets/screener_tw_stock.png" alt="台股個股篩選器市場溫度計實機畫面" loading="lazy" />
+            <img class="screener-shot" src="assets/screener_tw_stock.webp" width="360" height="580" alt="台股個股篩選器市場溫度計與三軍陣列均線實機畫面" loading="lazy" decoding="async" />
             <div class="screener-info">
               <span class="screener-badge">🇹🇼 台股全市場｜2,370+ 檔</span>
               <h3>1. 台股個股條件篩選器</h3>
@@ -250,7 +434,7 @@
           </article>
 
           <article class="screener-card">
-            <img class="screener-shot" src="assets/screener_tw_etf.png" alt="台股 ETF 篩選器市場溫度計實機畫面" loading="lazy" />
+            <img class="screener-shot" src="assets/screener_tw_etf.webp" width="360" height="580" alt="台股 ETF 折溢價與殖利率位階篩選器實機畫面" loading="lazy" decoding="async" />
             <div class="screener-info">
               <span class="screener-badge">🇹🇼 台股 ETF 全收錄｜360+ 檔</span>
               <h3>2. 台股 ETF 折溢價與數據篩選器</h3>
@@ -264,7 +448,7 @@
           </article>
 
           <article class="screener-card">
-            <img class="screener-shot" src="assets/screener_us_stock.png" alt="美股個股篩選器市場溫度計實機畫面" loading="lazy" />
+            <img class="screener-shot" src="assets/screener_us_stock.webp" width="360" height="580" alt="美股 S&P 500 個股多因子篩選器與 VIX 溫度計實機畫面" loading="lazy" decoding="async" />
             <div class="screener-info">
               <span class="screener-badge">🇺🇸 美股核心龍頭｜S&amp;P 500</span>
               <h3>3. 美股個股多因子篩選器</h3>
@@ -278,7 +462,7 @@
           </article>
 
           <article class="screener-card">
-            <img class="screener-shot" src="assets/screener_us_etf.png" alt="美股 ETF 篩選器市場溫度計實機畫面" loading="lazy" />
+            <img class="screener-shot" src="assets/screener_us_etf.webp" width="360" height="521" alt="美股 ETF 13 大策略分類篩選器實機畫面" loading="lazy" decoding="async" />
             <div class="screener-info">
               <span class="screener-badge">🇺🇸 全球規模最齊全｜5,900+ 檔</span>
               <h3>4. 美股 ETF 13 大策略篩選器</h3>
@@ -402,7 +586,7 @@
 
         <div class="grid-3">
           <article class="card">
-            <img class="card-cover" src="Trend-Compare/docs/manual_cover.jpg" alt="多檔歷史走勢比較工具預覽" loading="lazy" />
+            <img class="card-cover" src="Trend-Compare/docs/manual_cover.jpg" width="1040" height="676" alt="多檔股票與 ETF 歷史走勢比較工具預覽" loading="lazy" decoding="async" />
             <h3>📈 多檔歷史走勢比較系統</h3>
             <p>支援台股、美股、ETF 與主要指數共 3,500+ 檔標的，將起點統一歸零（0%），最多 6 檔同圖表疊加比較。</p>
             <ul class="feature-list">
@@ -414,7 +598,7 @@
           </article>
 
           <article class="card">
-            <img class="card-cover" src="Risk-Control-Center/docs/manual_cover.jpg" alt="投資組合風控中心預覽" loading="lazy" />
+            <img class="card-cover" src="Risk-Control-Center/docs/manual_cover.jpg" width="1040" height="676" alt="投資組合風險試算中心與安全買進部位試算預覽" loading="lazy" decoding="async" />
             <h3>🛡️ 投資組合風控中心</h3>
             <p>下單前 10 秒鐘，用數學公式算出符合自身風險承受度的參考部位規模，徹底落實風控紀律。</p>
             <ul class="feature-list">
@@ -426,7 +610,7 @@
           </article>
 
           <article class="card">
-            <img class="card-cover" src="Screeners-Docs/manual_cover_v2.jpg" alt="LINE 即時數據查詢與持股結構整理" loading="lazy" />
+            <img class="card-cover" src="Screeners-Docs/manual_cover_v2.jpg" width="1040" height="676" alt="台美股四大篩選器與 LINE 即時數據查詢預覽" loading="lazy" decoding="async" />
             <h3>🩺 即時數據查詢與庫存截圖 OCR</h3>
             <p>不必在多個財經網站間來回切換，直接在官方 LINE 對話框即可完成公開數據檢索與投組結構盤點。</p>
             <ul class="feature-list">
@@ -452,7 +636,7 @@
         <div class="mobile-showcase">
           <!-- Real iPhone LINE Official Account Screenshot (Blank Chat Area) -->
           <div class="phone-real-frame">
-            <img class="phone-real-screen" src="assets/official_mobile_line.png" alt="AI雷達助理官方 LINE 手機實機圖文選單畫面" loading="lazy" />
+            <img class="phone-real-screen" src="assets/official_mobile_line.webp" width="560" height="1219" alt="AI雷達助理官方 LINE 手機實機圖文選單畫面" loading="lazy" decoding="async" />
           </div>
 
           <!-- Right Feature Cards + 100% Static Scannable QR Code -->
@@ -470,7 +654,7 @@
             <!-- 100% Static 1:1 QR Code Block -->
             <div class="qr-join-card">
               <div class="qr-box-static">
-                <img class="qr-static" src="assets/line_qr.png" alt="AI雷達助理官方 LINE @599erudf QR Code" />
+                <img class="qr-static" src="assets/line_qr.png" width="102" height="102" alt="AI雷達助理官方 LINE @599erudf QR Code" loading="lazy" decoding="async" />
               </div>
               <div>
                 <h3 style="color: var(--text-main); font-size: 1.08rem; margin-bottom: 6px;">📲 手機掃碼或點擊加入官方 LINE（<code>@599erudf</code>）</h3>
@@ -494,7 +678,7 @@
 
         <!-- Channel Header Banner (Seamless Transparent Emblem) -->
         <div class="yt-header-card">
-          <img class="yt-avatar" src="assets/brand_emblem.png" alt="老趙理財局 YouTube 頻道標誌" loading="lazy" />
+          <img class="yt-avatar" src="assets/brand_emblem.webp" width="120" height="120" alt="老趙理財局 YouTube 頻道標誌" loading="lazy" decoding="async" />
           <div>
             <span class="yt-badge">▶ YOUTUBE OFFICIAL CHANNEL</span>
             <h3 style="font-size: 1.45rem; font-weight: 800; margin-bottom: 6px;">老趙理財局（@HVacation81）</h3>
@@ -517,7 +701,7 @@
         <div class="yt-grid">
           <a class="yt-ep-card" href="https://www.youtube.com/watch?v=72hQm9EG748" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/72hQm9EG748/hqdefault.jpg" alt="股價只跌三成！開融資為何40萬直接蒸發剩10萬？" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/72hQm9EG748/hqdefault.jpg" alt="股價只跌三成！開融資為何40萬直接蒸發剩10萬？" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #1</span>
               <span class="yt-play-pill">▶ 長片</span>
             </div>
@@ -530,7 +714,7 @@
 
           <a class="yt-ep-card" href="https://www.youtube.com/watch?v=qTrzRAU2jo4" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/qTrzRAU2jo4/hqdefault.jpg" alt="賺錢全買機器卻慘賠！巴菲特絕不碰這種股票！" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/qTrzRAU2jo4/hqdefault.jpg" alt="賺錢全買機器卻慘賠！巴菲特絕不碰這種股票！" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #2</span>
               <span class="yt-play-pill">▶ 長片</span>
             </div>
@@ -543,7 +727,7 @@
 
           <a class="yt-ep-card" href="https://www.youtube.com/watch?v=vDqJu8cgSr0" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/vDqJu8cgSr0/hqdefault.jpg" alt="狂飆1,300點竟是假反彈伏擊？揭穿套牢區 vs 三軍多方｜AI雷達助理9" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/vDqJu8cgSr0/hqdefault.jpg" alt="狂飆1,300點竟是假反彈伏擊？揭穿套牢區 vs 三軍多方｜AI雷達助理9" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #3</span>
               <span class="yt-play-pill">▶ 長片</span>
             </div>
@@ -556,7 +740,7 @@
 
           <a class="yt-ep-card top-hit" href="https://www.youtube.com/watch?v=HjorT1sIJew" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/HjorT1sIJew/hqdefault.jpg" alt="別再盲信 118% 抄底！單週血洗 7,641 點看懂 3 大開關不接半山腰｜AI雷達助理4" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/HjorT1sIJew/hqdefault.jpg" alt="別再盲信 118% 抄底！單週血洗 7,641 點看懂 3 大開關不接半山腰｜AI雷達助理4" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-hot">🔥 最高點閱</span>
               <span class="yt-play-pill">▶ 人氣長片</span>
             </div>
@@ -576,7 +760,7 @@
         <div class="yt-grid">
           <a class="yt-ep-card" href="https://www.youtube.com/watch?v=ZLzZXJT1E7k" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/ZLzZXJT1E7k/hqdefault.jpg" alt="比華爾街早百年！古人發明期貨保證金救命術" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/ZLzZXJT1E7k/hqdefault.jpg" alt="比華爾街早百年！古人發明期貨保證金救命術" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #1</span>
               <span class="yt-play-pill">▶ 長片</span>
             </div>
@@ -589,7 +773,7 @@
 
           <a class="yt-ep-card" href="https://www.youtube.com/watch?v=wYMaNJYf8RA" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/wYMaNJYf8RA/hqdefault.jpg" alt="爛牌也能打出王炸！看懂限制紅利的破局思維" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/wYMaNJYf8RA/hqdefault.jpg" alt="爛牌也能打出王炸！看懂限制紅利的破局思維" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #2</span>
               <span class="yt-play-pill">▶ 長片</span>
             </div>
@@ -602,7 +786,7 @@
 
           <a class="yt-ep-card" href="https://www.youtube.com/watch?v=K1MpjZ64pvM" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/K1MpjZ64pvM/hqdefault.jpg" alt="交1條鼠尾領1分錢，滿街竟跑無尾鼠" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/K1MpjZ64pvM/hqdefault.jpg" alt="交1條鼠尾領1分錢，滿街竟跑無尾鼠" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #3</span>
               <span class="yt-play-pill">▶ 長片</span>
             </div>
@@ -615,7 +799,7 @@
 
           <a class="yt-ep-card top-hit" href="https://www.youtube.com/watch?v=6xJDrLS6U5M" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/6xJDrLS6U5M/hqdefault.jpg" alt="最強戰艦首航1300米翻沉，無人敢說" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/6xJDrLS6U5M/hqdefault.jpg" alt="最強戰艦首航1300米翻沉，無人敢說" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-hot">🔥 最高點閱</span>
               <span class="yt-play-pill">▶ 人氣長片</span>
             </div>
@@ -635,7 +819,7 @@
         <div class="yt-grid">
           <a class="yt-ep-card" href="https://www.youtube.com/shorts/jiTQATqlhmc" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/jiTQATqlhmc/hqdefault.jpg" alt="德國人在石幣畫黑叉，全島居民趕緊修路" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/jiTQATqlhmc/hqdefault.jpg" alt="德國人在石幣畫黑叉，全島居民趕緊修路" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #1</span>
               <span class="yt-play-pill">⚡ Shorts</span>
             </div>
@@ -648,7 +832,7 @@
 
           <a class="yt-ep-card" href="https://www.youtube.com/shorts/zGYLppuWzUw" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/zGYLppuWzUw/hqdefault.jpg" alt="每隔兩天打爆券商，怪營業員沒算到外遇" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/zGYLppuWzUw/hqdefault.jpg" alt="每隔兩天打爆券商，怪營業員沒算到外遇" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #2</span>
               <span class="yt-play-pill">⚡ Shorts</span>
             </div>
@@ -661,7 +845,7 @@
 
           <a class="yt-ep-card" href="https://www.youtube.com/shorts/P_2bYr4jABk" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/P_2bYr4jABk/hqdefault.jpg" alt="不用電腦日送20萬餐，600萬錯1個" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/P_2bYr4jABk/hqdefault.jpg" alt="不用電腦日送20萬餐，600萬錯1個" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-new">🆕 最新上架 #3</span>
               <span class="yt-play-pill">⚡ Shorts</span>
             </div>
@@ -674,7 +858,7 @@
 
           <a class="yt-ep-card top-hit" href="https://www.youtube.com/shorts/QP1MteWIEgQ" target="_blank" rel="noopener">
             <div class="yt-thumb-wrap">
-              <img src="https://i.ytimg.com/vi/QP1MteWIEgQ/hqdefault.jpg" alt="機翼變蜂窩，數學家喊快補無洞引擎！" loading="lazy" />
+              <img src="https://i.ytimg.com/vi/QP1MteWIEgQ/hqdefault.jpg" alt="機翼變蜂窩，數學家喊快補無洞引擎！" width="480" height="360" loading="lazy" decoding="async" />
               <span class="yt-rank-badge yt-rank-hot">🔥 最高點閱</span>
               <span class="yt-play-pill">⚡ 人氣 Shorts</span>
             </div>
@@ -888,9 +1072,9 @@
       <div class="footer-grid">
         <div class="footer-col">
           <div class="footer-brand">
-            <img src="assets/brand_logo_icon.png" alt="AI雷達助理 Logo" />
+            <img src="assets/brand_logo_icon.png" width="52" height="52" alt="AI雷達助理 Logo" loading="lazy" decoding="async" />
             <div>
-              <h4 style="margin-bottom: 2px;">AI雷達助理 × 老趙理財局</h4>
+              <h3 class="footer-heading" style="margin-bottom: 2px;">AI雷達助理 × 老趙理財局</h3>
               <span style="font-size: 0.8rem; color: var(--accent);">數據看懂趨勢・故事破開財富迷局</span>
             </div>
           </div>
@@ -899,7 +1083,7 @@
         </div>
 
         <div class="footer-col">
-          <h4>客服聯絡與官方頻道</h4>
+          <h3 class="footer-heading">客服聯絡與官方頻道</h3>
           <ul>
             <li>官方 LINE 客服：<a href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">@599erudf（點擊加入）</a></li>
             <li>官方影音頻道：<a href="https://www.youtube.com/@HVacation81" target="_blank" rel="noopener">老趙理財局 YouTube（@HVacation81）</a></li>
@@ -910,7 +1094,7 @@
         </div>
 
         <div class="footer-col">
-          <h4>功能導覽與消費者政策</h4>
+          <h3 class="footer-heading">功能導覽與消費者政策</h3>
           <ul>
             <li><a href="#screeners">四大市場條件篩選器</a></li>
             <li><a href="#radars">八大自動化盤勢雷達</a></li>
@@ -992,10 +1176,6 @@
       modal.addEventListener("click", function (e) {
         if (e.target === modal) closeModal();
       });
-
-      // iOS Safari / LINE WebView 防雙指縮放與誤觸變形鎖定
-      document.addEventListener("gesturestart", function (e) { e.preventDefault(); }, { passive: false });
-      document.addEventListener("gesturechange", function (e) { e.preventDefault(); }, { passive: false });
     })();
   </script>
 </body>
