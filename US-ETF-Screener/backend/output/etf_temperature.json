@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:07:44",
+  "updated_at": "2026-12-27T03:07:16",
   "daily": {
     "temperature": 66.38,
     "label": "偏熱",
@@ -32,7 +32,7 @@
     }
   },
   "1h": {
-    "temperature": 69.0,
+    "temperature": 69.01,
     "label": "偏熱",
     "components": {
       "above_ma": {
@@ -41,9 +41,9 @@
         "detail": ">20: 4037 | >60: 3443 | >240: 1943"
       },
       "macd_positive": {
-        "value": 81.04,
+        "value": 81.06,
         "weight": 20,
-        "detail": "MACD+ 4055/5004"
+        "detail": "MACD+ 4056/5004"
       },
       "turtle_net": {
         "value": 57.36,
