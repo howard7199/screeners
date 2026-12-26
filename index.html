@@ -3,204 +3,389 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI雷達助理｜公開市場金融數據篩選與風險試算軟體服務</title>
-  <meta name="description" content="AI雷達助理提供台美股公開市場數據多因子條件篩選器、多檔歷史走勢視覺化比較工具、投資組合風險試算中心與 LINE 自動化財經資訊摘要服務。純資訊數據工具，非投資顧問。" />
-  <meta name="theme-color" content="#0d1b2a" />
+  <title>AI雷達助理 × 老趙理財局｜台美股公開數據篩選・八大盤勢雷達・風險試算軟體平台</title>
+  <meta name="description" content="AI雷達助理結合老趙理財局數據思維，提供台美股四大市場條件篩選器、八大自動化盤勢數據雷達、10年多檔歷史走勢比較、投資組合風控中心與官方手機雷達介面。純資訊數據軟體工具，非投資顧問。" />
+  <meta name="theme-color" content="#0a1624" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AI雷達助理 × 老趙理財局｜數據看懂趨勢・故事破開財富迷局" />
+  <meta property="og:description" content="橫跨 9,100+ 檔台美股與 ETF 公開數據篩選器、八大盤勢雷達與 10 秒部位風控試算系統。" />
+  <meta property="og:image" content="https://howard7199.github.io/screeners/assets/brand_banner_wide.jpg" />
+  <link rel="icon" type="image/png" href="assets/brand_logo_icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="storefront.css" />
 </head>
 <body>
+  <!-- Sticky Brand Header -->
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">📡</span>
-        <span>AI雷達助理</span>
+        <img class="brand-avatar" src="assets/brand_logo_icon.png" alt="AI雷達助理 × 老趙理財局 Logo" />
+        <span class="brand-text">
+          <span>AI雷達助理</span>
+          <span class="brand-sub">老趙理財局數據工具生態系</span>
+        </span>
       </a>
       <nav class="nav-links" aria-label="主導覽">
-        <a href="#features">服務介紹</a>
-        <a href="#mobile-radar">手機雷達介面</a>
-        <a href="#pricing">方案與定價</a>
-        <a href="#youtube">老趙理財局</a>
+        <a href="#screeners">四大篩選器</a>
+        <a href="#radars">八大雷達</a>
+        <a href="#tools">風控與比較</a>
+        <a href="#mobile-radar">手機雷達頁</a>
+        <a href="#youtube">YouTube 節目</a>
+        <a href="#pricing">訂閱方案</a>
         <a href="refund.html">退費與取消政策</a>
-        <a href="#contact">聯絡我們</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- Flagship Hero & Panoramic Brand Banner -->
     <section class="hero">
       <div class="container">
-        <span class="hero-badge">數位資訊軟體服務・純公開數據整理工具</span>
-        <h1>一站式公開市場數據整理與<br><span class="highlight">風險紀律試算工具平台</span></h1>
-        <p class="hero-sub">
-          <strong>AI雷達助理</strong>將台股、美股與 ETF 公開市場數據整合為高效率網頁分析工具與 LINE 自動化資訊摘要，協助使用者快速檢視大盤熱度、歷史統計指標、跨市場走勢與個人部位風險控管。
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#pricing">查看訂閱方案與定價</a>
-          <a class="btn btn-outline" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">加入官方 LINE（@599erudf）</a>
-          <a class="btn btn-outline" href="https://www.youtube.com/@HVacation81" target="_blank" rel="noopener">▶ 老趙理財局 YouTube</a>
+        <div class="hero-top">
+          <div class="hero-logo-wrap">
+            <img class="hero-logo-img" src="assets/brand_logo.jpg" alt="老趙理財局 × AI雷達助理官方標誌" />
+          </div>
+          <div class="hero-copy">
+            <span class="hero-badge">📡 數位資訊軟體授權平台｜純公開市場數據視覺化工具</span>
+            <h1>數據看懂趨勢<br /><span class="highlight">故事破開財富迷局</span></h1>
+            <p class="hero-sub">
+              <strong>AI雷達助理</strong>為《老趙理財局》官方研發之金融公開數據整理平台，將超過 <strong>9,100+ 檔台美股與 ETF 公開資料</strong>轉化為「四大市場篩選器、八大自動化數據雷達、多檔歷史走勢比較與 10 秒部位風控試算中心」，搭配手機 LINE 圖文雷達頁面，隨時用客觀數據建立配置紀律。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#pricing">查看訂閱方案（NT$499 起）</a>
+              <a class="btn btn-outline" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">加入官方 LINE（@599erudf）</a>
+              <a class="btn btn-youtube" href="#youtube">▶ 觀看已上線 YouTube 節目</a>
+            </div>
+          </div>
         </div>
 
+        <!-- Panoramic Brand Banner (1.0x Static for QR scannability) -->
+        <div class="brand-banner-frame">
+          <img class="banner-static" src="assets/brand_banner_wide.jpg" alt="老趙理財局 × AI雷達助理：AI看盤、盤勢雷達、商業邏輯、破局思維與官方 LINE @599erudf 掃碼加入" />
+        </div>
+
+        <!-- 4 Core Brand Pillars Navigation -->
+        <div class="pillar-bar">
+          <a class="pillar-chip" href="#screeners">
+            <div><span class="en">AI CHARTING</span>📊 AI 看盤・四大篩選器</div>
+            <span>→</span>
+          </a>
+          <a class="pillar-chip" href="#radars">
+            <div><span class="en">MARKET RADAR</span>🛰️ 盤勢雷達・八大掃描</div>
+            <span>→</span>
+          </a>
+          <a class="pillar-chip" href="#tools">
+            <div><span class="en">RISK DISCIPLINE</span>🛡️ 部位風控・走勢比較</div>
+            <span>→</span>
+          </a>
+          <a class="pillar-chip" href="#youtube">
+            <div><span class="en">BUSINESS MOAT &amp; ALPHA</span>🎬 商業邏輯・破局節目</div>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- 4 Key Metrics Bar (Explicitly clarifying Paid Non-Cancel vs Cancel Next Renewal) -->
         <div class="metrics-bar">
           <div class="metric-item">
-            <div class="metric-num">9,100+</div>
+            <div class="metric-num">9,100+ 檔</div>
             <div class="metric-label">台美股與 ETF 公開數據涵蓋</div>
           </div>
           <div class="metric-item">
-            <div class="metric-num">3,500+</div>
-            <div class="metric-label">跨市場 10 年週線走勢比較</div>
+            <div class="metric-num">8 大雷達</div>
+            <div class="metric-label">盤前・盤中・盤後自動化數據整理</div>
           </div>
           <div class="metric-item">
             <div class="metric-num">24 小時內</div>
-            <div class="metric-label">付款確認後快速開通權限</div>
+            <div class="metric-label">付款確認後快速開通數位權限</div>
           </div>
           <div class="metric-item">
-            <div class="metric-num">隨時可取消</div>
-            <div class="metric-label">支援信用卡自動續約・零違約金</div>
+            <div class="metric-num">可取消下期續訂</div>
+            <div class="metric-label">已付款當期不取消｜可停次期扣款</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Core Software Modules -->
-    <section id="features" class="section section-alt">
+    <!-- Section 1: 4 Major Market Screeners -->
+    <section id="screeners" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">SOFTWARE MODULES</div>
-          <h2>核心數位工具與服務內容</h2>
-          <p>所有付費方案均包含以下四大模組完整使用權限與手機圖解版操作說明書，透過瀏覽器與官方 LINE 即可跨裝置使用。</p>
+          <div class="section-tag">FOUR MARKET SCREENERS</div>
+          <h2>台美股「四大市場條件篩選器」深度介紹</h2>
+          <p>將龐雜的財務報表、均線排列、籌碼流向與市場冷熱度濃縮成標準化介面，支援一鍵條件快篩與類股熱力圖檢視，附 33 頁手機彩色圖解操作手冊。</p>
+        </div>
+
+        <div class="screener-grid">
+          <article class="screener-card">
+            <img class="screener-shot" src="assets/screener_tw_stock.png" alt="台股個股篩選器市場溫度計實機畫面" loading="lazy" />
+            <div class="screener-info">
+              <span class="screener-badge">🇹🇼 台股全市場｜2,370+ 檔</span>
+              <h3>1. 台股個股條件篩選器</h3>
+              <p>完整涵蓋上市、上櫃與興櫃公開數據，每日收盤後（15:30）自動同步最新價格、籌碼與公開資訊觀測站月營收。</p>
+              <ul class="feature-list">
+                <li><strong>市場溫度計：</strong>綜合三軍排列、站上均線比、MACD、波動率、海龜突破與法人情緒量化大盤冷熱</li>
+                <li><strong>四因子 0～100 分位數：</strong>客觀整理動能、品質、估值、成長公開財務指標</li>
+                <li><strong>三軍陣列均線：</strong>前鋒(20MA)、中軍(60MA)、後衛(240MA)結構與類股熱力圖</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="screener-card">
+            <img class="screener-shot" src="assets/screener_tw_etf.png" alt="台股 ETF 篩選器市場溫度計實機畫面" loading="lazy" />
+            <div class="screener-info">
+              <span class="screener-badge">🇹🇼 台股 ETF 全收錄｜360+ 檔</span>
+              <h3>2. 台股 ETF 折溢價與數據篩選器</h3>
+              <p>專為台灣掛牌股票型、高股息、債券型、海外主題型 ETF 設計之淨值折溢價與籌碼統計工具。</p>
+              <ul class="feature-list">
+                <li><strong>即時折溢價％監測：</strong>對比市價與投信公告淨值，一眼辨識溢價過熱或折價區間</li>
+                <li><strong>殖利率歷史位階：</strong>自動統計配息率於歷史分佈之相對百分位數</li>
+                <li><strong>法人籌碼動向：</strong>彙整外資與投信近 5 日淨買賣超股數與技術均線位階</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="screener-card">
+            <img class="screener-shot" src="assets/screener_us_stock.png" alt="美股個股篩選器市場溫度計實機畫面" loading="lazy" />
+            <div class="screener-info">
+              <span class="screener-badge">🇺🇸 美股核心龍頭｜S&amp;P 500</span>
+              <h3>3. 美股個股多因子篩選器</h3>
+              <p>鎖定美股最具代表性之 S&amp;P 500 指標企業，美股交易時段（22:00～05:00）每小時自動刷新最新報價。</p>
+              <ul class="feature-list">
+                <li><strong>VIX 與買賣權比率溫度計：</strong>整合恐慌指數與選擇權市場情緒指標</li>
+                <li><strong>基本面深度展開：</strong>點擊即可檢視 PE 本益比、ROE 股東權益報酬率與淨利率</li>
+                <li><strong>歷史統計回測：</strong>呈現不同均線排列結構於過去歷史資料之客觀勝率統計</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="screener-card">
+            <img class="screener-shot" src="assets/screener_us_etf.png" alt="美股 ETF 篩選器市場溫度計實機畫面" loading="lazy" />
+            <div class="screener-info">
+              <span class="screener-badge">🇺🇸 全球規模最齊全｜5,900+ 檔</span>
+              <h3>4. 美股 ETF 13 大策略篩選器</h3>
+              <p>收錄近六千檔美國掛牌 ETF，依資產屬性與策略細分 13 大類別，跨國資產配置研究一頁掌握。</p>
+              <ul class="feature-list">
+                <li><strong>13 大策略分類：</strong>涵蓋股票指數、債券、配息、因子策略、緩衝型、選擇權策略、商品與主題型</li>
+                <li><strong>成本與規模透明化：</strong>清楚列出總費用率（Expense Ratio）與資產管理規模（AUM）</li>
+                <li><strong>雙週期溫度計：</strong>支援日線與小時線技術動能與海龜通道突破統計</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 28px;">
+          <a class="btn btn-outline" href="Screeners-Docs/Screeners_Manual_Mobile.pdf" target="_blank" rel="noopener">📖 立即預覽《四大市場篩選器・33 頁手機圖解版說明書 PDF》→</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 8 Major Automated Data Radars -->
+    <section id="radars" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">EIGHT AUTOMATED RADARS</div>
+          <h2>八大自動化盤勢與主題數據雷達</h2>
+          <p>系統於背景全天候定時彙整公開市場行情、法人籌碼與財報公告，會員隨時可於官方 LINE 圖文選單或輸入關鍵字調閱最新數據摘要圖卡。</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="radar-card">
+            <div class="radar-top">
+              <span class="radar-icon">🌅</span>
+              <span class="radar-schedule">每日 06:00 / 19:00 / 23:30</span>
+            </div>
+            <h3>1. 三時段盤勢戰情雷達</h3>
+            <p>晨間彙整昨夜美股收盤與總經數據；晚間總結台股三大法人籌碼結構；深夜提供全球市場收盤重點整理。</p>
+            <div class="radar-cmd">📲 LINE 自動定時推播摘要</div>
+          </article>
+
+          <article class="radar-card">
+            <div class="radar-top">
+              <span class="radar-icon">🤖</span>
+              <span class="radar-schedule">每日定時更新</span>
+            </div>
+            <h3>2. AI 產業與供應鏈雷達</h3>
+            <p>追蹤全球 AI 算力、晶圓製造、先進封裝、散熱電力與雲端伺服器供應鏈之公開產經新聞與類股資金流向統計。</p>
+            <div class="radar-cmd">📲 LINE 選單點選「產業雷達」</div>
+          </article>
+
+          <article class="radar-card">
+            <div class="radar-top">
+              <span class="radar-icon">🗽</span>
+              <span class="radar-schedule">美股收盤更新</span>
+            </div>
+            <h3>3. 美股全域與 20 大板塊雷達</h3>
+            <p>彙整道瓊、標普、那指、費半四大指數表現，以及美股 20 大核心產業族群之強弱輪動與成交熱度數據。</p>
+            <div class="radar-cmd">📲 LINE 選單點選「美股雷達」</div>
+          </article>
+
+          <article class="radar-card">
+            <div class="radar-top">
+              <span class="radar-icon">🌐</span>
+              <span class="radar-schedule">每日 21:00 更新</span>
+            </div>
+            <h3>4. 全市場 ETF 量化指標雷達</h3>
+            <p>針對台灣掛牌 250+ 檔 ETF 自動運算布林通道、RSI、MACD、夏普比率與最大歷史回撤等 15 項以上統計數值。</p>
+            <div class="radar-cmd">📲 LINE 輸入關鍵字即時調閱</div>
+          </article>
+
+          <article class="radar-card">
+            <div class="radar-top">
+              <span class="radar-icon">📊</span>
+              <span class="radar-schedule">定期審核與異動追蹤</span>
+            </div>
+            <h3>5. 主動型與權值 ETF 成分雷達</h3>
+            <p>追蹤主動型 ETF 公開公告之持股權重顯著變化，以及台灣大型權值指數季度換股審核前之市值排名邊緣統計。</p>
+            <div class="radar-cmd">📲 重大結構異動時彙整呈現</div>
+          </article>
+
+          <article class="radar-card">
+            <div class="radar-top">
+              <span class="radar-icon">🚀</span>
+              <span class="radar-schedule">盤後技術結構掃描</span>
+            </div>
+            <h3>6. 多方動能結構掃描雷達</h3>
+            <p>依據嚴格之均線多頭排列、成交量能放大與突破區間等客觀量化條件進行數據篩選；若市場無符合條件則維持零雜訊。</p>
+            <div class="radar-cmd">📲 LINE 圖文選單一鍵查閱</div>
+          </article>
+
+          <article class="radar-card">
+            <div class="radar-top">
+              <span class="radar-icon">🎯</span>
+              <span class="radar-schedule">量價波動統計</span>
+            </div>
+            <h3>7. 盤中量價波動統計雷達</h3>
+            <p>自動統計市場中成交量顯著放大、日內振幅較高及周轉率活躍之族群與公開量價結構數據，輔助觀察市場熱度。</p>
+            <div class="radar-cmd">📲 LINE 圖文選單一鍵查閱</div>
+          </article>
+
+          <article class="radar-card">
+            <div class="radar-top">
+              <span class="radar-icon">🚨</span>
+              <span class="radar-schedule">每日 20:30 財報掃描</span>
+            </div>
+            <h3>8. 財務與籌碼風險警示雷達</h3>
+            <p>檢索公開資訊觀測站資料，自動標示每股淨值偏低、大股東設質比例過高、融券異常或均線破位之客觀防禦避雷數據。</p>
+            <div class="radar-cmd">📲 LINE 圖文選單一鍵查閱</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Risk Control, Trend Compare & OCR Portfolio Check -->
+    <section id="tools" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">DISCIPLINE &amp; ANALYTICS</div>
+          <h2>三大進階分析與個人風險紀律系統</h2>
+          <p>看懂市場數據後，更重要的是「檢查配置是否假分散」與「下單前算清楚安全部位規模」。</p>
         </div>
 
         <div class="grid-3">
           <article class="card">
-            <img class="card-cover" src="Screeners-Docs/manual_cover_v2.jpg" alt="台美股四大市場篩選器工具預覽" loading="lazy" />
-            <h3>1. 四大市場條件篩選器</h3>
-            <p>整合台股個股、台股 ETF、美股 S&amp;P 500 成分股與美股 ETF 公開歷史與盤後數據，依客觀統計指標快速篩選分類。</p>
-            <ul class="feature-list">
-              <li>市場溫度計：視覺化呈現大盤歷史位階與波動熱度</li>
-              <li>多因子分位數評分：整理動能、品質、估值、成長公開財務數據</li>
-              <li>均線結構與類股資金熱力圖，節省人工查表時間</li>
-              <li>台股每日盤後更新、美股交易時段定時刷新價格</li>
-            </ul>
-            <a class="card-link" href="Screeners-Docs/Screeners_Manual_Mobile.pdf" target="_blank" rel="noopener">📖 瀏覽操作說明書預覽（PDF）→</a>
-          </article>
-
-          <article class="card">
             <img class="card-cover" src="Trend-Compare/docs/manual_cover.jpg" alt="多檔歷史走勢比較工具預覽" loading="lazy" />
-            <h3>2. 多檔歷史走勢比較工具</h3>
-            <p>將跨市場股票、ETF 與指數標準化至相同起點（0%），同時進行多檔歷史績效與統計風險檢視。</p>
+            <h3>📈 多檔歷史走勢比較系統</h3>
+            <p>支援台股、美股、ETF 與主要指數共 3,500+ 檔標的，將起點統一歸零（0%），最多 6 檔同圖表疊加比較。</p>
             <ul class="feature-list">
-              <li>支援最多 6 檔標的同圖表疊加對照</li>
-              <li>提供 10 年還原權息週線歷史資料</li>
-              <li>自動計算區間報酬率、年化波動度、最大歷史回檔</li>
-              <li>內建 Beta 係數與相關係數矩陣，檢視配置分散度</li>
+              <li>10 年還原除權息週線，真實呈現長期含息總報酬</li>
+              <li>一次列出區間報酬率、年化波動度、最大歷史回檔與 Beta 值</li>
+              <li><strong>相關係數矩陣：</strong>一眼看穿手上的多檔標的是否同漲同跌「假分散」</li>
             </ul>
-            <a class="card-link" href="Trend-Compare/docs/TrendCompare_Manual_Mobile.pdf" target="_blank" rel="noopener">📖 瀏覽操作說明書預覽（PDF）→</a>
+            <a class="card-link" href="Trend-Compare/docs/TrendCompare_Manual_Mobile.pdf" target="_blank" rel="noopener">📖 開啟走勢比較圖解說明書（PDF）→</a>
           </article>
 
           <article class="card">
-            <img class="card-cover" src="Risk-Control-Center/docs/manual_cover.jpg" alt="投資組合風險試算中心預覽" loading="lazy" />
-            <h3>3. 投資組合風險試算中心</h3>
-            <p>以數學公式輔助使用者進行下單前部位規模試算與風險紀律檢核，所有個人配置數據皆僅存於使用者裝置本機。</p>
+            <img class="card-cover" src="Risk-Control-Center/docs/manual_cover.jpg" alt="投資組合風控中心預覽" loading="lazy" />
+            <h3>🛡️ 投資組合風控中心</h3>
+            <p>下單前 10 秒鐘，用數學公式算出符合自身風險承受度的參考部位規模，徹底落實風控紀律。</p>
             <ul class="feature-list">
-              <li>輸入總資金、停損比例與風險預算，即時試算參考股數</li>
-              <li>單筆停損上限與風報比檢核清單</li>
-              <li>產業配置集中度與歷史回撤壓力試算</li>
-              <li>隱私優先設計：不需綁定券商帳號、資料留存本機瀏覽器</li>
+              <li><strong>單筆 2% 停損底線：</strong>依總資金與停損價差自動反推最大安全股數／張數</li>
+              <li><strong>三題紀律檢核：</strong>停損位置、5 檔不同產業分倉、1:3 風險報酬比</li>
+              <li><strong>本機隱私架構：</strong>試算資料僅存於您個人裝置瀏覽器，不需綁定券商帳號</li>
             </ul>
-            <a class="card-link" href="Risk-Control-Center/docs/RiskControl_Manual_Mobile.pdf" target="_blank" rel="noopener">📖 瀏覽操作說明書預覽（PDF）→</a>
-          </article>
-        </div>
-
-        <div class="grid-2" style="margin-top: 24px;">
-          <article class="card">
-            <h3>4. LINE 官方帳號自動化數據摘要</h3>
-            <p>整合官方 LINE 帳號（<code>@599erudf</code>），提供自動化公開市場資訊整理與工具快速入口，免去繁雜設定。</p>
-            <ul class="feature-list">
-              <li>每日盤前／盤後公開總經與大盤數據自動化彙整摘要</li>
-              <li>對話框輸入關鍵字（如「篩選器」、「比較」、「風控」）即時領取專屬工具通行連結</li>
-              <li>技術指標數值查詢、公開財報與月營收數據整理</li>
-              <li>附贈三份完整手機彩色圖解版 PDF 操作手冊</li>
-            </ul>
+            <a class="card-link" href="Risk-Control-Center/docs/RiskControl_Manual_Mobile.pdf" target="_blank" rel="noopener">📖 開啟風控中心 62 頁說明書（PDF）→</a>
           </article>
 
           <article class="card">
-            <h3>5. 服務定位與使用邊界說明</h3>
-            <p>為保障雙方權益並遵循中華民國相關法令，本平台明確界定服務性質為<strong>純資訊軟體與數據視覺化工具</strong>。</p>
+            <img class="card-cover" src="Screeners-Docs/manual_cover_v2.jpg" alt="LINE 即時數據查詢與持股結構整理" loading="lazy" />
+            <h3>🩺 即時數據查詢與庫存截圖 OCR</h3>
+            <p>不必在多個財經網站間來回切換，直接在官方 LINE 對話框即可完成公開數據檢索與投組結構盤點。</p>
             <ul class="feature-list">
-              <li>所有數據皆源自公開市場歷史資料之程式自動彙整與統計運算</li>
-              <li>本平台不提供任何證券投資顧問服務、個股買賣建議或代客操作</li>
-              <li>不涉及任何保證獲利承諾，使用者須自行獨立判斷並承擔交易風險</li>
-              <li>所有方案皆清楚載明週期金額與取消方式，無隱藏費用與綁約違約金</li>
+              <li><strong>即時公開數據彙整：</strong>輸入代號快速調閱均線位階、技術指標數值、月營收與公開券商報告摘要</li>
+              <li><strong>OCR 圖片辨識整理：</strong>上傳庫存清單截圖，自動辨識標的並彙整產業集中度與客觀技術面位階統計</li>
+              <li>所有回覆均附明確數據來源與風險提示，純供個人研究整理參考</li>
             </ul>
+            <a class="card-link" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">📲 前往官方 LINE 體驗互動功能 →</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Official Mobile Radar Interface -->
+    <!-- Section 4: Official Mobile Radar Interface + Static 1:1 LINE QR -->
     <section id="mobile-radar" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">MOBILE RADAR EXPERIENCE</div>
+          <div class="section-tag">OFFICIAL MOBILE RADAR PAGE</div>
           <h2>官方雷達手機專屬頁面・免裝 App 一指直達</h2>
-          <p>專為手機直式螢幕打造！加入官方 LINE（<code>@599erudf</code>）即可於手機開啟 11 格專屬圖文雷達介面，結合響應式網頁工具，隨時隨地掌握台美股公開數據。</p>
+          <p>專為手機單手操作設計！打開官方 LINE（<code>@599erudf</code>）底部即內建 11 格雷達與工具面板，點擊即開手機響應式網頁與視覺化數據圖卡。</p>
         </div>
 
         <div class="mobile-showcase">
-          <!-- Smartphone Mockup mirroring @599erudf Rich Menu -->
+          <!-- Smartphone UI Mockup -->
           <div class="phone-frame" aria-label="AI雷達助理官方手機介面示意圖">
             <div class="phone-notch"></div>
             <div class="phone-screen">
               <div class="phone-topbar">
-                <span>📡 AI雷達助理</span>
+                <span class="phone-topbar-brand">
+                  <img src="assets/brand_logo_icon.png" alt="Logo" />
+                  <span>AI雷達助理</span>
+                </span>
                 <span class="oa-tag">@599erudf</span>
               </div>
               <div class="phone-chat">
                 <div class="chat-card">
-                  <div class="chat-card-title">📊 每日公開數據雷達圖卡</div>
-                  盤前／盤後自動彙整大盤溫度計、台美股類股輪動與技術結構統計，單指點擊下方圖文選單即刻回覆手機好讀圖卡。
+                  <div class="chat-card-title">📡 官方手機雷達戰情面板</div>
+                  盤前／盤後自動推播市場溫度與產業數據摘要；點擊下方 11 格專屬按鈕，秒開四大篩選器、風控試算與五大主題雷達圖卡。
                   <div class="chat-pill-row">
                     <span class="chat-pill">免下載 App</span>
                     <span class="chat-pill">iOS / Android 通用</span>
-                    <span class="chat-pill">手機直式排版</span>
+                    <span class="chat-pill">手機直式大字版</span>
                   </div>
                 </div>
               </div>
               <div class="richmenu-box">
                 <div class="rm-grid-6">
-                  <a class="rm-tile rm-cyan" href="#features">
+                  <a class="rm-tile rm-cyan" href="#screeners">
                     <span class="rm-ico">🔍</span>
                     <span class="rm-lbl">四大篩選器</span>
-                    <span class="rm-sub">台美股・ETF 條件篩選</span>
+                    <span class="rm-sub">台美股・ETF 快篩</span>
                   </a>
-                  <a class="rm-tile rm-purple" href="#features">
+                  <a class="rm-tile rm-purple" href="#tools">
                     <span class="rm-ico">💬</span>
                     <span class="rm-lbl">數據查詢</span>
-                    <span class="rm-sub">公開財報與技術數值</span>
+                    <span class="rm-sub">公開財報與技術值</span>
                   </a>
-                  <a class="rm-tile rm-coral" href="#features">
+                  <a class="rm-tile rm-coral" href="#tools">
                     <span class="rm-ico">🛡️</span>
                     <span class="rm-lbl">風控中心</span>
-                    <span class="rm-sub">試算安全部位規模</span>
+                    <span class="rm-sub">10 秒算安全部位</span>
                   </a>
-                  <a class="rm-tile rm-green" href="#features">
+                  <a class="rm-tile rm-green" href="#tools">
                     <span class="rm-ico">📈</span>
                     <span class="rm-lbl">走勢比較</span>
-                    <span class="rm-sub">多檔歷史走勢對照</span>
+                    <span class="rm-sub">多檔 10 年同圖比</span>
                   </a>
                   <a class="rm-tile rm-violet" href="#pricing">
                     <span class="rm-ico">💎</span>
                     <span class="rm-lbl">訂閱方案</span>
-                    <span class="rm-sub">立即解鎖全部功能</span>
+                    <span class="rm-sub">立即解鎖全功能</span>
                   </a>
-                  <a class="rm-tile rm-amber" href="https://www.youtube.com/@HVacation81" target="_blank" rel="noopener">
+                  <a class="rm-tile rm-amber" href="#youtube">
                     <span class="rm-ico">🎬</span>
                     <span class="rm-lbl">影片解析</span>
-                    <span class="rm-sub">老趙理財局 YouTube</span>
+                    <span class="rm-sub">老趙理財局節目</span>
                   </a>
                 </div>
                 <div class="rm-radars-5">
@@ -210,15 +395,15 @@
                   </div>
                   <div class="rm-circle-item">
                     <div class="rm-circle c-red">🎯</div>
-                    <div class="rm-circle-lbl">短線波動</div>
+                    <div class="rm-circle-lbl">量價波動</div>
                   </div>
                   <div class="rm-circle-item">
                     <div class="rm-circle c-gold">🚀</div>
-                    <div class="rm-circle-lbl">動能強勢</div>
+                    <div class="rm-circle-lbl">動能結構</div>
                   </div>
                   <div class="rm-circle-item">
                     <div class="rm-circle c-cyan">📉</div>
-                    <div class="rm-circle-lbl">弱勢警示</div>
+                    <div class="rm-circle-lbl">風險警示</div>
                   </div>
                   <div class="rm-circle-item">
                     <div class="rm-circle c-green">🗽</div>
@@ -229,198 +414,383 @@
             </div>
           </div>
 
-          <!-- Right Feature Explanations -->
+          <!-- Right Feature Cards + 100% Static Scannable QR Code -->
           <div class="mobile-features">
             <div class="mobile-feature-card">
-              <h3>📱 一指切換 6 大核心工具與影音教學</h3>
-              <p>免安裝任何外部 App、不佔手機空間！打開官方 LINE 底部圖文選單，即可一鍵開啟<strong>四大市場篩選器、多檔走勢比較、投資組合風控中心、即時公開數據查詢、訂閱方案管理</strong>，以及直連《老趙理財局》財經影音解析頻道。</p>
+              <h3>📱 上排 6 大工具快捷鍵：3 秒打開手機版網頁系統</h3>
+              <p>點擊圖文選單即可自動核發專屬加密通行連結，直接用手機瀏覽器開啟<strong>四大市場篩選器、多檔走勢比較、投資組合風控中心</strong>，字體針對熟齡與手機閱讀放大優化，通勤也能輕鬆檢視數據。</p>
             </div>
 
             <div class="mobile-feature-card">
-              <h3>🛰️ 五大主題自動化數據雷達圖卡</h3>
-              <p>下方五顆雷達快捷按鈕串聯背景自動化公開數據掃描引擎——包含<strong>產業雷達（晨間／盤後總經與類股資金整理）、短線波動雷達、動能強勢雷達、弱勢風險雷達與美股雷達</strong>；點擊後即時回傳專為手機設計的視覺化摘要圖卡（純公開數據統計，非投資建議）。</p>
+              <h3>🛰️ 下排 5 大主題雷達鈕：隨點隨看高畫質摘要圖卡</h3>
+              <p>將複雜數據繪製成手機一頁式視覺化圖卡（產業雷達、量價波動、動能結構、風險警示、美股雷達），不需自己寫公式抓資料，點一下立即掌握當日公開市場統計重點。</p>
             </div>
 
-            <div class="mobile-feature-card">
-              <h3>⚡ 全系列手機版響應式網頁（Mobile-First Web）</h3>
-              <p>透過 LINE 領取專屬加密連結後，可直接於手機瀏覽器操作完整網頁版四大篩選器、10 年週線多檔走勢圖表與 10 秒部位風控試算表，字體清晰、單手好滑，並附三份手機直式圖解版 PDF 說明書隨查隨用。</p>
-            </div>
-
-            <div>
-              <a class="btn btn-primary" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">立即加入官方 LINE 體驗手機雷達頁面 →</a>
+            <!-- 100% Static 1:1 QR Code Block -->
+            <div class="qr-join-card">
+              <div class="qr-box-static">
+                <img class="qr-static" src="assets/line_qr.png" alt="AI雷達助理官方 LINE @599erudf QR Code" />
+              </div>
+              <div>
+                <h3 style="color: var(--text-main); font-size: 1.08rem; margin-bottom: 6px;">📲 手機掃碼或點擊加入官方 LINE（<code>@599erudf</code>）</h3>
+                <p style="font-size: 0.91rem; color: var(--text-sub); margin-bottom: 12px;">首次加入自動解鎖 <strong>7 日全功能先行體驗</strong>，立即在手機上實測四大篩選器、風控中心與雷達面板！</p>
+                <a class="btn btn-primary btn-sm" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">點擊開啟 LINE 加入好友 →</a>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Pricing -->
-    <section id="pricing" class="section section-alt">
+    <!-- Section 5: Live YouTube Episodes Showcase (老趙理財局) -->
+    <section id="youtube" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">TRANSPARENT PRICING</div>
+          <div class="section-tag">OFFICIAL YOUTUBE PROGRAMS</div>
+          <h2>《老趙理財局》已上線 YouTube 節目與工具實戰解析</h2>
+          <p>我們把生硬的風險控管、統計學盲點與商業護城河拍成好看的故事與實機操作示範，點擊下方任一節目即可直接前往 YouTube 觀看。</p>
+        </div>
+
+        <!-- Channel Header Banner -->
+        <div class="yt-header-card">
+          <img class="yt-avatar" src="assets/brand_logo.jpg" alt="老趙理財局 YouTube 頻道標誌" loading="lazy" />
+          <div>
+            <span class="yt-badge">▶ YOUTUBE OFFICIAL CHANNEL</span>
+            <h3 style="font-size: 1.45rem; font-weight: 800; margin-bottom: 6px;">老趙理財局（@HVacation81）</h3>
+            <p style="color: var(--text-sub); font-size: 0.95rem;">以真實歷史商業故事拆解企業護城河與人性盲點，並結合《AI雷達助理》公開數據工具示範如何避開高槓桿與假分散陷阱。</p>
+            <div class="yt-chips">
+              <span class="yt-chip">📺 週一／三／五 18:30｜深度商業故事與風控長片</span>
+              <span class="yt-chip">⚡ 週二／四／六／日 12:00｜《老趙的小劇場》財經短影音</span>
+            </div>
+          </div>
+          <div>
+            <a class="btn btn-youtube" href="https://www.youtube.com/@HVacation81" target="_blank" rel="noopener">▶ 前往頻道首頁訂閱 →</a>
+          </div>
+        </div>
+
+        <!-- Series 1: AI Radar & Risk Control Long Videos -->
+        <div class="yt-series-title">
+          <h3>📡 系列一：《AI 雷達助理》風險控管與數據篩選實戰長片</h3>
+          <span>每集皆對應平台內建工具之實務風險觀念</span>
+        </div>
+        <div class="yt-grid">
+          <a class="yt-ep-card" href="https://www.youtube.com/watch?v=72hQm9EG748" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/72hQm9EG748/hqdefault.jpg" alt="股價只跌三成！開融資為何40萬直接蒸發剩10萬？" loading="lazy" />
+              <span class="yt-play-pill">▶ 長片觀看</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🛡️ 對應：風控中心・槓桿回撤</span>
+              <h4>股價只跌三成！開融資為何 40 萬直接蒸發剩 10 萬？</h4>
+              <p>透過歷史案例拆解高槓桿維持率斷頭風險，理解下單前控管部位的必要性。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/watch?v=qTrzRAU2jo4" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/qTrzRAU2jo4/hqdefault.jpg" alt="賺錢全買機器卻慘賠！巴菲特絕不碰這種股票！" loading="lazy" />
+              <span class="yt-play-pill">▶ 長片觀看</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🔍 對應：四大篩選器・品質因子</span>
+              <h4>賺錢全買機器卻慘賠！巴菲特絕不碰這種股票！</h4>
+              <p>從資本支出與自由現金流故事，看懂篩選器「品質與估值因子」背後的財務邏輯。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/watch?v=vDqJu8cgSr0" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/vDqJu8cgSr0/hqdefault.jpg" alt="狂飆1,300點竟是假反彈伏擊？揭穿套牢區 vs 三軍多方｜AI雷達助理9" loading="lazy" />
+              <span class="yt-play-pill">▶ 長片觀看</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">📊 對應：市場溫度計・三軍陣列</span>
+              <h4>狂飆 1,300 點卻抄底破底？看懂均線糾結區 vs 三軍多方結構</h4>
+              <p>實機示範如何利用篩選器辨識 20/60/240MA 均線結構並搭配 2% 停損鐵律。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/watch?v=Kw-NHvtRLiU" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/Kw-NHvtRLiU/hqdefault.jpg" alt="前天飆3,310、隔天殺3,440雙巴斷頭！看對議題開錯槓桿照破產｜AI雷達助理8" loading="lazy" />
+              <span class="yt-play-pill">▶ 長片觀看</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🛰️ 對應：盤勢雷達・波動控管</span>
+              <h4>劇烈震盪雙巴啟示錄：看對方向卻開錯槓桿為何照樣出局？</h4>
+              <p>探討國際政經消息引發劇烈震盪時，如何透過市場溫度計與零槓桿紀律保護本金。</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Series 2: Business Moat & Alpha Mindset Long Videos -->
+        <div class="yt-series-title">
+          <h3>🏛️ 系列二：《老趙理財局》商業邏輯護城河與統計破局思維</h3>
+          <span>從經典商業史與行為經濟學培養獨立判斷力</span>
+        </div>
+        <div class="yt-grid">
+          <a class="yt-ep-card" href="https://www.youtube.com/watch?v=mOfXCQpREN8" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/mOfXCQpREN8/hqdefault.jpg" alt="熱狗40年不漲價，好市多躺賺48億" loading="lazy" />
+              <span class="yt-play-pill">▶ 長片觀看</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🏛️ 商業邏輯・企業護城河</span>
+              <h4>熱狗 40 年不漲價，好市多如何靠會員經濟建立護城河？</h4>
+              <p>解析零售巨頭背後的引流定價策略、續卡率飛輪與長期商業競爭優勢。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/watch?v=CCrUmkr_BP0" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/CCrUmkr_BP0/hqdefault.jpg" alt="機翼打成蜂窩，他卻喊快補0彈孔引擎" loading="lazy" />
+              <span class="yt-play-pill">▶ 長片觀看</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🧠 破局思維・倖存者偏差</span>
+              <h4>機翼打成蜂窩，統計學家為何卻喊快補強「零彈孔引擎」？</h4>
+              <p>經典二戰統計學故事，帶你看穿金融市場最常見的「倖存者偏差」數據陷阱。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/watch?v=Z24R1Wddpjg" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/Z24R1Wddpjg/hqdefault.jpg" alt="強颱吹爛9成蘋果！改名不落果暴漲10倍" loading="lazy" />
+              <span class="yt-play-pill">▶ 長片觀看</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">💡 逆勢決策・價值重塑</span>
+              <h4>強颱吹落九成蘋果！日本果農如何改名「不落果」逆轉絕境？</h4>
+              <p>在危機中重新定義稀缺價值的真實商業案例，啟發逆向思考視野。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/watch?v=XLy6JxG7_NA" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/XLy6JxG7_NA/hqdefault.jpg" alt="憋笑拒買網飛，霸主十年後排隊破產！" loading="lazy" />
+              <span class="yt-play-pill">▶ 長片觀看</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🔄 產業趨勢・時代轉折</span>
+              <h4>當年憋笑拒買串流新創，影視租賃霸主為何十年後黯然退場？</h4>
+              <p>回顧科技典範轉移歷史，理解為何需持續透過客觀數據追蹤產業趨勢變化。</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Series 3: 60s Shorts Highlights -->
+        <div class="yt-series-title">
+          <h3>⚡ 系列三：60 秒風控紀律與《老趙的小劇場》精選 Shorts</h3>
+          <span>手機直式短影音・1 分鐘吸收一個核心觀念</span>
+        </div>
+        <div class="yt-grid">
+          <a class="yt-ep-card" href="https://www.youtube.com/shorts/HmH31NFjXIM" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/HmH31NFjXIM/hqdefault.jpg" alt="別再以為買5檔AI科技股叫分散！揭開0.85骨牌陷阱" loading="lazy" />
+              <span class="yt-play-pill">⚡ Shorts</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">📈 對應：走勢比較・相關係數</span>
+              <h4>買 5 檔同產業科技股不叫分散！60 秒看懂 0.85 相關係數陷阱</h4>
+              <p>為什麼一定要用「多檔走勢比較」檢查相關係數，避免同漲同跌假分散。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/shorts/URnLc1NryDI" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/URnLc1NryDI/hqdefault.jpg" alt="20年少校2%戰損鐵律10秒風控綠燈" loading="lazy" />
+              <span class="yt-play-pill">⚡ Shorts</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🛡️ 對應：風控中心・10 秒試算</span>
+              <h4>「2% 戰損鐵律」10 秒算出安全部位，亮綠燈才安心！</h4>
+              <p>快速示範投資組合風控中心如何在下單前幫你把單筆風險鎖在可控範圍。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/shorts/2Itb7Mq7aMU" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/2Itb7Mq7aMU/hqdefault.jpg" alt="從210萬摔回70萬才悟出的單筆2%安心底線" loading="lazy" />
+              <span class="yt-play-pill">⚡ Shorts</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🛡️ 風險控管・真實故事</span>
+              <h4>大賺後摔回原點才悟出的「單筆 2% 安心底線」！</h4>
+              <p>濃縮兩代投資人的風控手札精華：先求不傷本金，才能留在場上享受複利。</p>
+            </div>
+          </a>
+
+          <a class="yt-ep-card" href="https://www.youtube.com/shorts/84ranXUJF6I" target="_blank" rel="noopener">
+            <div class="yt-thumb-wrap">
+              <img src="https://i.ytimg.com/vi/84ranXUJF6I/hqdefault.jpg" alt="機翼變蜂窩，數學家喊快補無洞引擎！" loading="lazy" />
+              <span class="yt-play-pill">⚡ Shorts</span>
+            </div>
+            <div class="yt-ep-body">
+              <span class="yt-tool-tag">🎬 老趙的小劇場・人氣短片</span>
+              <h4>機翼變蜂窩，數學家為何大喊快補沒洞的引擎！</h4>
+              <p>60 秒緊湊微劇場，輕鬆記住數據分析最重要的盲點思考法。</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Transparent Pricing & Explicit Cancel-Renewal Rules -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">SUBSCRIPTION PLANS</div>
           <h2>服務方案與透明定價</h2>
-          <p>所有付費方案均享有完整四大工具模組與 LINE 自動化資訊摘要功能；支援<strong>信用卡定期定額自動續約（隨時可取消、零違約金）</strong>，亦提供 ATM 虛擬帳號與超商代碼單期付款。</p>
+          <p>一組訂閱解鎖<strong>四大市場篩選器、八大自動化雷達、多檔走勢比較、投資組合風控中心與三份手機圖解手冊 PDF</strong>。</p>
         </div>
 
         <div class="pricing-grid">
           <div class="price-card">
-            <div class="plan-name">月繳方案（每 30 天）</div>
-            <div class="plan-desc">適合按月彈性訂閱、隨時可依需求調整之個人用戶</div>
+            <div class="plan-name">月繳訂閱方案（每 30 天）</div>
+            <div class="plan-desc">適合按月彈性使用、希望隨時掌控次期續訂狀態之個人用戶</div>
             <div class="price-row">
               <span class="price-currency">NT$</span>
               <span class="price-amount">499</span>
               <span class="price-unit">/ 每 30 天</span>
             </div>
-            <div class="price-note">信用卡每 30 天自動續扣一次，直到您主動取消為止（免綁約）</div>
+            <div class="price-note">信用卡每 30 天自動續扣一次；當期已付款項不取消不退費，可隨時取消下期續訂</div>
             <ul class="feature-list">
-              <li>四大市場數據篩選器（當期 30 天完整通行權限）</li>
-              <li>多檔歷史走勢比較工具（當期 30 天完整通行權限）</li>
-              <li>投資組合風險試算中心完整使用權限</li>
-              <li>LINE 官方帳號每日公開資訊摘要與即時數據查詢</li>
-              <li>完整手機圖解版操作說明書 PDF・隨時可取消下期續扣</li>
+              <li>四大市場條件篩選器（每期 30 天完整通行權限）</li>
+              <li>八大自動化盤勢與主題數據雷達完整調閱權限</li>
+              <li>多檔歷史走勢比較系統 ＆ 投資組合風控中心</li>
+              <li>官方 LINE 每日數據摘要、即時查詢與三份 PDF 說明書</li>
+              <li>免綁約・可於下期扣款前 3 工作日申請停止次期續扣</li>
             </ul>
-            <button class="btn btn-outline plan-cta" type="button" data-plan="月繳訂閱方案（每 30 天）" data-cycle="每 30 天自動扣款一次（NT$499／期），直到主動申請取消為止" data-days="每期 30 天" data-price="499" data-key="月繳方案">
+            <button class="btn btn-outline plan-cta" type="button" data-plan="月繳訂閱方案（每 30 天）" data-cycle="信用卡每 30 天自動扣款 NT$499；已付款之當期不取消不退費，可隨時取消下期續訂" data-days="每期 30 天" data-price="499" data-key="月繳方案">
               訂閱月繳方案（NT$499 / 月）
             </button>
           </div>
 
           <div class="price-card featured">
             <span class="plan-badge">最多用戶選擇</span>
-            <div class="plan-name">季繳方案（每 90 天）</div>
-            <div class="plan-desc">適合長期追蹤市場數據與固定季度檢視配置的用戶</div>
+            <div class="plan-name">季繳訂閱方案（每 90 天）</div>
+            <div class="plan-desc">適合長期追蹤台美股季度財報與維持穩健資產配置紀律的用戶</div>
             <div class="price-row">
               <span class="price-currency">NT$</span>
               <span class="price-amount">1,000</span>
               <span class="price-unit">/ 每 90 天</span>
             </div>
-            <div class="price-note">平均每月約 NT$333・信用卡每 90 天自動續扣一次，直到主動取消為止</div>
+            <div class="price-note">平均每月約 NT$333｜信用卡每 90 天自動續扣；當期已付不取消不退費，可隨時取消下期續訂</div>
             <ul class="feature-list">
-              <li>四大市場數據篩選器（當期 90 天完整通行權限）</li>
-              <li>多檔歷史走勢比較工具（當期 90 天完整通行權限）</li>
-              <li>投資組合風險試算中心完整使用權限</li>
-              <li>LINE 官方帳號每日公開資訊摘要與即時數據查詢</li>
-              <li>完整手機圖解版操作說明書 PDF・隨時可取消下期續扣</li>
+              <li>四大市場條件篩選器（每期 90 天完整通行權限）</li>
+              <li>八大自動化盤勢與主題數據雷達完整調閱權限</li>
+              <li>多檔歷史走勢比較系統 ＆ 投資組合風控中心</li>
+              <li>官方 LINE 每日數據摘要、即時查詢與三份 PDF 說明書</li>
+              <li>免綁約・可於下期扣款前 3 工作日申請停止次期續扣</li>
             </ul>
-            <button class="btn btn-primary plan-cta" type="button" data-plan="季繳訂閱方案（每 90 天）" data-cycle="每 90 天自動扣款一次（NT$1,000／期），直到主動申請取消為止" data-days="每期 90 天" data-price="1,000" data-key="季繳方案">
+            <button class="btn btn-primary plan-cta" type="button" data-plan="季繳訂閱方案（每 90 天）" data-cycle="信用卡每 90 天自動扣款 NT$1,000；已付款之當期不取消不退費，可隨時取消下期續訂" data-days="每期 90 天" data-price="1,000" data-key="季繳方案">
               訂閱季繳方案（NT$1,000 / 季）
             </button>
           </div>
         </div>
 
+        <!-- Explicit Clarification Box requested by User -->
+        <div class="renewal-rule-box">
+          <h3>⚠️「當期已付款項」與「取消下期續訂」權益說明（請於訂閱前詳閱）</h3>
+          <div class="renewal-rule-grid">
+            <div class="renewal-rule-item">
+              <strong>1. 已經付款之當期訂單：不可取消、不退費</strong>
+              本平台已提供新戶首次加入 7 日完整先行體驗；付費方案一旦完成扣款並開通當期權限，即視同當期數位內容服務交付完成，<strong>已付款之當期訂單無法中途取消或按日退費</strong>（您的當期權限可持續正常使用至該期 30 天或 90 天屆滿日止）。
+            </div>
+            <div class="renewal-rule-item">
+              <strong>2. 尚未扣款之下期自動續訂：隨時可取消續訂（零違約金）</strong>
+              信用卡定期定額無最低期數綁約！若不擬續用，只需於<strong>下期預定扣款日前至少 3 個工作日</strong>，透過官方 LINE（<code>@599erudf</code>）或客服信箱通知「取消下期續訂」，我們即會終止後續自動扣款，自下一期起不再收費。
+            </div>
+          </div>
+        </div>
+
         <div class="trial-banner">
           <div>
-            <strong>🎁 首次加入可解鎖 7 日全功能體驗</strong>
-            <p>新用戶首次加入官方 LINE 帳號（<code>@599erudf</code>），系統將自動開通 7 日完整工具體驗權限，請於體驗滿意並確認裝置可順暢操作後，再行選購付費方案。</p>
+            <strong>🎁 首次加入可解鎖 7 日全功能先行體驗</strong>
+            <p>新用戶首次加入官方 LINE 帳號（<code>@599erudf</code>），系統自動開通 7 日完整工具體驗權限。請先充分試用篩選器、雷達與風控中心，確認滿意後再行訂閱付費方案。</p>
           </div>
-          <a class="btn btn-outline btn-sm" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">立即前往官方 LINE →</a>
+          <a class="btn btn-outline btn-sm" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">前往官方 LINE 領取 7 日體驗 →</a>
         </div>
       </div>
     </section>
 
-    <!-- Delivery & Payment Process -->
-    <section id="delivery" class="section">
+    <!-- Section 7: Delivery Flow & Payment Security -->
+    <section id="delivery" class="section section-alt">
       <div class="container">
         <div class="section-header">
           <div class="section-tag">HOW IT WORKS</div>
-          <h2>訂購、付款與數位權限交付流程</h2>
-          <p>本平台為純線上數位軟體工具服務，不涉及實體商品寄送，付款確認後快速開通使用權限。</p>
+          <h2>訂購、數位權限交付與取消續訂流程</h2>
+          <p>純線上數位軟體工具授權，無實體商品寄送，流程透明清楚。</p>
         </div>
 
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>選擇訂閱方案</h3>
-            <p>於本頁選取月繳（每 30 天 NT$499）或季繳（每 90 天 NT$1,000）方案，詳閱並同意服務條款、自動續約與取消政策。</p>
+            <h3>7 日體驗與選購方案</h3>
+            <p>先於官方 LINE 體驗完整工具，確認合用後於本頁選擇月繳（NT$499）或季繳（NT$1,000）並勾選同意條款。</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
-            <h3>前往安全結帳頁面</h3>
-            <p>透過官方 LINE（<code>@599erudf</code>）取得第三方金流安全結帳連結，完成信用卡定期定額授權或單期付款。</p>
+            <h3>統一金流安全結帳</h3>
+            <p>透過官方 LINE（<code>@599erudf</code>）取得第三方金流安全結帳連結，完成信用卡定期定額授權或 ATM／超商單期付款。</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
             <h3>24 小時內開通權限</h3>
-            <p>首期款項確認入帳後，管理員將於 <strong>24 小時內</strong>（通常為當日）為您的 LINE 帳號啟用對應方案權限。</p>
+            <p>首期款項確認入帳後，於 <strong>24 小時內</strong>（通常當日）為您的 LINE 帳號啟用完整系統權限並發送通知。</p>
           </div>
           <div class="step-card">
             <div class="step-num">4</div>
-            <h3>續期管理與隨時取消</h3>
-            <p>信用卡訂閱將於每期屆滿自動續約以維持服務不中斷；您可於下期扣款日前至少 3 個工作日隨時申請取消續扣。</p>
+            <h3>自動續期或取消下期</h3>
+            <p>當期已付款項可使用至期滿（不可中途取消退費）；如欲停止下期續訂，於扣款前 3 工作日通知客服即可零違約金停止次期扣款。</p>
           </div>
         </div>
 
         <div class="info-box">
-          <h3>💳 支援付款方式、自動續約授權與交易安全聲明</h3>
+          <h3>💳 支援付款方式與 SSL / Tokenization 交易安全聲明</h3>
           <p>
-            本平台整合統一金流（PAYUNi）第三方安全收款機制，支援<strong>信用卡定期定額自動續約（每 30 天或每 90 天週期扣款）</strong>，以及單期信用卡、ATM 虛擬帳號與 7-ELEVEN ibon 超商代碼繳費（實際啟用項目以結帳頁面為準）。
-            定期定額採用金流服務商之 SSL 加密與代碼化（Tokenization）授權機制，<strong>本平台絕不蒐集、接觸或儲存您的完整信用卡卡號與安全碼</strong>。
+            本平台整合統一金流（PAYUNi）第三方安全收款服務，支援<strong>國內信用卡定期定額自動續約（每 30 天／每 90 天週期扣款）</strong>，以及單期信用卡、ATM 虛擬帳號與 7-ELEVEN ibon 超商代碼繳費（實際啟用項目以結帳頁面顯示為準；ATM 與超商代碼屬單期購買，到期不自動續扣）。
+            所有刷卡與續期授權皆於金流機構之 SSL 加密與代碼化（Tokenization）環境中完成，<strong>本平台絕不經手或儲存您的完整信用卡卡號與安全碼</strong>。
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Official YouTube Channel: 老趙理財局 -->
-    <section id="youtube" class="section section-alt">
-      <div class="container">
-        <div class="yt-banner">
-          <div class="yt-content">
-            <span class="yt-badge">▶ 官方影音頻道</span>
-            <h2>老趙理財局｜YouTube 財經故事與工具教學頻道</h2>
-            <p>
-              想先認識我們的理財紀律思維與工具應用情境嗎？歡迎追蹤官方 YouTube 頻道<strong>《老趙理財局》</strong>！我們以生動的歷史商業故事、生活微短劇與數據思維，陪您建立穩健的資產配置觀念與風險控管習慣，並示範《AI雷達助理》各項公開數據篩選與風控試算工具的實戰用法。
-            </p>
-            <div class="yt-chips">
-              <span class="yt-chip">📺 週一／三／五 18:30｜深度商業故事與風控長片</span>
-              <span class="yt-chip">⚡ 週二／四／六／日 12:00｜《老趙的小劇場》財經短影音</span>
-              <span class="yt-chip">🛠️ 《AI雷達助理》工具實作解析</span>
-            </div>
-          </div>
-          <div>
-            <a class="btn btn-youtube" href="https://www.youtube.com/@HVacation81" target="_blank" rel="noopener">▶ 前往《老趙理財局》頻道 →</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
+    <!-- Section 8: FAQ -->
     <section id="faq" class="section">
       <div class="container">
         <div class="section-header">
           <div class="section-tag">FAQ</div>
           <h2>常見問題</h2>
-          <p>購買前如有任何疑問，歡迎先查閱以下說明或直接透過官方 LINE 詢問客服。</p>
+          <p>訂閱前如有任何疑問，歡迎先查閱以下說明或直接透過官方 LINE 詢問客服。</p>
         </div>
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>請問付款後多久可以開始使用？需要下載安裝 App 嗎？</summary>
-            <p>不需要安裝任何 App。確認收款後，我們將於 <strong>24 小時內</strong>為您的 LINE 帳號開通權限並發送通知；您只需使用手機或電腦瀏覽器搭配官方 LINE（@599erudf）即可立即操作所有網頁工具。</p>
+            <summary>請問「已經付款的當期」可以取消退費嗎？「取消續訂」又是什麼意思？</summary>
+            <p>兩者不同，請特別留意：<br />
+            1. <strong>已付款之當期不可取消、不退費：</strong>因本平台已提供 7 日先行體驗，且屬一經開通即完成提供之數位內容服務，依《消費者保護法》第 19 條合理例外規定，<strong>當期一旦扣款並開通權限後，即無法取消當期訂單或要求退還當期費用</strong>（除系統連續 72 小時以上重大異常外），您可繼續使用至當期屆滿日止。<br />
+            2. <strong>可隨時取消「下期自動續訂」：</strong>信用卡訂閱不綁約、零違約金。只要在<strong>下一期預定扣款日前至少 3 個工作日</strong>於官方 LINE（@599erudf）傳送「取消訂閱」或來信客服，我們就會幫您停止下一期起的自動扣款，當期仍可使用至到期日，次期起不再扣款。詳見 <a href="refund.html">退費與取消訂閱政策</a>。</p>
           </details>
 
           <details class="faq-item">
-            <summary>信用卡自動續約如何扣款？我想取消訂閱會很麻煩或有違約金嗎？</summary>
-            <p><strong>完全免綁約、零違約金。</strong>選擇信用卡定期定額方案後，系統將於每 30 天（月繳 NT$499）或每 90 天（季繳 NT$1,000）自動續約扣款直到您主動取消。若想停止下期扣款，只需於<strong>下期預定扣款日前至少 3 個工作日</strong>，於官方 LINE（@599erudf）傳送「取消訂閱」或寄信至 <code>chaosprite20050519@gmail.com</code>，我們將於 1～2 個工作日內協助終止續期扣款並回覆確認；取消後當期權限仍可使用至到期日為止。若您不希望自動續約，結帳時亦可改選 ATM 虛擬帳號或超商代碼單期繳費。</p>
+            <summary>付款後多久可以開始使用？手機和電腦都能用嗎？</summary>
+            <p>確認入帳後 <strong>24 小時內</strong>（通常為當日）即會開通您的官方 LINE 帳號權限。不需下載安裝任何 App，無論 iPhone、Android 手機、平板或電腦瀏覽器皆可直接開啟篩選器、走勢比較、風控中心與 LINE 手機雷達圖卡。</p>
           </details>
 
           <details class="faq-item">
-            <summary>如果續期自動扣款失敗（例如信用卡到期或額度不足）會怎麼處理？</summary>
-            <p>若續期扣款未成功，系統不會產生任何滯納金或罰款；本平台將透過官方 LINE 通知您，並於當期權限到期後自動暫停服務，待您更新付款卡片或重新下單後即可恢復使用。</p>
+            <summary>如果我不想綁定自動續約，可以只買單期嗎？</summary>
+            <p>可以。結帳時若選擇 <strong>ATM 虛擬帳號轉帳</strong> 或 <strong>7-ELEVEN ibon 超商代碼繳費</strong>，即屬於「單期購買」，使用期滿（30 天或 90 天）後權限自動停止，不會進行自動續扣。</p>
           </details>
 
           <details class="faq-item">
-            <summary>購買後如果不符合需求，可以申請退費嗎？</summary>
-            <p>為讓您安心評估，新用戶首次加入官方 LINE 即可先行體驗 7 日完整功能。依據《消費者保護法》第 19 條暨通訊交易解除權合理例外情事適用準則，數位內容／線上服務權限一經開通交付即完成，原則上不適用 7 日無條件鑑賞期退費；惟若權限尚未開通前或遇本平台系統連續 72 小時以上重大異常無法使用，均提供完整退費或展延保障，詳情請參閱 <a href="refund.html">退費與交付政策</a>。</p>
+            <summary>如果信用卡續期扣款失敗（例如卡片到期或額度不足）會被罰錢嗎？</summary>
+            <p>不會產生任何滯納金或違約金。若續期自動扣款失敗，本平台會透過官方 LINE 通知您，並於當期到期後暫停使用權限；待您重新下單或更新卡片後即可恢復。</p>
           </details>
 
           <details class="faq-item">
-            <summary>使用風險試算中心或篩選器時，我的個人資產數據會被上傳嗎？</summary>
-            <p>不會。投資組合風險試算中心採用本機儲存（LocalStorage）架構，您自行輸入的試算參數與配置資料僅留存於您自己的瀏覽器裝置中，不會回傳至本平台伺服器。</p>
-          </details>
-
-          <details class="faq-item">
-            <summary>本平台有提供個股買賣推薦或投資顧問服務嗎？</summary>
-            <p><strong>沒有。</strong>AI雷達助理為純公開金融數據整理、多因子條件篩選與數學風險試算工具軟體，非經主管機關核准之證券投資顧問事業，不提供個別有價證券之買賣建議、目標價預測或代客操作服務。</p>
+            <summary>本平台有提供個股買賣推薦或代客操作服務嗎？</summary>
+            <p><strong>絕對沒有。</strong>AI雷達助理與《老趙理財局》僅提供公開市場歷史與盤後數據之自動化整理、多因子統計篩選軟體、風險數學試算工具及商業財經知識影音，非證券投資顧問事業，不提供任何有價證券買賣建議、目標價預測或獲利保證。</p>
           </details>
         </div>
       </div>
@@ -431,29 +801,30 @@
   <div class="modal-backdrop" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 id="modalTitle">確認訂購方案</h3>
+        <h3 id="modalTitle">確認訂閱方案與續約條款</h3>
         <button class="modal-close" type="button" id="closeModal" aria-label="關閉視窗">&times;</button>
       </div>
 
       <div class="order-summary">
-        <div class="order-row"><span>購買方案</span><strong id="mPlanName">-</strong></div>
+        <div class="order-row"><span>訂閱方案</span><strong id="mPlanName">-</strong></div>
         <div class="order-row"><span>每期授權期間</span><span id="mPlanDays">-</span></div>
-        <div class="order-row"><span>扣款週期與續約</span><span id="mPlanCycle" style="text-align:right;max-width:65%;">-</span></div>
-        <div class="order-row"><span>數位交付時效</span><span>首期入帳確認後 24 小時內開通</span></div>
-        <div class="order-row"><span>取消訂閱方式</span><span>下期扣款日前 3 工作日聯繫客服取消（零違約金）</span></div>
+        <div class="order-row"><span>扣款與續訂規則</span><span id="mPlanCycle" style="text-align:right;max-width:66%;">-</span></div>
+        <div class="order-row"><span>當期退費規範</span><span style="text-align:right;color:var(--gold);">已付款開通之當期不可取消／不退費</span></div>
+        <div class="order-row"><span>取消下期續訂</span><span style="text-align:right;">下期扣款前 3 工作日通知即可停扣（零違約金）</span></div>
+        <div class="order-row"><span>數位交付時效</span><span>確認入帳後 24 小時內開通 LINE 權限</span></div>
         <div class="order-row total"><span>每期應付金額</span><span id="mPlanPrice">NT$0</span></div>
       </div>
 
       <label class="consent-box">
         <input type="checkbox" id="consentCheck" />
         <span>
-          本人已詳閱並同意 <a href="terms.html" target="_blank" rel="noopener">服務條款</a>、<a href="privacy.html" target="_blank" rel="noopener">隱私權政策</a> 及 <a href="refund.html" target="_blank" rel="noopener">退費與取消訂閱政策</a>，並明確同意選擇信用卡定期定額時依上述週期自動續約扣款（直至本人主動申請取消為止）；同時瞭解本服務屬數位內容資訊工具且已提供 7 日先行體驗，每期權限開通後除系統重大異常外不適用 7 日鑑賞期退費，且本服務非投資建議。
+          本人已詳閱並同意 <a href="terms.html" target="_blank" rel="noopener">服務條款</a>、<a href="privacy.html" target="_blank" rel="noopener">隱私權政策</a> 及 <a href="refund.html" target="_blank" rel="noopener">退費與取消訂閱政策</a>，明確瞭解並同意：(1) 選擇信用卡定期定額時將依週期自動續約扣款，直至本人於下期扣款前 3 個工作日主動申請「取消下期續訂」為止；(2) 本服務屬數位內容工具且已提供 7 日先行體驗，<strong>已經付款並開通之當期訂單不可取消亦不退費</strong>（可使用至當期期滿）；(3) 本服務純屬公開數據整理工具，非投資建議。
         </span>
       </label>
 
       <div class="modal-actions">
         <button class="btn btn-outline" type="button" id="cancelModal">返回查看</button>
-        <button class="btn btn-primary" type="button" id="proceedCheckout" disabled>同意並前往訂購 →</button>
+        <button class="btn btn-primary" type="button" id="proceedCheckout" disabled>同意條款並前往訂閱 →</button>
       </div>
     </div>
   </div>
@@ -463,16 +834,22 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4>📡 AI雷達助理</h4>
-          <p>專注於台美股與 ETF 公開市場數據視覺化整理、條件篩選軟體與個人風險紀律試算工具之個人數位服務平台。</p>
+          <div class="footer-brand">
+            <img src="assets/brand_logo_icon.png" alt="AI雷達助理 Logo" />
+            <div>
+              <h4 style="margin-bottom: 2px;">AI雷達助理 × 老趙理財局</h4>
+              <span style="font-size: 0.8rem; color: var(--accent);">數據看懂趨勢・故事破開財富迷局</span>
+            </div>
+          </div>
+          <p>專注於台美股與 ETF 公開市場數據視覺化篩選器、八大自動化盤勢數據雷達與個人風險紀律試算工具之數位資訊軟體服務平台。</p>
           <p>營運型態：個人數位資訊服務營運團隊</p>
         </div>
 
         <div class="footer-col">
-          <h4>客服聯絡方式</h4>
+          <h4>客服聯絡與官方頻道</h4>
           <ul>
             <li>官方 LINE 客服：<a href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">@599erudf（點擊加入）</a></li>
-            <li>官方影音頻道：<a href="https://www.youtube.com/@HVacation81" target="_blank" rel="noopener">老趙理財局 YouTube</a></li>
+            <li>官方影音頻道：<a href="https://www.youtube.com/@HVacation81" target="_blank" rel="noopener">老趙理財局 YouTube（@HVacation81）</a></li>
             <li>客服電子信箱：<a href="mailto:chaosprite20050519@gmail.com">chaosprite20050519@gmail.com</a></li>
             <li>聯絡電話：<a href="tel:+886920855359">0920-855-359</a></li>
             <li>服務時間：週一至週五 09:30–18:00（國定假日除外）</li>
@@ -480,22 +857,24 @@
         </div>
 
         <div class="footer-col">
-          <h4>消費者權益與政策</h4>
+          <h4>功能導覽與消費者政策</h4>
           <ul>
+            <li><a href="#screeners">四大市場條件篩選器</a></li>
+            <li><a href="#radars">八大自動化盤勢雷達</a></li>
+            <li><a href="#youtube">老趙理財局已上線節目</a></li>
             <li><a href="terms.html">服務條款與免責聲明</a></li>
             <li><a href="privacy.html">隱私權保護政策</a></li>
             <li><a href="refund.html">退費與取消訂閱政策</a></li>
-            <li><a href="#pricing">方案與收費標準</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-disclaimer">
-        <strong>重要免責聲明：</strong>AI雷達助理（以下稱本平台）所提供之所有篩選數據、歷史走勢統計、技術指標數值、風險試算結果及財經資訊摘要，均係彙整公開市場資料後由程式自動運算產生，僅供學術研究、數據整理與風險管理教育參考之用，絕不構成任何有價證券之買賣要約、招攬或投資建議。金融市場投資具高度波動風險，過去歷史表現不代表未來績效，使用者進行任何財務決策前應獨立審慎評估自身風險承受能力，並自負盈虧責任。
+        <strong>重要免責聲明：</strong>AI雷達助理及《老趙理財局》所提供之所有篩選器數據、雷達統計圖卡、歷史走勢比較、技術指標數值、風險試算結果及影音內容，均係彙整公開市場歷史與盤後資料後由程式自動運算產生，僅供學術研究、公開數據整理與風險管理教育參考之用，非證券投資顧問業務，絕不構成任何有價證券之買賣要約、招攬或投資建議。金融市場投資具高度波動風險，過去歷史表現不代表未來績效，使用者進行任何財務決策前應獨立審慎評估自身風險承受能力，並自負盈虧責任。
       </div>
 
       <div class="footer-copy">
-        <span>&copy; 2026 AI雷達助理. All rights reserved.</span>
+        <span>&copy; 2026 AI雷達助理 × 老趙理財局. All rights reserved.</span>
         <span>官方網址：https://howard7199.github.io/screeners/</span>
       </div>
     </div>
@@ -503,7 +882,7 @@
 
   <script>
     (function () {
-      // 未來 PAYUNi 商店開通後，可直接於此填入各方案對應之統一金流快速收款連結
+      // PAYUNi 商店開通後，可直接於此填入各方案對應之統一金流定期定額／快速收款連結
       var PAYUNI_CHECKOUT_URLS = {
         "月繳方案": "",
         "季繳方案": ""
