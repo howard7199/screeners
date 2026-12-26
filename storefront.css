@@ -613,23 +613,31 @@ a:hover {
   font-weight: 700;
 }
 
-/* Mobile Radar Showcase & Static QR Card */
+/* Mobile Radar Showcase & Real iPhone Screenshot Frame */
 .mobile-showcase {
   display: grid;
-  grid-template-columns: 340px 1fr;
-  gap: 36px;
-  align-items: start;
+  grid-template-columns: 316px 1fr;
+  gap: 38px;
+  align-items: center;
 }
 
-.phone-frame {
-  background: #070e17;
-  border: 2px solid rgba(62, 242, 197, 0.4);
-  border-radius: 34px;
-  padding: 12px;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(255, 255, 255, 0.03);
-  max-width: 340px;
+.phone-real-frame {
+  background: #060d16;
+  border: 2px solid rgba(62, 242, 197, 0.42);
+  border-radius: 38px;
+  padding: 10px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 0 5px rgba(255, 255, 255, 0.04);
+  max-width: 316px;
   margin: 0 auto;
   width: 100%;
+}
+
+.phone-real-screen {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .phone-notch {
