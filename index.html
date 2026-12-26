@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI雷達助理 × 老趙理財局｜台美股公開數據篩選・八大盤勢雷達・風險試算軟體平台</title>
   <meta name="description" content="AI雷達助理結合老趙理財局數據思維，提供台美股四大市場條件篩選器、八大自動化盤勢數據雷達、10年多檔歷史走勢比較、投資組合風控中心與官方手機雷達介面。純資訊數據軟體工具，非投資顧問。" />
-  <meta name="theme-color" content="#0a1624" />
+  <meta name="theme-color" content="#030a13" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="AI雷達助理 × 老趙理財局｜數據看懂趨勢・故事破開財富迷局" />
   <meta property="og:description" content="橫跨 9,100+ 檔台美股與 ETF 公開數據篩選器、八大盤勢雷達與 10 秒部位風控試算系統。" />
@@ -13,11 +13,11 @@
   <link rel="icon" type="image/png" href="assets/brand_logo_icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="storefront.css" />
 </head>
 <body>
-  <!-- Sticky Brand Header -->
+  <!-- Sticky HUD Header -->
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -40,53 +40,170 @@
   </header>
 
   <main>
-    <!-- Flagship Hero & Panoramic Brand Banner -->
-    <section class="hero">
+    <!-- =================================================================
+         FULL-BLEED HERO SIGNBOARD ("網站主扛棒" — Native SVG Waves + HUD)
+         ================================================================= -->
+    <section class="hero-stage">
+      <!-- Edge-to-Edge Flowing Data Sine Waves & Radar Reticle Backdrop -->
+      <div class="hero-wave-bg" aria-hidden="true">
+        <svg viewBox="0 0 1600 540" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#00e1ff" stop-opacity="0.08" />
+              <stop offset="32%" stop-color="#00e1ff" stop-opacity="0.48" />
+              <stop offset="68%" stop-color="#34f5c5" stop-opacity="0.52" />
+              <stop offset="100%" stop-color="#34f5c5" stop-opacity="0.08" />
+            </linearGradient>
+            <linearGradient id="waveMint" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#34f5c5" stop-opacity="0.06" />
+              <stop offset="50%" stop-color="#34f5c5" stop-opacity="0.38" />
+              <stop offset="100%" stop-color="#00e1ff" stop-opacity="0.06" />
+            </linearGradient>
+            <radialGradient id="coreAura" cx="52%" cy="40%" r="34%">
+              <stop offset="0%" stop-color="#34f5c5" stop-opacity="0.34" />
+              <stop offset="55%" stop-color="#00e1ff" stop-opacity="0.12" />
+              <stop offset="100%" stop-color="#030a13" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="1600" height="540" fill="url(#coreAura)" />
+          <!-- Concentric Radar Reticle Rings -->
+          <g stroke="#29e8d2" stroke-opacity="0.22" fill="none">
+            <circle cx="842" cy="215" r="145" />
+            <circle cx="842" cy="215" r="185" stroke-dasharray="6 6" />
+            <circle cx="842" cy="215" r="232" />
+            <circle cx="842" cy="215" r="285" stroke-opacity="0.12" />
+            <line x1="842" y1="0" x2="842" y2="440" stroke-opacity="0.16" />
+            <line x1="510" y1="215" x2="1174" y2="215" stroke-opacity="0.16" />
+            <line x1="635" y1="10" x2="1049" y2="420" stroke-opacity="0.1" />
+            <line x1="1049" y1="10" x2="635" y2="420" stroke-opacity="0.1" />
+          </g>
+          <!-- Flowing Sine-Wave Data Streams -->
+          <g fill="none" stroke-width="1.75">
+            <path d="M-40,250 C240,120 520,350 835,215 C1150,80 1360,310 1640,190" stroke="url(#waveCyan)" />
+            <path d="M-40,275 C250,150 530,370 835,230 C1140,95 1370,330 1640,215" stroke="url(#waveMint)" />
+            <path d="M-40,300 C260,185 540,385 835,245 C1130,115 1380,345 1640,240" stroke="url(#waveCyan)" stroke-opacity="0.65" />
+            <path d="M-40,185 C260,320 545,95 835,215 C1125,335 1370,120 1640,255" stroke="url(#waveMint)" stroke-opacity="0.75" />
+            <path d="M-40,160 C270,295 555,75 835,200 C1115,320 1380,100 1640,230" stroke="url(#waveCyan)" stroke-opacity="0.45" />
+          </g>
+        </svg>
+      </div>
+
       <div class="container">
-        <div class="hero-top">
-          <div class="hero-logo-wrap">
-            <img class="hero-logo-img" src="assets/brand_logo.jpg" alt="老趙理財局 × AI雷達助理官方標誌" />
-          </div>
-          <div class="hero-copy">
-            <span class="hero-badge">📡 數位資訊軟體授權平台｜純公開市場數據視覺化工具</span>
-            <h1>數據看懂趨勢<br /><span class="highlight">故事破開財富迷局</span></h1>
-            <p class="hero-sub">
-              <strong>AI雷達助理</strong>為《老趙理財局》官方研發之金融公開數據整理平台，將超過 <strong>9,100+ 檔台美股與 ETF 公開資料</strong>轉化為「四大市場篩選器、八大自動化數據雷達、多檔歷史走勢比較與 10 秒部位風控試算中心」，搭配手機 LINE 圖文雷達頁面，隨時用客觀數據建立配置紀律。
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#pricing">查看訂閱方案（NT$499 起）</a>
-              <a class="btn btn-outline" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">加入官方 LINE（@599erudf）</a>
-              <a class="btn btn-youtube" href="#youtube">▶ 觀看已上線 YouTube 節目</a>
+        <!-- 5-Zone Interactive Panoramic HUD Signboard -->
+        <div class="hud-signboard-wrap">
+          <div class="hud-signboard">
+            <!-- Zone 1: Left Brand Slogan -->
+            <div class="sb-brand-callout">
+              <span class="sb-pill">老趙理財局</span>
+              <h1 class="sb-title">數據看懂趨勢<br />故事破開財富迷局</h1>
+              <div class="sb-sub">每週深度長片 · 實戰數據雷達</div>
             </div>
+
+            <!-- Zone 2: Left Angled HUD Wings (AI看盤 + 盤勢雷達) -->
+            <div class="sb-wing-stack">
+              <a class="hud-wing hud-wing-left" href="#screeners">
+                <div class="hud-wing-inner">
+                  <span class="hud-wing-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="6" y="6" width="12" height="12" rx="2" />
+                      <rect x="9.5" y="9.5" width="5" height="5" rx="1" />
+                      <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+                    </svg>
+                  </span>
+                  <div class="hud-wing-text">
+                    <strong>AI看盤</strong>
+                    <span>AI CHARTING · 數據透視</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="hud-wing hud-wing-left" href="#radars">
+                <div class="hud-wing-inner">
+                  <span class="hud-wing-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <circle cx="12" cy="12" r="5" />
+                      <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+                      <path d="M12 12l6-6" />
+                    </svg>
+                  </span>
+                  <div class="hud-wing-text">
+                    <strong>盤勢雷達</strong>
+                    <span>MARKET RADAR · 趨勢預警</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <!-- Zone 3: Floating Transparent Circular Radar Mascot Emblem -->
+            <div class="sb-core">
+              <div class="sb-core-ring-outer" aria-hidden="true"></div>
+              <div class="sb-core-ring" aria-hidden="true"></div>
+              <img class="sb-core-emblem" src="assets/brand_emblem.png" alt="老趙理財局 × AI雷達助理核心雷達標章" />
+            </div>
+
+            <!-- Zone 4: Right Angled HUD Wings (商業邏輯 + 破局思維) -->
+            <div class="sb-wing-stack">
+              <a class="hud-wing hud-wing-right" href="#youtube">
+                <div class="hud-wing-inner">
+                  <div class="hud-wing-text">
+                    <strong>商業邏輯</strong>
+                    <span>BUSINESS MOAT · 護城河</span>
+                  </div>
+                  <span class="hud-wing-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 10l9-6 9 6" />
+                      <path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8" />
+                      <path d="M3 18h18M2 21h20" />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+
+              <a class="hud-wing hud-wing-right" href="#tools">
+                <div class="hud-wing-inner">
+                  <div class="hud-wing-text">
+                    <strong>破局思維</strong>
+                    <span>ALPHA MINDSET · 風險決策</span>
+                  </div>
+                  <span class="hud-wing-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 18l5-6 4 3 7-9" />
+                      <path d="M15 6h5v5" />
+                      <path d="M4 12h4M16 16h4" opacity="0.55" />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Zone 5: Static 1.0x LINE QR Scan Card -->
+            <a class="sb-qr-card" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener" aria-label="掃碼或點擊加入 AI 雷達助理官方 LINE @599erudf">
+              <div class="sb-qr-head">LINE 掃碼加入</div>
+              <div class="sb-qr-body">
+                <img class="qr-static" src="assets/line_qr.png" alt="AI 雷達助理官方 LINE @599erudf QR Code" />
+              </div>
+              <div class="sb-qr-foot">
+                <strong>AI 雷達助理</strong>
+                <span>@599erudf</span>
+              </div>
+            </a>
           </div>
         </div>
 
-        <!-- Panoramic Brand Banner (1.0x Static for QR scannability) -->
-        <div class="brand-banner-frame">
-          <img class="banner-static" src="assets/brand_banner_wide.jpg" alt="老趙理財局 × AI雷達助理：AI看盤、盤勢雷達、商業邏輯、破局思維與官方 LINE @599erudf 掃碼加入" />
+        <!-- Concise Platform Positioning & Action Row -->
+        <div class="hero-lead-bar">
+          <p>
+            整合超過 <strong>9,100+ 檔台美股與 ETF 公開市場數據</strong>——從「四大條件篩選器、八大盤勢數據雷達」到「10 年多檔走勢比較、10 秒部位風控試算中心」，搭配官方 LINE 手機雷達面板與《老趙理財局》深度影音節目，一站式建立客觀數據與配置紀律。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pricing">查看訂閱方案（NT$499 起）</a>
+            <a class="btn btn-outline" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener">加入官方 LINE 解鎖 7 日體驗</a>
+            <a class="btn btn-youtube" href="#youtube">▶ 觀看老趙理財局已上線節目</a>
+          </div>
         </div>
 
-        <!-- 4 Core Brand Pillars Navigation -->
-        <div class="pillar-bar">
-          <a class="pillar-chip" href="#screeners">
-            <div><span class="en">AI CHARTING</span>📊 AI 看盤・四大篩選器</div>
-            <span>→</span>
-          </a>
-          <a class="pillar-chip" href="#radars">
-            <div><span class="en">MARKET RADAR</span>🛰️ 盤勢雷達・八大掃描</div>
-            <span>→</span>
-          </a>
-          <a class="pillar-chip" href="#tools">
-            <div><span class="en">RISK DISCIPLINE</span>🛡️ 部位風控・走勢比較</div>
-            <span>→</span>
-          </a>
-          <a class="pillar-chip" href="#youtube">
-            <div><span class="en">BUSINESS MOAT &amp; ALPHA</span>🎬 商業邏輯・破局節目</div>
-            <span>→</span>
-          </a>
-        </div>
-
-        <!-- 4 Key Metrics Bar (Explicitly clarifying Paid Non-Cancel vs Cancel Next Renewal) -->
+        <!-- 4 HUD Key Metrics Bar -->
         <div class="metrics-bar">
           <div class="metric-item">
             <div class="metric-num">9,100+ 檔</div>
@@ -112,7 +229,7 @@
     <section id="screeners" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">FOUR MARKET SCREENERS</div>
+          <div class="section-tag">AI CHARTING // FOUR SCREENERS</div>
           <h2>台美股「四大市場條件篩選器」深度介紹</h2>
           <p>將龐雜的財務報表、均線排列、籌碼流向與市場冷熱度濃縮成標準化介面，支援一鍵條件快篩與類股熱力圖檢視，附 33 頁手機彩色圖解操作手冊。</p>
         </div>
@@ -185,7 +302,7 @@
     <section id="radars" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">EIGHT AUTOMATED RADARS</div>
+          <div class="section-tag">MARKET RADAR // EIGHT SCANNERS</div>
           <h2>八大自動化盤勢與主題數據雷達</h2>
           <p>系統於背景全天候定時彙整公開市場行情、法人籌碼與財報公告，會員隨時可於官方 LINE 圖文選單或輸入關鍵字調閱最新數據摘要圖卡。</p>
         </div>
@@ -278,7 +395,7 @@
     <section id="tools" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">DISCIPLINE &amp; ANALYTICS</div>
+          <div class="section-tag">ALPHA MINDSET // RISK &amp; ANALYTICS</div>
           <h2>三大進階分析與個人風險紀律系統</h2>
           <p>看懂市場數據後，更重要的是「檢查配置是否假分散」與「下單前算清楚安全部位規模」。</p>
         </div>
@@ -370,14 +487,14 @@
     <section id="youtube" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">OFFICIAL YOUTUBE PROGRAMS</div>
+          <div class="section-tag">BUSINESS MOAT // YOUTUBE CHANNEL</div>
           <h2>《老趙理財局》已上線 YouTube 節目與工具實戰解析</h2>
           <p>我們把生硬的風險控管、統計學盲點與商業護城河拍成好看的故事與實機操作示範，點擊下方任一節目即可直接前往 YouTube 觀看。</p>
         </div>
 
-        <!-- Channel Header Banner -->
+        <!-- Channel Header Banner (Seamless Transparent Emblem) -->
         <div class="yt-header-card">
-          <img class="yt-avatar" src="assets/brand_logo.jpg" alt="老趙理財局 YouTube 頻道標誌" loading="lazy" />
+          <img class="yt-avatar" src="assets/brand_emblem.png" alt="老趙理財局 YouTube 頻道標誌" loading="lazy" />
           <div>
             <span class="yt-badge">▶ YOUTUBE OFFICIAL CHANNEL</span>
             <h3 style="font-size: 1.45rem; font-weight: 800; margin-bottom: 6px;">老趙理財局（@HVacation81）</h3>
@@ -613,7 +730,7 @@
           </div>
         </div>
 
-        <!-- Explicit Clarification Box requested by User -->
+        <!-- Explicit Clarification Box -->
         <div class="renewal-rule-box">
           <h3>⚠️「當期已付款項」與「取消下期續訂」權益說明（請於訂閱前詳閱）</h3>
           <div class="renewal-rule-grid">
