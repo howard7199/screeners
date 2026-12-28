@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T06:12:13",
+  "updated_at": "2026-12-28T22:06:56",
   "daily": {
-    "temperature": 66.38,
+    "temperature": 62.63,
     "label": "偏熱",
     "components": {
       "above_ma": {
@@ -25,14 +25,14 @@
         "detail": "VIX 20.0"
       },
       "pc_ratio_inverse": {
-        "value": 77.5,
+        "value": 58.75,
         "weight": 20,
-        "detail": "買賣權比率 0.7"
+        "detail": "買賣權比率 0.85"
       }
     }
   },
   "1h": {
-    "temperature": 69.0,
+    "temperature": 65.25,
     "label": "偏熱",
     "components": {
       "above_ma": {
@@ -56,9 +56,9 @@
         "detail": "VIX 20.0"
       },
       "pc_ratio_inverse": {
-        "value": 77.5,
+        "value": 58.75,
         "weight": 20,
-        "detail": "買賣權比率 0.7"
+        "detail": "買賣權比率 0.85"
       }
     }
   }
