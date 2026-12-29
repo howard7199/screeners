@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0">
+<title>🏛 AI 雷達 VIP｜每日法人情報精裝電子報</title>
+<style>
+:root {
+  --bg: #070b14;
+  --card: #111827;
+  --card2: #161f33;
+  --gold: #f59e0b;
+  --gold-lt: #fde68a;
+  --cyan: #38bdf8;
+  --green: #10b981;
+  --red: #f43f5e;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: rgba(245, 158, 11, 0.28);
+  --fs-base: 16px;
+}
+body.fs-lg { --fs-base: 19px; }
+body.fs-xl { --fs-base: 22px; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: radial-gradient(circle at 15% 0%, #1e293b 0%, #070b14 60%);
+  color: var(--text);
+  font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+  font-size: var(--fs-base);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(7, 11, 20, 0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+}
+.brand { font-weight: 900; color: var(--gold-lt); font-size: 0.95em; display: flex; align-items: center; gap: 6px; }
+.fs-ctrl { display: flex; gap: 6px; }
+.fs-btn {
+  background: #1e293b; color: #cbd5e1; border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 99px; padding: 4px 11px; font-size: 13px; font-weight: 800; cursor: pointer;
+}
+.fs-btn.active { background: var(--gold); color: #1a0f00; border-color: var(--gold-lt); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 18px 14px 48px; }
+.hero {
+  background: linear-gradient(135deg, #271b05 0%, #0f172a 65%);
+  border: 1.5px solid var(--gold); border-radius: 20px; padding: 20px;
+  box-shadow: 0 14px 36px rgba(245,158,11,0.15); margin-bottom: 16px;
+}
+.vip-tag {
+  display: inline-block; background: linear-gradient(135deg,#f59e0b,#fbbf24);
+  color: #1a0f00; font-weight: 900; font-size: 12.5px; padding: 3px 12px; border-radius: 99px; margin-bottom: 8px;
+}
+.hero h1 { font-size: 1.45em; font-weight: 900; color: #fffbeb; line-height: 1.35; margin-bottom: 6px; }
+.hero-meta { font-size: 0.82em; color: var(--gold-lt); opacity: 0.9; }
+.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0; }
+.kpi {
+  background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+  border-radius: 14px; padding: 12px 8px; text-align: center;
+}
+.kpi .n { font-size: 1.5em; font-weight: 900; color: var(--gold); line-height: 1.15; }
+.kpi .l { font-size: 0.75em; color: var(--muted); margin-top: 3px; font-weight: 700; }
+.lead-box {
+  background: rgba(245,158,11,0.08); border-left: 4px solid var(--gold);
+  border-radius: 0 14px 14px 0; padding: 14px 16px; margin-top: 10px;
+  color: #e2e8f0;
+}
+.toolbar {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between;
+  margin: 18px 0 14px;
+}
+.tabs { display: flex; flex-wrap: wrap; gap: 7px; }
+.tab {
+  background: #1e293b; color: #cbd5e1; border: 1px solid rgba(255,255,255,0.1);
+  padding: 7px 14px; border-radius: 99px; font-size: 0.85em; font-weight: 800; cursor: pointer;
+}
+.tab.active { background: var(--gold); color: #1a0f00; border-color: var(--gold-lt); }
+.search-box {
+  flex: 1; min-width: 200px; max-width: 320px;
+  background: #0f172a; border: 1.5px solid rgba(56,189,248,0.45);
+  color: #fff; border-radius: 99px; padding: 8px 16px; font-size: 0.9em; outline: none;
+}
+.search-box:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(245,158,11,0.2); }
+.sec { margin-bottom: 22px; }
+.sec-h {
+  font-size: 1.15em; font-weight: 900; color: var(--gold-lt);
+  margin-bottom: 12px; display: flex; align-items: center; gap: 8px;
+}
+.stock-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+.st-card {
+  background: var(--card); border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 7px;
+}
+.st-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.st-name { font-size: 1.08em; font-weight: 900; color: #fffbeb; }
+.st-badge { background: #065f46; color: #a7f3d0; font-size: 0.78em; font-weight: 800; padding: 3px 10px; border-radius: 99px; white-space: nowrap; }
+.bar { height: 7px; background: rgba(255,255,255,0.08); border-radius: 99px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: linear-gradient(90deg,#f59e0b,#fde047); }
+.st-blurb { font-size: 0.9em; color: #cbd5e1; }
+.st-tp { font-size: 0.8em; color: #7dd3fc; font-weight: 700; }
+.div-card {
+  background: var(--card); border: 1px solid rgba(244,63,94,0.35);
+  border-radius: 16px; padding: 16px; margin-bottom: 12px;
+}
+.vs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
+@media (max-width: 640px) { .vs-grid { grid-template-columns: 1fr; } }
+.bull { background: rgba(16,185,129,0.12); border-left: 3.5px solid var(--green); padding: 10px 12px; border-radius: 8px; font-size: 0.9em; color: #d1fae5; }
+.bear { background: rgba(244,63,94,0.13); border-left: 3.5px solid var(--red); padding: 10px 12px; border-radius: 8px; font-size: 0.9em; color: #ffe4e6; }
+.verdict { background: rgba(245,158,11,0.1); border-radius: 10px; padding: 10px 12px; font-size: 0.9em; color: var(--gold-lt); }
+.trend-card {
+  background: var(--card); border: 1px solid rgba(56,189,248,0.25);
+  border-radius: 16px; padding: 14px 16px; margin-bottom: 10px;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.chip { background: rgba(245,158,11,0.16); color: var(--gold-lt); font-size: 0.8em; font-weight: 800; padding: 3px 10px; border-radius: 8px; }
+.chain-card { background: var(--card2); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; margin-bottom: 10px; }
+.disclaimer {
+  margin-top: 24px; padding: 14px 16px; border-radius: 14px;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+  font-size: 0.78em; color: var(--muted); text-align: center;
+}
+.lock-screen {
+  max-width: 480px; margin: 72px auto; padding: 28px 24px; text-align: center;
+  background: var(--card); border: 2px solid var(--gold); border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+}
+.lock-screen h2 { color: var(--gold-lt); margin: 12px 0 10px; }
+.lock-screen p { color: #cbd5e1; font-size: 0.92em; margin-bottom: 18px; }
+.btn-line {
+  display: inline-block; background: linear-gradient(135deg,#f59e0b,#fbbf24);
+  color: #1a0f00; text-decoration: none; font-weight: 900; padding: 12px 24px; border-radius: 99px;
+}
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">🏛 AI 雷達 VIP｜法人情報精裝電子報</div>
+  <div class="fs-ctrl">
+    <button class="fs-btn active" onclick="setFS('')" id="fs-std">標準</button>
+    <button class="fs-btn" onclick="setFS('fs-lg')" id="fs-lg">大字</button>
+    <button class="fs-btn" onclick="setFS('fs-xl')" id="fs-xl">特大</button>
+  </div>
+</div>
+
+<div id="lock-view" class="lock-screen hidden">
+  <div style="font-size:48px;">👑</div>
+  <h2>此頁面僅限正式付費會員／VIP 閱讀</h2>
+  <p id="lock-msg">您的專屬 72 小時通行證已過期或尚未驗證。<br>請回到官方 LINE（@599erudf）點擊選單中央的「🏛 法人情報彙整」，即可重新開啟最新一期電子報！</p>
+  <a class="btn-line" href="https://lin.ee/pdQqaKr">回到 AI 雷達官方 LINE ›</a>
+</div>
+
+<div id="loading-view" class="lock-screen">
+  <div style="font-size:42px;">⏳</div>
+  <h2>正在驗證 VIP 通行證並解密今日報告...</h2>
+</div>
+
+<div id="app-view" class="wrap hidden"></div>
+
+<script>
+const TOKEN_SECRET = "howard7199_screener_2026_74d44cb4a04c9a42";
+
+function setFS(cls) {
+  document.body.className = cls;
+  document.getElementById("fs-std").classList.toggle("active", cls === "");
+  document.getElementById("fs-lg").classList.toggle("active", cls === "fs-lg");
+  document.getElementById("fs-xl").classList.toggle("active", cls === "fs-xl");
+  try { localStorage.setItem("intel_fs", cls); } catch(e) {}
+}
+try { const saved = localStorage.getItem("intel_fs"); if (saved) setFS(saved); } catch(e) {}
+
+async function sha256Bytes(str) {
+  const buf = new TextEncoder().encode(str);
+  return new Uint8Array(await crypto.subtle.digest("SHA-256", buf));
+}
+function toHex(u8) { return Array.from(u8).map(b => b.toString(16).padStart(2, "0")).join(""); }
+function b64ToBytes(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+async function verifyToken() {
+  const q = new URLSearchParams(location.search);
+  const token = q.get("token") || "";
+  const expires = q.get("expires") || "";
+  if (!token || !expires) return false;
+  const expNum = Number(expires);
+  if (expNum !== 0 && Date.now() / 1000 > expNum) return false;
+  const digest = toHex(await sha256Bytes(TOKEN_SECRET + expires)).slice(0, 16);
+  return digest === token;
+}
+
+async function decryptPayload(enc) {
+  const keyBytes = await sha256Bytes(TOKEN_SECRET);
+  const key = await crypto.subtle.importKey("raw", keyBytes, { name: "AES-GCM" }, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64ToBytes(enc.iv) }, key, b64ToBytes(enc.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+
+function esc(s) {
+  return String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+}
+
+let DATA = null;
+let CUR_TAB = "all";
+
+function renderApp(d) {
+  DATA = d;
+  const maxB = Math.max(...(d.consensus_stocks || []).map(s => s.broker_count || 1), 1);
+  const html = `
+    <div class="hero">
+      <div class="vip-tag">👑 VIP 付費會員獨享・${esc(d.date)} 晚間精裝版</div>
+      <h1>${esc(d.headline)}</h1>
+      <div class="hero-meta">更新時間：${esc(d.generated_at)} ｜ 盤勢溫度：${esc(d.market_mood)}</div>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="n">${esc(d.report_count)} 筆</div><div class="l">今日掃描報告</div></div>
+        <div class="kpi"><div class="n">${esc(d.broker_count)} 家</div><div class="l">外資與本土來源</div></div>
+        <div class="kpi"><div class="n" style="color:#34d399">${esc(d.positive_pct)}%</div><div class="l">正向觀點比例</div></div>
+      </div>
+      <div class="lead-box"><b>📝 總編白話導讀：</b><br>${esc(d.editor_lead)}</div>
+    </div>
+
+    <div class="toolbar" id="search">
+      <div class="tabs">
+        <button class="tab active" onclick="switchTab('all',this)">全部章節</button>
+        <button class="tab" onclick="switchTab('consensus',this)">🎯 共識榜 (${(d.consensus_stocks||[]).length})</button>
+        <button class="tab" onclick="switchTab('divergence',this)">⚡ 多空分歧 (${(d.divergences||[]).length})</button>
+        <button class="tab" onclick="switchTab('trends',this)">📈 熱門賽道 (${(d.industry_trends||[]).length})</button>
+        <button class="tab" onclick="switchTab('chains',this)">🔗 上下游</button>
+      </div>
+      <input class="search-box" id="q-input" type="search" placeholder="🔍 搜尋代號、股名或產業..." oninput="filterView()">
+    </div>
+
+    <div class="sec" data-sec="consensus">
+      <div class="sec-h">🎯 多家機構正向共識排行（TOP ${(d.consensus_stocks||[]).length}）</div>
+      <div class="stock-grid" id="consensus-list">
+        ${(d.consensus_stocks || []).map((s, idx) => `
+          <div class="st-card" data-kw="${esc((s.code+' '+s.name+' '+s.blurb).toLowerCase())}">
+            <div class="st-top">
+              <div class="st-name">${idx+1}. ${esc(s.name)} (${esc(s.code)})</div>
+              <div class="st-badge">🟢 ${esc(s.broker_count)} 家機構提及</div>
+            </div>
+            <div class="bar"><i style="width:${Math.max(15, Math.round((s.broker_count||1)*100/maxB))}%"></i></div>
+            <div class="st-blurb">${esc(s.blurb)}</div>
+            <div class="st-tp">📊 公開報告目標區間統計：${esc(s.tp_range)}</div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+
+    <div class="sec" data-sec="divergence">
+      <div class="sec-h">⚡ 多空觀點分歧與降評避雷室</div>
+      ${(d.divergences || []).length ? (d.divergences || []).map(v => `
+        <div class="div-card" data-kw="${esc((v.code+' '+v.name+' '+v.verdict).toLowerCase())}">
+          <div style="font-size:1.1em;font-weight:900;color:#fff;">⚔️ ${esc(v.name)} ${v.code ? '('+esc(v.code)+')' : ''}</div>
+          <div class="vs-grid">
+            <div class="bull"><b>🟢 看多方（${esc(v.bull_broker)}）：</b><br>${esc(v.bull_reason)}</div>
+            <div class="bear"><b>🔴 保守／降評方（${esc(v.bear_broker)}）：</b><br>${esc(v.bear_reason)}</div>
+          </div>
+          <div class="verdict">💡 <b>白話拆解：</b>${esc(v.verdict)}</div>
+        </div>
+      `).join("") : '<div class="st-card">今日暫無顯著多空降評分歧標的。</div>'}
+    </div>
+
+    <div class="sec" data-sec="trends">
+      <div class="sec-h">📈 四大連續發酵產業主軸</div>
+      ${(d.industry_trends || []).map(t => `
+        <div class="trend-card" data-kw="${esc((t.sector+' '+t.drivers+' '+(t.stocks||[]).join(' ')).toLowerCase())}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+            <b style="color:#fde68a;font-size:1.05em;">🔥 ${esc(t.sector)}</b>
+            <span class="st-badge" style="background:rgba(244,63,94,0.22);color:#fda4af;">${esc(t.streak)}</span>
+          </div>
+          <div style="font-size:0.92em;color:#cbd5e1;">${esc(t.drivers)}</div>
+          <div class="chips">${(t.stocks||[]).map(st => `<span class="chip">${esc(st)}</span>`).join("")}</div>
+        </div>
+      `).join("")}
+    </div>
+
+    <div class="sec" data-sec="chains">
+      <div class="sec-h">🔗 上下游供應鏈連動＆題材冷熱交替</div>
+      ${(d.supply_chains || []).map(ch => `
+        <div class="chain-card">
+          <div style="font-weight:900;color:#fbbf24;margin-bottom:6px;">⚡ ${esc(ch.trigger)}</div>
+          <div style="font-size:0.9em;margin-bottom:4px;">🔹 <b>上游受惠：</b>${esc(ch.upstream)}</div>
+          <div style="font-size:0.9em;">🔸 <b>下游擴散：</b>${esc(ch.downstream)}</div>
+        </div>
+      `).join("")}
+      <div class="vs-grid">
+        <div class="bull"><b>🌱 今日新冒出頭題材：</b><br>${((d.trend_changes||{}).new_themes||[]).map(x => '• '+esc(x)).join('<br>') || '無'}</div>
+        <div class="bear" style="background:rgba(148,163,184,0.1);border-color:#64748b;color:#cbd5e1;"><b>🍂 法人降溫退潮區：</b><br>${((d.trend_changes||{}).fading_themes||[]).map(x => '• '+esc(x)).join('<br>') || '無'}</div>
+      </div>
+    </div>
+
+    <div class="disclaimer">${esc(d.disclaimer)}<br>註：所有目標價區間與評等統計均摘錄自第三方公開研究報告，僅供產業研究參考。</div>
+  `;
+  const app = document.getElementById("app-view");
+  app.innerHTML = html;
+  app.classList.remove("hidden");
+  if (location.hash === "#search") {
+    setTimeout(() => {
+      const inp = document.getElementById("q-input");
+      if (inp) { inp.scrollIntoView({ behavior: "smooth", block: "center" }); inp.focus(); }
+    }, 200);
+  }
+}
+
+function switchTab(tab, btn) {
+  CUR_TAB = tab;
+  document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  document.querySelectorAll("[data-sec]").forEach(el => {
+    el.classList.toggle("hidden", tab !== "all" && el.getAttribute("data-sec") !== tab);
+  });
+}
+
+function filterView() {
+  const q = (document.getElementById("q-input").value || "").trim().toLowerCase();
+  document.querySelectorAll("[data-kw]").forEach(el => {
+    el.classList.toggle("hidden", q && !el.getAttribute("data-kw").includes(q));
+  });
+}
+
+(async function init() {
+  const ok = await verifyToken();
+  document.getElementById("loading-view").classList.add("hidden");
+  if (!ok) {
+    document.getElementById("lock-view").classList.remove("hidden");
+    return;
+  }
+  try {
+    const resp = await fetch("../backend/output/intel_latest.enc.json?_cb=" + Date.now());
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    const enc = await resp.json();
+    const data = await decryptPayload(enc);
+    renderApp(data);
+  } catch (e) {
+    document.getElementById("lock-msg").innerHTML = "載入最新一期電子報失敗（" + esc(e.message) + "），請稍後重試。";
+    document.getElementById("lock-view").classList.remove("hidden");
+  }
+})();
+</script>
+</body>
+</html>
