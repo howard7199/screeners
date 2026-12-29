@@ -249,6 +249,7 @@ function renderApp(d) {
             </div>
             <div class="bar"><i style="width:${Math.max(15, Math.round((s.broker_count||1)*100/maxB))}%"></i></div>
             <div class="st-blurb">${esc(s.blurb)}</div>
+            ${(s.brokers && s.brokers.length) ? `<div class="st-tp">🏢 涵蓋來源：${esc(s.brokers.slice(0,4).join("、"))}${s.broker_count > 4 ? " 等" : ""}（共 ${esc(s.mentions || s.broker_count)} 篇報告提及）</div>` : ""}
           </div>
         `).join("")}
       </div>
