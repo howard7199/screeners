@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0">
 <title>🏛 AI 雷達 VIP｜每日法人情報精裝電子報</title>
+<script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 <style>
 :root {
   --bg: #070b14;
@@ -162,6 +163,7 @@ body {
 
 <script>
 const TOKEN_SECRET = "howard7199_screener_2026_74d44cb4a04c9a42";
+const LIFF_ID = "2013487231-6GQvf7p9";
 
 function setFS(cls) {
   document.body.className = cls;
@@ -326,20 +328,35 @@ function filterView() {
 }
 
 (async function init() {
-  const ok = await verifyToken();
-  document.getElementById("loading-view").classList.add("hidden");
-  if (!ok) {
-    document.getElementById("lock-view").classList.remove("hidden");
-    return;
-  }
   try {
+    await liff.init({ liffId: LIFF_ID });
+    if (!liff.isLoggedIn()) {
+      liff.login({ redirectUri: location.href });
+      return;
+    }
+    const profile = await liff.getProfile();
+    const uid = (profile && profile.userId) ? profile.userId : "";
+    if (!uid) throw new Error("無法取得 LINE 身分");
+
     const resp = await fetch("../backend/output/intel_latest.enc.json?_cb=" + Date.now());
     if (!resp.ok) throw new Error("HTTP " + resp.status);
     const enc = await resp.json();
     const data = await decryptPayload(enc);
+
+    const myHash = toHex(await sha256Bytes(TOKEN_SECRET + ":" + uid)).slice(0, 20);
+    const allowList = data.allowed_uid_hashes || [];
+    document.getElementById("loading-view").classList.add("hidden");
+    if (!allowList.includes(myHash)) {
+      document.getElementById("lock-msg").innerHTML =
+        "🔒 您目前的 LINE 帳號尚未開通「正式付費會員」（7 天免費試用未開放，且轉傳之連結外人無法開啟）。<br><br>請回到官方 LINE（@599erudf）點選「💎 付費方案」升級後即可立即閱讀！";
+      document.getElementById("lock-view").classList.remove("hidden");
+      return;
+    }
     renderApp(data);
   } catch (e) {
-    document.getElementById("lock-msg").innerHTML = "載入最新一期電子報失敗（" + esc(e.message) + "），請稍後重試。";
+    document.getElementById("loading-view").classList.add("hidden");
+    document.getElementById("lock-msg").innerHTML =
+      "🔒 請透過官方 LINE（@599erudf）內的「🏛 法人情報彙整」按鈕開啟本頁（" + esc(e.message) + "）。";
     document.getElementById("lock-view").classList.remove("hidden");
   }
 })();
