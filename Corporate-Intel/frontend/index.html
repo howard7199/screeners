@@ -249,7 +249,7 @@ function renderApp(d) {
             </div>
             <div class="bar"><i style="width:${Math.max(15, Math.round((s.broker_count||1)*100/maxB))}%"></i></div>
             <div class="st-blurb">${esc(s.blurb)}</div>
-            <div class="st-tp">📊 公開報告目標區間統計：${esc(s.tp_range)}</div>
+            ${(s.brokers && s.brokers.length) ? `<div class="st-tp">🏢 涵蓋來源：${esc(s.brokers.slice(0,4).join("、"))}${s.broker_count > 4 ? " 等" : ""}（共 ${esc(s.mentions || s.broker_count)} 篇報告提及）</div>` : ""}
           </div>
         `).join("")}
       </div>
@@ -298,7 +298,7 @@ function renderApp(d) {
       </div>
     </div>
 
-    <div class="disclaimer">${esc(d.disclaimer)}<br>註：所有目標價區間與評等統計均摘錄自第三方公開研究報告，僅供產業研究參考。</div>
+    <div class="disclaimer">${esc(d.disclaimer)}<br>註：本頁面僅客觀彙整與統計公開研究報告之產業趨勢與提及熱度，不提供任何目標價或價格建議。</div>
   `;
   const app = document.getElementById("app-view");
   app.innerHTML = html;
