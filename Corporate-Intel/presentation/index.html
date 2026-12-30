@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+<meta name="theme-color" content="#050811">
+<title>《法人情報彙整》VIP 雙軌新品簡報｜互動講課版</title>
+<meta property="og:title" content="《法人情報彙整》VIP 雙軌新品簡報">
+<meta property="og:description" content="921 份法人報告，睡前 3 分鐘看完｜滑動看 10 頁實機標記簡報＋內建講稿提詞機">
+<style>
+:root {
+  --bg: #050811;
+  --surface: #0f172a;
+  --surface2: #162036;
+  --gold: #f59e0b;
+  --gold-lt: #fde68a;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --border: rgba(245, 158, 11, 0.3);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+  overflow-x: hidden;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+/* ── Top Header Bar ── */
+.topbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 10px 14px;
+  background: rgba(7, 11, 20, 0.96);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 40;
+  backdrop-filter: blur(10px);
+}
+.brand {
+  display: flex; align-items: center; gap: 7px;
+  min-width: 0;
+  font-size: 14px; font-weight: 900; color: var(--gold-lt);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.brand-short { display: none; }
+@media (max-width: 520px) {
+  .brand-full { display: none; }
+  .brand-short { display: inline; }
+  .brand .pill { display: none; }
+  .mobile-meta { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .notes-card { max-height: none; }
+  .stage-wrap { justify-content: flex-start; padding-top: 14px; gap: 10px; }
+}
+.brand .pill {
+  background: linear-gradient(135deg, #f59e0b, #fde047);
+  color: #1a0f00; font-size: 11px; font-weight: 900;
+  padding: 2px 8px; border-radius: 99px; flex-shrink: 0;
+}
+.top-actions { display: flex; gap: 6px; flex-shrink: 0; }
+.icon-btn {
+  background: var(--surface2); color: var(--gold-lt);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 99px; padding: 5px 11px;
+  font-size: 12px; font-weight: 800; cursor: pointer;
+  white-space: nowrap; text-decoration: none;
+  display: inline-flex; align-items: center; gap: 4px;
+}
+.icon-btn:hover, .icon-btn.active { background: var(--gold); color: #1a0f00; border-color: var(--gold-lt); }
+
+/* Progress hairline */
+.progress-track { width: 100%; height: 3px; background: rgba(255,255,255,0.08); flex-shrink: 0; }
+.progress-bar { height: 100%; width: 10%; background: linear-gradient(90deg, #f59e0b, #fde047, #38bdf8); transition: width 0.25s ease; }
+
+/* ── Main Stage ── */
+.stage-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 12px 0;
+  gap: 12px;
+  min-height: 0;
+}
+
+.slide-frame {
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #070b15;
+  border: 1.5px solid rgba(245, 158, 11, 0.35);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
+  touch-action: pan-y;
+  user-select: none;
+}
+.slide-frame img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  display: block;
+  background: #050811;
+  cursor: zoom-in;
+}
+
+/* Desktop side click arrows overlaid neatly on edge */
+.edge-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(5, 8, 17, 0.65); color: #fde68a;
+  border: 1.5px solid rgba(245,158,11,0.45);
+  display: none; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 900; cursor: pointer; z-index: 5;
+  transition: all 0.15s;
+}
+.edge-arrow:hover { background: var(--gold); color: #1a0f00; }
+.edge-arrow.left { left: 12px; }
+.edge-arrow.right { right: 12px; }
+@media (min-width: 820px) {
+  .stage-wrap { padding: 14px 20px 0; }
+  .edge-arrow { display: flex; }
+}
+
+/* Slide title caption strip (handy on small mobile screens) */
+.mobile-meta {
+  width: 100%; max-width: 1280px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 0 2px;
+}
+.slide-caption { font-size: 14px; font-weight: 800; color: var(--gold-lt); line-height: 1.3; }
+.swipe-hint { font-size: 11.5px; color: var(--muted); white-space: nowrap; flex-shrink: 0; }
+
+/* ── Speaker Notes Card (always cleanly separated below slide — ZERO overlap!) ── */
+.notes-card {
+  width: 100%; max-width: 1280px;
+  background: rgba(15, 23, 42, 0.94);
+  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  border-radius: 14px;
+  padding: 13px 16px;
+  margin-bottom: 12px;
+  max-height: 220px;
+  overflow-y: auto;
+  display: none;
+}
+.notes-card.open { display: block; }
+.notes-head {
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 12.5px; font-weight: 900; color: #fbbf24; margin-bottom: 6px;
+}
+.notes-body {
+  font-size: 14.5px; line-height: 1.68; color: #fef3c7; font-weight: 500;
+}
+
+/* ── Thumbnail Quick-Jump Dots ── */
+.dots {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  padding: 2px 10px 8px;
+  flex-wrap: nowrap; overflow-x: auto; max-width: 100%;
+}
+.dot {
+  width: 26px; height: 6px; border-radius: 99px;
+  background: rgba(255,255,255,0.18); border: none; cursor: pointer;
+  flex-shrink: 0; transition: all 0.2s;
+}
+.dot.active { width: 38px; background: linear-gradient(90deg, #f59e0b, #fde047); }
+
+/* ── Crisp Single-Row Bottom Control Bar ── */
+.controls {
+  position: sticky; bottom: 0; z-index: 40;
+  background: rgba(7, 11, 20, 0.96);
+  border-top: 1px solid var(--border);
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  backdrop-filter: blur(12px);
+}
+.ctrl-btn {
+  background: var(--surface2); color: #f8fafc;
+  border: 1px solid rgba(255,255,255,0.16);
+  border-radius: 99px; padding: 8px 14px;
+  font-size: 13px; font-weight: 800; cursor: pointer;
+  white-space: nowrap; flex-shrink: 0;
+  display: inline-flex; align-items: center; gap: 4px;
+}
+.ctrl-btn.primary {
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+  color: #1a0f00; border-color: #fde68a;
+}
+.ctrl-btn.active { background: #38bdf8; color: #082f49; border-color: #7dd3fc; }
+.ctrl-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.counter {
+  font-size: 13.5px; font-weight: 900; color: var(--gold-lt);
+  padding: 0 6px; white-space: nowrap; flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Thumbnail Grid Overlay ── */
+.modal {
+  position: fixed; inset: 0; z-index: 100;
+  background: rgba(3, 5, 11, 0.95);
+  display: none; flex-direction: column;
+  padding: 16px;
+}
+.modal.open { display: flex; }
+.modal-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 14px;
+}
+.modal-title { font-size: 16px; font-weight: 900; color: var(--gold-lt); }
+.grid-scroll {
+  flex: 1; overflow-y: auto;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px; align-content: start;
+}
+.thumb {
+  background: var(--surface); border: 2px solid rgba(255,255,255,0.1);
+  border-radius: 12px; overflow: hidden; cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.thumb:hover, .thumb.active { border-color: #fbbf24; transform: translateY(-2px); }
+.thumb img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.thumb-t { padding: 8px 10px; font-size: 12.5px; font-weight: 800; color: #e2e8f0; }
+
+/* ── Fullscreen Zoom Lightbox ── */
+.zoom-modal {
+  position: fixed; inset: 0; z-index: 120;
+  background: #000;
+  display: none; flex-direction: column;
+}
+.zoom-modal.open { display: flex; }
+.zoom-bar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 14px; background: rgba(15,23,42,0.9);
+  font-size: 13px; color: var(--gold-lt); font-weight: 800;
+}
+.zoom-scroll {
+  flex: 1; overflow: auto; -webkit-overflow-scrolling: touch;
+  display: flex; align-items: center; justify-content: center;
+}
+.zoom-scroll img { width: 180vw; max-width: none; height: auto; display: block; }
+@media (min-width: 820px) { .zoom-scroll img { width: 100%; max-height: 100%; object-fit: contain; } }
+
+/* Fullscreen presentation optimization */
+:fullscreen .topbar, :fullscreen .dots { display: none; }
+:fullscreen .stage-wrap { padding: 0; }
+:fullscreen .slide-frame { max-width: none; width: 100vw; height: auto; max-height: calc(100vh - 58px); border: none; border-radius: 0; }
+:fullscreen .notes-card { position: fixed; bottom: 62px; left: 50%; transform: translateX(-50%); width: min(1000px, 92vw); max-height: 160px; z-index: 35; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="pill">VIP 雙軌</span>
+    <span class="brand-full">《法人情報彙整》新品發表簡報</span>
+    <span class="brand-short">《法人情報》簡報</span>
+  </div>
+  <div class="top-actions">
+    <button class="icon-btn" onclick="openGrid()">📑 目錄</button>
+    <a class="icon-btn" href="corporate_intel_deck.pdf" target="_blank" rel="noopener">📄 PDF</a>
+    <a class="icon-btn" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener" style="background:#06c755;color:#fff;border-color:#06c755;">LINE</a>
+  </div>
+</header>
+<div class="progress-track"><div class="progress-bar" id="pbar"></div></div>
+
+<main class="stage-wrap">
+  <div class="slide-frame" id="swipe-area">
+    <button class="edge-arrow left" onclick="prev()" aria-label="上一頁">‹</button>
+    <img id="slide-img" src="slides_web/slide_01.jpg" alt="簡報投影片" onclick="openZoom()">
+    <button class="edge-arrow right" onclick="next()" aria-label="下一頁">›</button>
+  </div>
+
+  <div class="mobile-meta">
+    <div class="slide-caption" id="caption"></div>
+    <div class="swipe-hint">👈 左右滑動換頁・點圖放大 👉</div>
+  </div>
+
+  <div class="notes-card open" id="notes-card">
+    <div class="notes-head">
+      <span>📝 講課提詞稿（可按 N 隱藏／顯示）</span>
+      <span id="notes-time"></span>
+    </div>
+    <div class="notes-body" id="notes-body"></div>
+  </div>
+</main>
+
+<div class="dots" id="dots"></div>
+
+<nav class="controls">
+  <button class="ctrl-btn" id="btn-prev" onclick="prev()">‹ 上頁</button>
+  <span class="counter" id="counter">1 / 10</span>
+  <button class="ctrl-btn primary" id="btn-next" onclick="next()">下頁 ›</button>
+  <button class="ctrl-btn active" id="btn-notes" onclick="toggleNotes()">📝 講稿</button>
+  <button class="ctrl-btn" onclick="toggleFS()">⛶ 全螢幕</button>
+</nav>
+
+<!-- Thumbnail Grid Modal -->
+<div class="modal" id="grid-modal">
+  <div class="modal-head">
+    <div class="modal-title">📑 快速跳頁目錄（共 10 頁）</div>
+    <button class="icon-btn" onclick="closeGrid()">✕ 關閉</button>
+  </div>
+  <div class="grid-scroll" id="grid-scroll"></div>
+</div>
+
+<!-- Lightbox Zoom Modal -->
+<div class="zoom-modal" id="zoom-modal">
+  <div class="zoom-bar">
+    <span>🔍 放大檢視（可雙指縮放・左右滑動）</span>
+    <button class="icon-btn" onclick="closeZoom()">✕ 返回簡報</button>
+  </div>
+  <div class="zoom-scroll"><img id="zoom-img" src="slides_web/slide_01.jpg" alt="放大簡報"></div>
+</div>
+
+<script>
+const SLIDES = [
+  {
+    title: "01｜炸場開場：921 份法人報告，睡前 3 分鐘看完",
+    time: "建議 25 秒",
+    note: "【開場鉤子】各位戰友大家早！今天這場發表會，我要介紹一個讓所有人『睡前省下 3 小時』的年度重量級新功能——《法人情報彙整》VIP 雙軌精裝電子報。大家先看畫面右邊三個真實數字：光昨晚一個晚上，系統就幫你掃描了 921 筆研究資料、橫跨 82 家機構來源、覆蓋 344 檔股票。而你現在只需要——打開 LINE，花 3 分鐘看完！"
+  },
+  {
+    title: "02｜痛點爆點對比：舊版文字磚頭 vs 新版雙軌精裝",
+    time: "建議 40 秒",
+    note: "【痛點共鳴】為什麼我們要大改版？大家看左邊這張真實舊畫面：密密麻麻像啃磚頭一樣，滑到一半還會斷句腰斬，根本看不完。所以我們把同樣的真實數據，重新打磨成右邊的『私銀級雙軌情報』——LINE 裡面滑 5 張精華卡，點一下還能展開完整精裝電子報！講白話、有重點、有來源，而且每一天晚上自動更新。"
+  },
+  {
+    title: "03｜選單入口標記：正中央黑金橫幅一鍵直達",
+    time: "建議 30 秒",
+    note: "【入口導覽】這個新功能藏在哪裡？不用記任何指令！打開官方 LINE 圖文選單，最醒目的『正中央黑金橫幅』寫著《法人情報彙整｜VIP・付費會員獨享》——手指一點，立刻秒回！原本上排六大工具跟下排五大雷達位置完全沒變，老朋友不用重新適應。而且全部走 LINE Reply，會員每天點幾次都秒開。"
+  },
+  {
+    title: "04｜第一軌：免跳出 LINE，左右滑 5 張精華卡",
+    time: "建議 60 秒",
+    note: "【第一軌實機講解】點下去第一秒，你在 LINE 裡就會收到這『5 張左右滑動黑金圖卡』：① 第 1 張總編夜讀，用泡茶聊天的白話口吻定調今晚兩大主線，底部按鈕直通電子報；② 第 2 張多家共識 TOP 5，排好機構家數與『涵蓋來源』；③ 第 3 張多空交火避雷室，誰被開第一槍降評一眼抓出來；④ 第 4 張連續發酵賽道，矽光子連熱 11 天不是一日煙火；⑤ 第 5 張供應鏈蝴蝶效應，看懂上下游誰在吃肉、誰在退潮！"
+  },
+  {
+    title: "05｜第二軌：可放大・可搜尋手機精裝互動電子報",
+    time: "建議 60 秒",
+    note: "【第二軌實機講解】如果覺得 5 張卡看不過癮，直接點 Card 1 或 Card 5 的金色按鈕，就會秒開這份『手機精裝互動電子報』！三個亮點：① 右上角【標準／大字／特大】一鍵切換，45～70 歲長輩滑手機不用瞇眼睛；② TOP 12 排行都有熱度條與『🏢 涵蓋來源』，完全公開透明、沒有任何目標價；③ 內建分章切換跟即時搜尋框，輸入『機器人』或代號 1 秒篩出所有情報！"
+  },
+  {
+    title: "06｜防外流黑科技：LIFF 認人鎖死，外人 1 秒打不開",
+    time: "建議 45 秒",
+    note: "【安全防外流爆點】很多付費會員最在意的問題：『我花錢買的情報，會不會被轉傳看免錢？』我們直接上黑科技——LINE 官方 LIFF 認人鎖死！只有本人手機的 LINE 帳號通過 SHA-256 雜湊白名單比對，瀏覽器才會用 AES-256-GCM 即時解密；只要轉傳給外人或複製去 Chrome 開啟，1 秒都打不開，直接跳出右邊這張攔截畫面！"
+  },
+  {
+    title: "07｜試用轉單引擎：非付費看到的預告解鎖卡",
+    time: "建議 45 秒",
+    note: "【試用轉單機制】那還沒付費的 7 天體驗新朋友點進去會看到什麼？不是冷冰冰的一句『你不能看』！系統會自動跳出這張『黑金情報規模預告卡』——秀出今晚真實掃描的 921 筆報告、12 檔共識焦點、2 檔降評避雷，再給你 3 條不露股名的神祕線索。看得到熱度與價值、同時把名單鎖住，底下直接一鍵點進付費方案！"
+  },
+  {
+    title: "08｜權限全覽：誰能看？誰會被攔截？",
+    time: "建議 35 秒",
+    note: "【權限全覽說明】左邊綠色是可以完整閱讀的三大族群——『正式付費會員（月／季／年繳）』、『👑 金色 VIP 招待親友』、以及『管理員與指定名單』；右邊紅色一律看到預告解鎖卡——『7 天自動試用新好友』、『一般試用邀請碼』、『未開通或已到期帳號』，以及『外流轉傳連結』。原本的五大雷達、四大篩選器跟風控中心，7 天試用仍照常體驗！"
+  },
+  {
+    title: "09｜使用限制 × 法規合規紅線（零目標價）",
+    time: "建議 45 秒",
+    note: "【限制與合規】① 每晚約 22:00 自動發行最新一期，白天看最新存檔版；② 必須本人 LINE 帳號驗證開啟；③ 最重要——我們不是投顧公司！不管在 LINE 字卡還是電子報網頁，『絕不提供目標價、建議價或買賣指令』！只客觀統計機構提及家數、涵蓋來源與產業事由，價格判斷請自行評估或詢問營業員；④ 僅供產業研究參考。"
+  },
+  {
+    title: "10｜成交收尾：一天只要 NT$9.9，把 82 家研究機構請回家",
+    time: "建議 40 秒",
+    note: "【成交收尾】算一筆最真實的帳！自己爬 82 家研究機構、整理 921 筆資料每天至少 3 小時。現在年繳 NT$3,600 用一整年，一天只要『9.9 元』——比超商茶葉蛋還便宜！季繳 NT$1,000 也只要一天 11.1 元！除了每晚這份雙軌《法人情報彙整》，還整包附上五大即時雷達、四大篩選器、走勢比較跟風控中心。現在就打開官方 LINE @599erudf 點『💎 付費方案』，今晚立刻解鎖！"
+  }
+];
+
+let cur = 0;
+const imgEl = document.getElementById("slide-img");
+const zoomImg = document.getElementById("zoom-img");
+const counterEl = document.getElementById("counter");
+const capEl = document.getElementById("caption");
+const notesBody = document.getElementById("notes-body");
+const notesTime = document.getElementById("notes-time");
+const pbar = document.getElementById("pbar");
+const dotsWrap = document.getElementById("dots");
+
+// Build dots & thumbnails
+SLIDES.forEach((s, i) => {
+  const b = document.createElement("button");
+  b.className = "dot" + (i === 0 ? " active" : "");
+  b.title = s.title;
+  b.onclick = () => go(i);
+  dotsWrap.appendChild(b);
+
+  const th = document.createElement("div");
+  th.className = "thumb";
+  th.dataset.idx = i;
+  th.innerHTML = `<img loading="lazy" src="slides_web/slide_${String(i+1).padStart(2,"0")}.jpg" alt="${s.title}"><div class="thumb-t">${s.title}</div>`;
+  th.onclick = () => { go(i); closeGrid(); };
+  document.getElementById("grid-scroll").appendChild(th);
+});
+
+// Preload adjacent slides
+function preload(i) {
+  [i - 1, i + 1].forEach(k => {
+    if (k >= 0 && k < SLIDES.length) {
+      const im = new Image();
+      im.src = `slides_web/slide_${String(k+1).padStart(2,"0")}.jpg`;
+    }
+  });
+}
+
+function go(i) {
+  cur = Math.max(0, Math.min(SLIDES.length - 1, i));
+  const src = `slides_web/slide_${String(cur+1).padStart(2,"0")}.jpg`;
+  imgEl.src = src;
+  zoomImg.src = src;
+  counterEl.textContent = `${cur + 1} / ${SLIDES.length}`;
+  capEl.textContent = SLIDES[cur].title;
+  notesBody.textContent = SLIDES[cur].note;
+  notesTime.textContent = SLIDES[cur].time;
+  pbar.style.width = `${((cur + 1) / SLIDES.length) * 100}%`;
+  document.getElementById("btn-prev").disabled = (cur === 0);
+  document.getElementById("btn-next").disabled = (cur === SLIDES.length - 1);
+  document.querySelectorAll(".dot").forEach((d, idx) => d.classList.toggle("active", idx === cur));
+  document.querySelectorAll(".thumb").forEach((t, idx) => t.classList.toggle("active", idx === cur));
+  history.replaceState(null, "", `#${cur + 1}`);
+  preload(cur);
+}
+function next() { if (cur < SLIDES.length - 1) go(cur + 1); }
+function prev() { if (cur > 0) go(cur - 1); }
+
+function toggleNotes() {
+  const c = document.getElementById("notes-card");
+  const open = c.classList.toggle("open");
+  document.getElementById("btn-notes").classList.toggle("active", open);
+}
+function openGrid() { document.getElementById("grid-modal").classList.add("open"); }
+function closeGrid() { document.getElementById("grid-modal").classList.remove("open"); }
+function openZoom() { document.getElementById("zoom-modal").classList.add("open"); }
+function closeZoom() { document.getElementById("zoom-modal").classList.remove("open"); }
+function toggleFS() {
+  if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+  else document.exitFullscreen?.();
+}
+
+// Swipe support on mobile
+let sx = 0, sy = 0;
+const swipeArea = document.getElementById("swipe-area");
+swipeArea.addEventListener("touchstart", e => {
+  sx = e.changedTouches[0].clientX;
+  sy = e.changedTouches[0].clientY;
+}, { passive: true });
+swipeArea.addEventListener("touchend", e => {
+  const dx = e.changedTouches[0].clientX - sx;
+  const dy = e.changedTouches[0].clientY - sy;
+  if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+    if (dx < 0) next(); else prev();
+  }
+}, { passive: true });
+
+// Keyboard shortcuts
+window.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") { e.preventDefault(); next(); }
+  else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); prev(); }
+  else if (e.key.toLowerCase() === "n") toggleNotes();
+  else if (e.key.toLowerCase() === "f") toggleFS();
+  else if (e.key === "Escape") { closeGrid(); closeZoom(); }
+});
+
+// Auto-collapse notes on desktop fullscreen? Keep open by default on portrait so speaker can read immediately!
+const initHash = parseInt((location.hash || "#1").replace("#", ""), 10);
+go(isNaN(initHash) ? 0 : initHash - 1);
+</script>
+</body>
+</html>
