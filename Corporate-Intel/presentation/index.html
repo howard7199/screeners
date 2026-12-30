@@ -299,7 +299,7 @@ body {
   <div class="brand">
     <span class="pill">有聲版</span>
     <span class="brand-full">《法人情報彙整》VIP 雙軌新品有聲簡報</span>
-    <span class="brand-short">《法人情報》有聲簡報</span>
+    <span class="brand-short">法人情報</span>
   </div>
   <div class="top-actions">
     <button class="icon-btn" onclick="openGrid()">📑 目錄</button>
@@ -322,8 +322,8 @@ body {
     <button class="play-btn" id="play-btn" onclick="togglePlay()">▶ 播放配音</button>
     <div class="scrub-wrap">
       <div class="scrub-meta">
-        <span id="audio-status">點擊播放，自動翻頁導覽（全程 5 分 30 秒）</span>
-        <span id="audio-time">0:00 / 0:26</span>
+        <span id="audio-status" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">自動翻頁（全程 5:31）</span>
+        <span id="audio-time" style="white-space:nowrap;flex-shrink:0;margin-left:6px;">0:00 / 0:26</span>
       </div>
       <input class="scrub-range" id="scrub" type="range" min="0" max="100" value="0" oninput="seekAudio(this.value)">
     </div>
@@ -514,12 +514,12 @@ function go(i, shouldPlay = false) {
   }
   if (shouldPlay) {
     audio.play().then(updatePlayBtn).catch(() => {
-      audioStatus.textContent = "請再點一次「播放配音」啟動聲音";
+      audioStatus.textContent = "請點「播放配音」啟動";
       updatePlayBtn();
     });
   } else {
     audio.pause();
-    audioStatus.textContent = "點擊「播放配音」，自動翻頁導覽（全程 5 分 30 秒）";
+    audioStatus.textContent = "自動翻頁（全程 5:31）";
     updatePlayBtn();
   }
 }
