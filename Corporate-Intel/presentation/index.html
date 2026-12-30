@@ -48,14 +48,6 @@ body {
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .brand-short { display: none; }
-@media (max-width: 520px) {
-  .brand-full { display: none; }
-  .brand-short { display: inline; }
-  .brand .pill { display: none; }
-  .mobile-meta { flex-direction: column; align-items: flex-start; gap: 3px; }
-  .notes-card { max-height: none; }
-  .stage-wrap { justify-content: flex-start; padding-top: 14px; gap: 10px; }
-}
 .brand .pill {
   background: linear-gradient(135deg, #f59e0b, #fde047);
   color: #1a0f00; font-size: 11px; font-weight: 900;
@@ -251,6 +243,17 @@ body {
 :fullscreen .stage-wrap { padding: 0; }
 :fullscreen .slide-frame { max-width: none; width: 100vw; height: auto; max-height: calc(100vh - 58px); border: none; border-radius: 0; }
 :fullscreen .notes-card { position: fixed; bottom: 62px; left: 50%; transform: translateX(-50%); width: min(1000px, 92vw); max-height: 160px; z-index: 35; }
+
+/* Mobile Portrait Final Override (keep at end of stylesheet) */
+@media (max-width: 520px) {
+  .brand-full { display: none; }
+  .brand-short { display: inline; }
+  .brand .pill { display: none; }
+  .stage-wrap { justify-content: flex-start; padding-top: 12px; gap: 10px; overflow-y: auto; }
+  .mobile-meta { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .notes-card { max-height: none; overflow: visible; flex-shrink: 0; }
+  .ctrl-btn { padding: 7px 11px; font-size: 12.5px; }
+}
 </style>
 </head>
 <body>
