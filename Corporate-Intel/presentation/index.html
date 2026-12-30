@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
 <meta name="theme-color" content="#050811">
-<title>《法人情報彙整》VIP 雙軌新品簡報｜互動講課版</title>
-<meta property="og:title" content="《法人情報彙整》VIP 雙軌新品簡報">
-<meta property="og:description" content="921 份法人報告，睡前 3 分鐘看完｜滑動看 10 頁實機標記簡報＋內建講稿提詞機">
+<title>《法人情報彙整》VIP 雙軌新品有聲簡報</title>
+<meta property="og:title" content="《法人情報彙整》VIP 雙軌新品有聲簡報">
+<meta property="og:description" content="921 份法人報告，睡前 3 分鐘看完｜一鍵播放完整配音簡報，自動翻頁導覽">
 <style>
 :root {
   --bg: #050811;
@@ -34,7 +34,7 @@ body {
 
 /* ── Top Header Bar ── */
 .topbar {
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
   padding: 10px 14px;
   background: rgba(7, 11, 20, 0.96);
   border-bottom: 1px solid var(--border);
@@ -47,17 +47,17 @@ body {
   font-size: 14px; font-weight: 900; color: var(--gold-lt);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.brand-short { display: none; }
 .brand .pill {
   background: linear-gradient(135deg, #f59e0b, #fde047);
   color: #1a0f00; font-size: 11px; font-weight: 900;
   padding: 2px 8px; border-radius: 99px; flex-shrink: 0;
 }
+.brand-short { display: none; }
 .top-actions { display: flex; gap: 6px; flex-shrink: 0; }
 .icon-btn {
   background: var(--surface2); color: var(--gold-lt);
   border: 1px solid rgba(255,255,255,0.14);
-  border-radius: 99px; padding: 5px 11px;
+  border-radius: 99px; padding: 5px 10px;
   font-size: 12px; font-weight: 800; cursor: pointer;
   white-space: nowrap; text-decoration: none;
   display: inline-flex; align-items: center; gap: 4px;
@@ -76,14 +76,14 @@ body {
   align-items: center;
   justify-content: center;
   padding: 12px 12px 0;
-  gap: 12px;
+  gap: 10px;
   min-height: 0;
 }
 
 .slide-frame {
   position: relative;
   width: 100%;
-  max-width: 1280px;
+  max-width: 1240px;
   aspect-ratio: 16 / 9;
   border-radius: 14px;
   overflow: hidden;
@@ -101,7 +101,6 @@ body {
   cursor: zoom-in;
 }
 
-/* Desktop side click arrows overlaid neatly on edge */
 .edge-arrow {
   position: absolute; top: 50%; transform: translateY(-50%);
   width: 44px; height: 44px; border-radius: 50%;
@@ -115,38 +114,80 @@ body {
 .edge-arrow.left { left: 12px; }
 .edge-arrow.right { right: 12px; }
 @media (min-width: 820px) {
-  .stage-wrap { padding: 14px 20px 0; }
+  .stage-wrap { padding: 12px 20px 0; }
   .edge-arrow { display: flex; }
 }
 
-/* Slide title caption strip (handy on small mobile screens) */
+/* ── Dedicated Voice Narration Player Bar ── */
+.audio-bar {
+  width: 100%; max-width: 1240px;
+  background: linear-gradient(135deg, rgba(39, 27, 5, 0.92), rgba(15, 23, 42, 0.95));
+  border: 1.5px solid rgba(245, 158, 11, 0.55);
+  border-radius: 16px;
+  padding: 9px 12px;
+  display: flex; align-items: center; gap: 10px;
+  box-shadow: 0 8px 26px rgba(245, 158, 11, 0.18);
+}
+.play-btn {
+  background: linear-gradient(135deg, #f59e0b, #fde047);
+  color: #1a0f00; border: none; border-radius: 99px;
+  padding: 8px 15px; font-size: 13px; font-weight: 900;
+  cursor: pointer; white-space: nowrap; flex-shrink: 0;
+  display: inline-flex; align-items: center; gap: 5px;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+}
+.play-btn.playing {
+  background: linear-gradient(135deg, #34d399, #10b981);
+  color: #052e16;
+}
+.scrub-wrap {
+  flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 60px;
+}
+.scrub-meta {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 11px; color: #fde68a; font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.scrub-range {
+  width: 100%; accent-color: #fbbf24; height: 5px; cursor: pointer;
+}
+.mini-ctrl {
+  background: #1e293b; color: #fde68a;
+  border: 1px solid rgba(245,158,11,0.35);
+  border-radius: 99px; padding: 5px 9px;
+  font-size: 11.5px; font-weight: 900; cursor: pointer;
+  white-space: nowrap; flex-shrink: 0;
+}
+.mini-ctrl:hover { background: #f59e0b; color: #1a0f00; }
+
+/* Slide title caption strip */
 .mobile-meta {
-  width: 100%; max-width: 1280px;
+  width: 100%; max-width: 1240px;
   display: flex; align-items: center; justify-content: space-between; gap: 10px;
   padding: 0 2px;
 }
 .slide-caption { font-size: 14px; font-weight: 800; color: var(--gold-lt); line-height: 1.3; }
 .swipe-hint { font-size: 11.5px; color: var(--muted); white-space: nowrap; flex-shrink: 0; }
 
-/* ── Speaker Notes Card (always cleanly separated below slide — ZERO overlap!) ── */
+/* ── Narration Script Card ── */
 .notes-card {
-  width: 100%; max-width: 1280px;
+  width: 100%; max-width: 1240px;
   background: rgba(15, 23, 42, 0.94);
-  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  border: 1.5px solid rgba(245, 158, 11, 0.35);
   border-radius: 14px;
-  padding: 13px 16px;
-  margin-bottom: 12px;
-  max-height: 220px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  max-height: 165px;
   overflow-y: auto;
   display: none;
 }
 .notes-card.open { display: block; }
 .notes-head {
   display: flex; align-items: center; justify-content: space-between;
-  font-size: 12.5px; font-weight: 900; color: #fbbf24; margin-bottom: 6px;
+  font-size: 12px; font-weight: 900; color: #fbbf24; margin-bottom: 5px;
 }
 .notes-body {
-  font-size: 14.5px; line-height: 1.68; color: #fef3c7; font-weight: 500;
+  font-size: 14.5px; line-height: 1.65; color: #fef3c7; font-weight: 500;
 }
 
 /* ── Thumbnail Quick-Jump Dots ── */
@@ -156,26 +197,26 @@ body {
   flex-wrap: nowrap; overflow-x: auto; max-width: 100%;
 }
 .dot {
-  width: 26px; height: 6px; border-radius: 99px;
+  width: 24px; height: 6px; border-radius: 99px;
   background: rgba(255,255,255,0.18); border: none; cursor: pointer;
   flex-shrink: 0; transition: all 0.2s;
 }
 .dot.active { width: 38px; background: linear-gradient(90deg, #f59e0b, #fde047); }
 
-/* ── Crisp Single-Row Bottom Control Bar ── */
+/* ── Bottom Control Bar ── */
 .controls {
   position: sticky; bottom: 0; z-index: 40;
   background: rgba(7, 11, 20, 0.96);
   border-top: 1px solid var(--border);
-  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
-  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 9px 10px calc(9px + env(safe-area-inset-bottom));
+  display: flex; align-items: center; justify-content: center; gap: 7px;
   backdrop-filter: blur(12px);
 }
 .ctrl-btn {
   background: var(--surface2); color: #f8fafc;
   border: 1px solid rgba(255,255,255,0.16);
-  border-radius: 99px; padding: 8px 14px;
-  font-size: 13px; font-weight: 800; cursor: pointer;
+  border-radius: 99px; padding: 8px 13px;
+  font-size: 12.5px; font-weight: 800; cursor: pointer;
   white-space: nowrap; flex-shrink: 0;
   display: inline-flex; align-items: center; gap: 4px;
 }
@@ -186,8 +227,8 @@ body {
 .ctrl-btn.active { background: #38bdf8; color: #082f49; border-color: #7dd3fc; }
 .ctrl-btn:disabled { opacity: 0.35; cursor: not-allowed; }
 .counter {
-  font-size: 13.5px; font-weight: 900; color: var(--gold-lt);
-  padding: 0 6px; white-space: nowrap; flex-shrink: 0;
+  font-size: 13px; font-weight: 900; color: var(--gold-lt);
+  padding: 0 4px; white-space: nowrap; flex-shrink: 0;
   font-variant-numeric: tabular-nums;
 }
 
@@ -195,14 +236,12 @@ body {
 .modal {
   position: fixed; inset: 0; z-index: 100;
   background: rgba(3, 5, 11, 0.95);
-  display: none; flex-direction: column;
-  padding: 16px;
+  display: none; flex-direction: column; padding: 16px;
 }
 .modal.open { display: flex; }
 .modal-head {
   display: flex; align-items: center; justify-content: space-between;
-  padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1);
-  margin-bottom: 14px;
+  padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 14px;
 }
 .modal-title { font-size: 16px; font-weight: 900; color: var(--gold-lt); }
 .grid-scroll {
@@ -213,16 +252,14 @@ body {
 .thumb {
   background: var(--surface); border: 2px solid rgba(255,255,255,0.1);
   border-radius: 12px; overflow: hidden; cursor: pointer;
-  transition: transform 0.15s, border-color 0.15s;
 }
-.thumb:hover, .thumb.active { border-color: #fbbf24; transform: translateY(-2px); }
+.thumb:hover, .thumb.active { border-color: #fbbf24; }
 .thumb img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
 .thumb-t { padding: 8px 10px; font-size: 12.5px; font-weight: 800; color: #e2e8f0; }
 
-/* ── Fullscreen Zoom Lightbox ── */
+/* ── Zoom Lightbox ── */
 .zoom-modal {
-  position: fixed; inset: 0; z-index: 120;
-  background: #000;
+  position: fixed; inset: 0; z-index: 120; background: #000;
   display: none; flex-direction: column;
 }
 .zoom-modal.open { display: flex; }
@@ -238,21 +275,21 @@ body {
 .zoom-scroll img { width: 180vw; max-width: none; height: auto; display: block; }
 @media (min-width: 820px) { .zoom-scroll img { width: 100%; max-height: 100%; object-fit: contain; } }
 
-/* Fullscreen presentation optimization */
+/* Fullscreen polish */
 :fullscreen .topbar, :fullscreen .dots { display: none; }
-:fullscreen .stage-wrap { padding: 0; }
-:fullscreen .slide-frame { max-width: none; width: 100vw; height: auto; max-height: calc(100vh - 58px); border: none; border-radius: 0; }
-:fullscreen .notes-card { position: fixed; bottom: 62px; left: 50%; transform: translateX(-50%); width: min(1000px, 92vw); max-height: 160px; z-index: 35; }
+:fullscreen .stage-wrap { padding: 6px; }
+:fullscreen .slide-frame { max-width: none; width: 100vw; max-height: calc(100vh - 122px); border: none; border-radius: 0; }
 
-/* Mobile Portrait Final Override (keep at end of stylesheet) */
-@media (max-width: 520px) {
+/* Mobile Portrait Final Override */
+@media (max-width: 560px) {
   .brand-full { display: none; }
   .brand-short { display: inline; }
   .brand .pill { display: none; }
-  .stage-wrap { justify-content: flex-start; padding-top: 12px; gap: 10px; overflow-y: auto; }
-  .mobile-meta { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .stage-wrap { justify-content: flex-start; padding-top: 10px; gap: 9px; overflow-y: auto; }
+  .mobile-meta { flex-direction: column; align-items: flex-start; gap: 2px; }
   .notes-card { max-height: none; overflow: visible; flex-shrink: 0; }
-  .ctrl-btn { padding: 7px 11px; font-size: 12.5px; }
+  .ctrl-btn { padding: 7px 10px; font-size: 12px; }
+  .play-btn { padding: 8px 12px; font-size: 12.5px; }
 }
 </style>
 </head>
@@ -260,12 +297,13 @@ body {
 
 <header class="topbar">
   <div class="brand">
-    <span class="pill">VIP 雙軌</span>
-    <span class="brand-full">《法人情報彙整》新品發表簡報</span>
-    <span class="brand-short">《法人情報》簡報</span>
+    <span class="pill">有聲版</span>
+    <span class="brand-full">《法人情報彙整》VIP 雙軌新品有聲簡報</span>
+    <span class="brand-short">《法人情報》有聲簡報</span>
   </div>
   <div class="top-actions">
     <button class="icon-btn" onclick="openGrid()">📑 目錄</button>
+    <a class="icon-btn" href="corporate_intel_voiced.mp4" target="_blank" rel="noopener">🎬 影片</a>
     <a class="icon-btn" href="corporate_intel_deck.pdf" target="_blank" rel="noopener">📄 PDF</a>
     <a class="icon-btn" href="https://lin.ee/pdQqaKr" target="_blank" rel="noopener" style="background:#06c755;color:#fff;border-color:#06c755;">LINE</a>
   </div>
@@ -279,6 +317,20 @@ body {
     <button class="edge-arrow right" onclick="next()" aria-label="下一頁">›</button>
   </div>
 
+  <!-- One-Tap Auto-Play Voice Narration Player -->
+  <div class="audio-bar">
+    <button class="play-btn" id="play-btn" onclick="togglePlay()">▶ 播放配音</button>
+    <div class="scrub-wrap">
+      <div class="scrub-meta">
+        <span id="audio-status">點擊播放，自動翻頁導覽（全程 5 分 30 秒）</span>
+        <span id="audio-time">0:00 / 0:26</span>
+      </div>
+      <input class="scrub-range" id="scrub" type="range" min="0" max="100" value="0" oninput="seekAudio(this.value)">
+    </div>
+    <button class="mini-ctrl" id="speed-btn" onclick="cycleSpeed()">1.0x</button>
+    <button class="mini-ctrl" id="mute-btn" onclick="toggleMute()">🔊</button>
+  </div>
+
   <div class="mobile-meta">
     <div class="slide-caption" id="caption"></div>
     <div class="swipe-hint">👈 左右滑動換頁・點圖放大 👉</div>
@@ -286,7 +338,7 @@ body {
 
   <div class="notes-card open" id="notes-card">
     <div class="notes-head">
-      <span>📝 講課提詞稿（可按 N 隱藏／顯示）</span>
+      <span>💬 本頁旁白字幕</span>
       <span id="notes-time"></span>
     </div>
     <div class="notes-body" id="notes-body"></div>
@@ -299,14 +351,16 @@ body {
   <button class="ctrl-btn" id="btn-prev" onclick="prev()">‹ 上頁</button>
   <span class="counter" id="counter">1 / 10</span>
   <button class="ctrl-btn primary" id="btn-next" onclick="next()">下頁 ›</button>
-  <button class="ctrl-btn active" id="btn-notes" onclick="toggleNotes()">📝 講稿</button>
+  <button class="ctrl-btn active" id="btn-notes" onclick="toggleNotes()">💬 旁白</button>
   <button class="ctrl-btn" onclick="toggleFS()">⛶ 全螢幕</button>
 </nav>
+
+<audio id="voice-audio" preload="auto"></audio>
 
 <!-- Thumbnail Grid Modal -->
 <div class="modal" id="grid-modal">
   <div class="modal-head">
-    <div class="modal-title">📑 快速跳頁目錄（共 10 頁）</div>
+    <div class="modal-title">📑 快速跳頁目錄（共 10 頁・含語音導覽）</div>
     <button class="icon-btn" onclick="closeGrid()">✕ 關閉</button>
   </div>
   <div class="grid-scroll" id="grid-scroll"></div>
@@ -324,58 +378,67 @@ body {
 <script>
 const SLIDES = [
   {
-    title: "01｜炸場開場：921 份法人報告，睡前 3 分鐘看完",
-    time: "建議 25 秒",
-    note: "【開場鉤子】各位戰友大家早！今天這場發表會，我要介紹一個讓所有人『睡前省下 3 小時』的年度重量級新功能——《法人情報彙整》VIP 雙軌精裝電子報。大家先看畫面右邊三個真實數字：光昨晚一個晚上，系統就幫你掃描了 921 筆研究資料、橫跨 82 家機構來源、覆蓋 344 檔股票。而你現在只需要——打開 LINE，花 3 分鐘看完！"
+    title: "01｜921 份法人報告，睡前 3 分鐘看完",
+    dur: "0:26",
+    note: "您好！歡迎了解 AI 雷達助理的年度旗艦新功能，法人情報彙整，雙軌精裝版。光是昨天一個晚上，系統就自動幫您掃描了九百二十一筆研究資料，橫跨八十二家外資與本土機構，涵蓋三百四十四檔標的。現在您不需要再熬夜爬文，只要打開 LINE，睡前三分鐘就能全部掌握。"
   },
   {
-    title: "02｜痛點爆點對比：舊版文字磚頭 vs 新版雙軌精裝",
-    time: "建議 40 秒",
-    note: "【痛點共鳴】為什麼我們要大改版？大家看左邊這張真實舊畫面：密密麻麻像啃磚頭一樣，滑到一半還會斷句腰斬，根本看不完。所以我們把同樣的真實數據，重新打磨成右邊的『私銀級雙軌情報』——LINE 裡面滑 5 張精華卡，點一下還能展開完整精裝電子報！講白話、有重點、有來源，而且每一天晚上自動更新。"
+    title: "02｜以前像啃文字磚頭，現在像翻私銀月刊",
+    dur: "0:26",
+    note: "過去很多投資朋友跟我說，每天收到一大坨純文字報告，密密麻麻像在啃磚頭，滑到一半還會斷句看不完。所以我們把同樣的真實數據重新設計，升級成右邊的雙軌精裝版。LINE 裡面輕鬆滑動五張精華圖卡，點一下還能展開完整電子報，講白話、有重點、有來源，而且每晚自動更新。"
   },
   {
-    title: "03｜選單入口標記：正中央黑金橫幅一鍵直達",
-    time: "建議 30 秒",
-    note: "【入口導覽】這個新功能藏在哪裡？不用記任何指令！打開官方 LINE 圖文選單，最醒目的『正中央黑金橫幅』寫著《法人情報彙整｜VIP・付費會員獨享》——手指一點，立刻秒回！原本上排六大工具跟下排五大雷達位置完全沒變，老朋友不用重新適應。而且全部走 LINE Reply，會員每天點幾次都秒開。"
+    title: "03｜打開選單，正中央「黑金橫幅」一鍵直達",
+    dur: "0:26",
+    note: "使用方式非常直覺，完全不需要背任何指令。只要打開官方 LINE 的圖文選單，最醒目的正中央黑金橫幅，寫著法人情報彙整，手指一點，立刻秒開。原本上排六大工具跟下排五大雷達的位置完全沒變，老朋友零適應成本。而且每次點擊都是即時回覆，隨時想看就點，非常順暢。"
   },
   {
     title: "04｜第一軌：免跳出 LINE，左右滑 5 張精華卡",
-    time: "建議 60 秒",
-    note: "【第一軌實機講解】點下去第一秒，你在 LINE 裡就會收到這『5 張左右滑動黑金圖卡』：① 第 1 張總編夜讀，用泡茶聊天的白話口吻定調今晚兩大主線，底部按鈕直通電子報；② 第 2 張多家共識 TOP 5，排好機構家數與『涵蓋來源』；③ 第 3 張多空交火避雷室，誰被開第一槍降評一眼抓出來；④ 第 4 張連續發酵賽道，矽光子連熱 11 天不是一日煙火；⑤ 第 5 張供應鏈蝴蝶效應，看懂上下游誰在吃肉、誰在退潮！"
+    dur: "0:36",
+    note: "點下去的第一時間，您會在 LINE 裡收到這五張左右滑動的黑金精華圖卡。第一張是總編夜讀，用白話口吻幫您抓出當晚兩大主軸。第二張是機構共識前五名，清楚列出提及家數與涵蓋來源。第三張是多空分歧避雷室，把看多跟降評的理由並排對照。第四張是連續發酵賽道，例如矽光子已經連熱十一天，幫您過濾一日行情。第五張是上下游供應鏈連動，看懂資金正在往哪裡搬家。"
   },
   {
     title: "05｜第二軌：可放大・可搜尋手機精裝互動電子報",
-    time: "建議 60 秒",
-    note: "【第二軌實機講解】如果覺得 5 張卡看不過癮，直接點 Card 1 或 Card 5 的金色按鈕，就會秒開這份『手機精裝互動電子報』！三個亮點：① 右上角【標準／大字／特大】一鍵切換，45～70 歲長輩滑手機不用瞇眼睛；② TOP 12 排行都有熱度條與『🏢 涵蓋來源』，完全公開透明、沒有任何目標價；③ 內建分章切換跟即時搜尋框，輸入『機器人』或代號 1 秒篩出所有情報！"
+    dur: "0:35",
+    note: "如果五張圖卡看不過癮，只要點第一張或第五張底部的金色按鈕，就能秒開這份手機精裝互動電子報。我們特別為熟齡朋友設計了三大貼心功能。第一，右上角可以一鍵切換標準、大字、與特大字體，系統還會記住您的偏好。第二，完整收錄前十二名熱度排行與涵蓋來源，字大護眼又透明。第三，內建分章切換跟即時搜尋框，輸入關鍵字或股票代號，一秒找出所有相關情報。"
   },
   {
     title: "06｜防外流黑科技：LIFF 認人鎖死，外人 1 秒打不開",
-    time: "建議 45 秒",
-    note: "【安全防外流爆點】很多付費會員最在意的問題：『我花錢買的情報，會不會被轉傳看免錢？』我們直接上黑科技——LINE 官方 LIFF 認人鎖死！只有本人手機的 LINE 帳號通過 SHA-256 雜湊白名單比對，瀏覽器才會用 AES-256-GCM 即時解密；只要轉傳給外人或複製去 Chrome 開啟，1 秒都打不開，直接跳出右邊這張攔截畫面！"
+    dur: "0:32",
+    note: "您可能也會好奇，付費會員專享的情報，會不會被隨便轉傳出去？為此我們特別導入了 LINE 官方的專屬身分驗證與加密技術。只有本人帳號通過核對，瀏覽器才會即時解密顯示完整內容。如果有人把連結轉傳給外人，或是複製到外部瀏覽器開啟，一秒鐘都打不開，會立刻跳出右邊的鎖定畫面。而且白名單每晚自動同步，真正守護每位付費會員的權益。"
   },
   {
-    title: "07｜試用轉單引擎：非付費看到的預告解鎖卡",
-    time: "建議 45 秒",
-    note: "【試用轉單機制】那還沒付費的 7 天體驗新朋友點進去會看到什麼？不是冷冰冰的一句『你不能看』！系統會自動跳出這張『黑金情報規模預告卡』——秀出今晚真實掃描的 921 筆報告、12 檔共識焦點、2 檔降評避雷，再給你 3 條不露股名的神祕線索。看得到熱度與價值、同時把名單鎖住，底下直接一鍵點進付費方案！"
+    title: "07｜體驗期畫面：情報規模預告解鎖卡",
+    dur: "0:29",
+    note: "對於還在七天體驗期的新朋友，點開這條黑金橫幅時，會先看到這張情報規模預告卡。上面會即時顯示當晚掃描了九百二十一筆報告、十二檔共識焦點，以及兩檔降評避雷，同時提供三條不露出股名的產業線索。讓您先確認每天都在穩定出刊、內容夠扎實，如果喜歡的話，點最下方的按鈕就能隨時升級解鎖完整內容。"
   },
   {
-    title: "08｜權限全覽：誰能看？誰會被攔截？",
-    time: "建議 35 秒",
-    note: "【權限全覽說明】左邊綠色是可以完整閱讀的三大族群——『正式付費會員（月／季／年繳）』、『👑 金色 VIP 招待親友』、以及『管理員與指定名單』；右邊紅色一律看到預告解鎖卡——『7 天自動試用新好友』、『一般試用邀請碼』、『未開通或已到期帳號』，以及『外流轉傳連結』。原本的五大雷達、四大篩選器跟風控中心，7 天試用仍照常體驗！"
+    title: "08｜使用權限全覽：誰能完整閱讀？",
+    dur: "0:38",
+    note: "接下來一張表幫您看清楚使用權限。左邊綠色是可以完整閱讀雙軌內容的三種對象，包含有效期內的正式付費會員（月繳、季繳與年繳方案），還有管理員核發的金色 VIP 招待親友，以及官方管理團隊。右邊紅色則會自動顯示預告鎖定卡，包含七天體驗新好友、一般試用邀請碼、到期或停用帳號，以及非本人的轉傳連結。另外提醒您，原本的五大雷達、四大篩選器跟風控中心，七天體驗期仍然可以照常體驗。"
   },
   {
-    title: "09｜使用限制 × 法規合規紅線（零目標價）",
-    time: "建議 45 秒",
-    note: "【限制與合規】① 每晚約 22:00 自動發行最新一期，白天看最新存檔版；② 必須本人 LINE 帳號驗證開啟；③ 最重要——我們不是投顧公司！不管在 LINE 字卡還是電子報網頁，『絕不提供目標價、建議價或買賣指令』！只客觀統計機構提及家數、涵蓋來源與產業事由，價格判斷請自行評估或詢問營業員；④ 僅供產業研究參考。"
+    title: "09｜使用限制與法規合規紅線（零目標價）",
+    dur: "0:38",
+    note: "在開始使用前，也向您清楚說明四項使用規則與合規原則。第一，系統每個交易日晚間約十點自動發行最新一期，白天或傍晚點開會先顯示最新存檔版。第二，請使用本人 LINE 帳號開啟驗證。第三，也是我們最重視的原則，我們不是投顧公司，不論在 LINE 圖卡或電子報網頁，都絕不提供目標價、建議價或買賣指令。我們只客觀統計機構提及家數、涵蓋來源與產業事由，價格判斷請自行評估或洽詢您的營業員。"
   },
   {
-    title: "10｜成交收尾：一天只要 NT$9.9，把 82 家研究機構請回家",
-    time: "建議 40 秒",
-    note: "【成交收尾】算一筆最真實的帳！自己爬 82 家研究機構、整理 921 筆資料每天至少 3 小時。現在年繳 NT$3,600 用一整年，一天只要『9.9 元』——比超商茶葉蛋還便宜！季繳 NT$1,000 也只要一天 11.1 元！除了每晚這份雙軌《法人情報彙整》，還整包附上五大即時雷達、四大篩選器、走勢比較跟風控中心。現在就打開官方 LINE @599erudf 點『💎 付費方案』，今晚立刻解鎖！"
+    title: "10｜一天只要 NT$9.9，把 82 家研究機構請回家",
+    dur: "0:42",
+    note: "最後幫您算一筆最划算的帳。如果每天自己爬八十二家機構、整理九百多筆資料，至少要花三個小時。現在年繳方案新台幣三千六百元用一整年，換算下來一天只要九點九元，比一顆茶葉蛋還便宜。季繳方案一千元，一天也只要十一點一元。除了每晚這份法人情報彙整雙軌版，還整包附上五大即時雷達、四大篩選器、走勢比較與風控中心。現在就打開官方 LINE 搜尋 @599erudf，點選付費方案，今晚就能立即解鎖您的法人級戰情室！"
   }
 ];
 
 let cur = 0;
+let autoPlay = false;
+const SPEEDS = [1.0, 1.25, 1.5];
+let speedIdx = 0;
+
+const audio = document.getElementById("voice-audio");
+const playBtn = document.getElementById("play-btn");
+const scrub = document.getElementById("scrub");
+const audioTime = document.getElementById("audio-time");
+const audioStatus = document.getElementById("audio-status");
 const imgEl = document.getElementById("slide-img");
 const zoomImg = document.getElementById("zoom-img");
 const counterEl = document.getElementById("counter");
@@ -385,23 +448,36 @@ const notesTime = document.getElementById("notes-time");
 const pbar = document.getElementById("pbar");
 const dotsWrap = document.getElementById("dots");
 
+function fmtTime(s) {
+  if (!isFinite(s) || s < 0) return "0:00";
+  const m = Math.floor(s / 60);
+  const sec = Math.floor(s % 60);
+  return `${m}:${String(sec).padStart(2, "0")}`;
+}
+
+function updatePlayBtn() {
+  const playing = !audio.paused && !audio.ended;
+  playBtn.textContent = playing ? "⏸ 暫停播放" : (autoPlay ? "▶ 繼續播放" : "▶ 播放配音");
+  playBtn.classList.toggle("playing", playing);
+  if (playing) audioStatus.textContent = `🔊 第 ${cur + 1} 頁播放中・播完自動換頁`;
+}
+
 // Build dots & thumbnails
 SLIDES.forEach((s, i) => {
   const b = document.createElement("button");
   b.className = "dot" + (i === 0 ? " active" : "");
   b.title = s.title;
-  b.onclick = () => go(i);
+  b.onclick = () => go(i, autoPlay);
   dotsWrap.appendChild(b);
 
   const th = document.createElement("div");
   th.className = "thumb";
   th.dataset.idx = i;
   th.innerHTML = `<img loading="lazy" src="slides_web/slide_${String(i+1).padStart(2,"0")}.jpg" alt="${s.title}"><div class="thumb-t">${s.title}</div>`;
-  th.onclick = () => { go(i); closeGrid(); };
+  th.onclick = () => { go(i, autoPlay); closeGrid(); };
   document.getElementById("grid-scroll").appendChild(th);
 });
 
-// Preload adjacent slides
 function preload(i) {
   [i - 1, i + 1].forEach(k => {
     if (k >= 0 && k < SLIDES.length) {
@@ -411,15 +487,15 @@ function preload(i) {
   });
 }
 
-function go(i) {
+function go(i, shouldPlay = false) {
   cur = Math.max(0, Math.min(SLIDES.length - 1, i));
-  const src = `slides_web/slide_${String(cur+1).padStart(2,"0")}.jpg`;
-  imgEl.src = src;
-  zoomImg.src = src;
+  const num = String(cur + 1).padStart(2, "0");
+  imgEl.src = `slides_web/slide_${num}.jpg`;
+  zoomImg.src = `slides_web/slide_${num}.jpg`;
   counterEl.textContent = `${cur + 1} / ${SLIDES.length}`;
   capEl.textContent = SLIDES[cur].title;
   notesBody.textContent = SLIDES[cur].note;
-  notesTime.textContent = SLIDES[cur].time;
+  notesTime.textContent = `長度 ${SLIDES[cur].dur}`;
   pbar.style.width = `${((cur + 1) / SLIDES.length) * 100}%`;
   document.getElementById("btn-prev").disabled = (cur === 0);
   document.getElementById("btn-next").disabled = (cur === SLIDES.length - 1);
@@ -427,9 +503,81 @@ function go(i) {
   document.querySelectorAll(".thumb").forEach((t, idx) => t.classList.toggle("active", idx === cur));
   history.replaceState(null, "", `#${cur + 1}`);
   preload(cur);
+
+  // Switch audio track
+  const targetAudio = `audio/slide_${num}.mp3`;
+  if (!audio.src.endsWith(targetAudio)) {
+    audio.src = targetAudio;
+    audio.playbackRate = SPEEDS[speedIdx];
+    scrub.value = 0;
+    audioTime.textContent = `0:00 / ${SLIDES[cur].dur}`;
+  }
+  if (shouldPlay) {
+    audio.play().then(updatePlayBtn).catch(() => {
+      audioStatus.textContent = "請再點一次「播放配音」啟動聲音";
+      updatePlayBtn();
+    });
+  } else {
+    audio.pause();
+    audioStatus.textContent = "點擊「播放配音」，自動翻頁導覽（全程 5 分 30 秒）";
+    updatePlayBtn();
+  }
 }
-function next() { if (cur < SLIDES.length - 1) go(cur + 1); }
-function prev() { if (cur > 0) go(cur - 1); }
+
+function next() { if (cur < SLIDES.length - 1) go(cur + 1, autoPlay && !audio.paused || autoPlay); }
+function prev() { if (cur > 0) go(cur - 1, autoPlay); }
+
+function togglePlay() {
+  if (audio.paused) {
+    autoPlay = true;
+    const num = String(cur + 1).padStart(2, "0");
+    if (!audio.src.endsWith(`audio/slide_${num}.mp3`)) {
+      audio.src = `audio/slide_${num}.mp3`;
+    }
+    audio.playbackRate = SPEEDS[speedIdx];
+    audio.play().then(updatePlayBtn).catch(() => {
+      audioStatus.textContent = "瀏覽器限制自動播放，請點擊「播放配音」";
+    });
+  } else {
+    autoPlay = false;
+    audio.pause();
+    audioStatus.textContent = "已暫停";
+    updatePlayBtn();
+  }
+}
+
+function seekAudio(pct) {
+  if (isFinite(audio.duration) && audio.duration > 0) {
+    audio.currentTime = (pct / 100) * audio.duration;
+  }
+}
+function cycleSpeed() {
+  speedIdx = (speedIdx + 1) % SPEEDS.length;
+  audio.playbackRate = SPEEDS[speedIdx];
+  document.getElementById("speed-btn").textContent = `${SPEEDS[speedIdx].toFixed(2).replace(/\.00$/, ".0")}x`;
+}
+function toggleMute() {
+  audio.muted = !audio.muted;
+  document.getElementById("mute-btn").textContent = audio.muted ? "🔇" : "🔊";
+}
+
+audio.addEventListener("timeupdate", () => {
+  if (isFinite(audio.duration) && audio.duration > 0) {
+    scrub.value = (audio.currentTime / audio.duration) * 100;
+    audioTime.textContent = `${fmtTime(audio.currentTime)} / ${fmtTime(audio.duration)}`;
+  }
+});
+audio.addEventListener("play", updatePlayBtn);
+audio.addEventListener("pause", updatePlayBtn);
+audio.addEventListener("ended", () => {
+  if (autoPlay && cur < SLIDES.length - 1) {
+    setTimeout(() => go(cur + 1, true), 350);
+  } else {
+    autoPlay = false;
+    audioStatus.textContent = "✅ 完整簡報導覽播畢！歡迎點擊右上角 LINE 立即解鎖";
+    updatePlayBtn();
+  }
+});
 
 function toggleNotes() {
   const c = document.getElementById("notes-card");
@@ -445,7 +593,7 @@ function toggleFS() {
   else document.exitFullscreen?.();
 }
 
-// Swipe support on mobile
+// Swipe support
 let sx = 0, sy = 0;
 const swipeArea = document.getElementById("swipe-area");
 swipeArea.addEventListener("touchstart", e => {
@@ -462,16 +610,16 @@ swipeArea.addEventListener("touchend", e => {
 
 // Keyboard shortcuts
 window.addEventListener("keydown", e => {
-  if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") { e.preventDefault(); next(); }
+  if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); next(); }
   else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); prev(); }
+  else if (e.key === " ") { e.preventDefault(); togglePlay(); }
   else if (e.key.toLowerCase() === "n") toggleNotes();
   else if (e.key.toLowerCase() === "f") toggleFS();
   else if (e.key === "Escape") { closeGrid(); closeZoom(); }
 });
 
-// Auto-collapse notes on desktop fullscreen? Keep open by default on portrait so speaker can read immediately!
 const initHash = parseInt((location.hash || "#1").replace("#", ""), 10);
-go(isNaN(initHash) ? 0 : initHash - 1);
+go(isNaN(initHash) ? 0 : initHash - 1, false);
 </script>
 </body>
 </html>
