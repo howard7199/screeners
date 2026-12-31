@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T15:41:38",
+  "updated_at": "2026-12-31T15:42:09",
   "daily": {
-    "temperature": 64.05,
-    "label": "偏熱",
+    "temperature": 42.39,
+    "label": "中性",
     "components": {
       "premium_distribution": {
         "value": 50.0,
@@ -10,14 +10,14 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 49.52,
+        "value": 43.45,
         "weight": 20,
-        "detail": "站上前鋒 159 / 中軍 150 / 後衛 156"
+        "detail": "站上前鋒 161 / 中軍 121 / 後衛 126"
       },
       "institutional_net": {
-        "value": 100,
+        "value": 0,
         "weight": 20,
-        "detail": "法人淨買超 419,639,124 股"
+        "detail": "法人淨買超 -78,564,585 股"
       },
       "yield_percentile_inverse": {
         "value": 70.84,
@@ -30,15 +30,15 @@
         "detail": "MACD正向 181/313"
       },
       "turtle_net": {
-        "value": 52.4,
+        "value": 47.92,
         "weight": 10,
-        "detail": "突破 23 / 破低 8"
+        "detail": "突破 18 / 破低 31"
       }
     }
   },
   "1h": {
-    "temperature": 63.12,
-    "label": "偏熱",
+    "temperature": 41.06,
+    "label": "中性",
     "components": {
       "premium_distribution": {
         "value": 50.0,
@@ -46,14 +46,14 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 48.49,
+        "value": 44.34,
         "weight": 20,
-        "detail": "站上前鋒 168 / 中軍 187 / 後衛 112"
+        "detail": "站上前鋒 153 / 中軍 186 / 後衛 88"
       },
       "institutional_net": {
-        "value": 100,
+        "value": 0,
         "weight": 20,
-        "detail": "法人淨買超 419,639,124 股"
+        "detail": "法人淨買超 -78,564,585 股"
       },
       "yield_percentile_inverse": {
         "value": 70.84,
@@ -61,14 +61,14 @@
         "detail": "平均殖利率位階 29.2"
       },
       "macd_positive": {
-        "value": 49.84,
+        "value": 43.93,
         "weight": 10,
-        "detail": "MACD正向 160/321"
+        "detail": "MACD正向 141/321"
       },
       "turtle_net": {
-        "value": 53.12,
+        "value": 46.73,
         "weight": 10,
-        "detail": "突破 29 / 破低 9"
+        "detail": "突破 7 / 破低 28"
       }
     }
   }
