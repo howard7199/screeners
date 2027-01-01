@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-31T15:39:45",
+  "updated_at": "2027-01-01T15:39:31",
   "daily": {
-    "temperature": 45.94,
+    "temperature": 45.86,
     "label": "中性",
     "components": {
       "army_alignment": {
-        "value": 7.7,
+        "value": 7.65,
         "weight": 25,
-        "detail": "多方 182 | 糾結 709 | 空方 1474"
+        "detail": "多方 181 | 糾結 710 | 空方 1474"
       },
       "above_ma": {
-        "value": 37.29,
+        "value": 37.1,
         "weight": 25,
-        "detail": "前鋒 1459 | 中軍 682 | 後衛 505"
+        "detail": "前鋒 1450 | 中軍 679 | 後衛 503"
       },
       "macd_positive": {
-        "value": 87.27,
+        "value": 87.15,
         "weight": 15,
-        "detail": "柱狀圖為正 2064/2365"
+        "detail": "柱狀圖為正 2061/2365"
       },
       "volatility_inverse": {
         "value": 65.0,
@@ -25,9 +25,9 @@
         "detail": "波動率 15.00"
       },
       "turtle_net": {
-        "value": 53.53,
+        "value": 53.49,
         "weight": 10,
-        "detail": "突破 181 | 破低 14"
+        "detail": "突破 178 | 破低 13"
       },
       "institutional_sentiment": {
         "value": 65.0,
@@ -41,19 +41,19 @@
     "label": "中性",
     "components": {
       "army_alignment": {
-        "value": 16.79,
+        "value": 16.8,
         "weight": 25,
-        "detail": "多方 375 | 糾結 1095 | 空方 763"
+        "detail": "多方 375 | 糾結 1094 | 空方 763"
       },
       "above_ma": {
-        "value": 56.47,
+        "value": 56.45,
         "weight": 25,
-        "detail": "前鋒 1536 | 中軍 1531 | 後衛 716"
+        "detail": "前鋒 1535 | 中軍 1530 | 後衛 715"
       },
       "macd_positive": {
-        "value": 66.01,
+        "value": 65.99,
         "weight": 15,
-        "detail": "柱狀圖為正 1474/2233"
+        "detail": "柱狀圖為正 1473/2232"
       },
       "volatility_inverse": {
         "value": 65.0,
