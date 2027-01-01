@@ -1,23 +1,23 @@
 {
-  "updated_at": "2027-01-02T05:06:46",
+  "updated_at": "2027-01-02T06:12:08",
   "daily": {
-    "temperature": 53.59,
+    "temperature": 53.78,
     "label": "中性",
     "components": {
       "above_ma": {
-        "value": 29.69,
+        "value": 30.04,
         "weight": 25,
-        "detail": ">20: 1775 | >60: 794 | >240: 1532"
+        "detail": ">20: 1804 | >60: 808 | >240: 1536"
       },
       "macd_positive": {
-        "value": 72.98,
+        "value": 73.41,
         "weight": 20,
-        "detail": "MACD+ 3360/4604"
+        "detail": "MACD+ 3379/4603"
       },
       "turtle_net": {
-        "value": 45.49,
+        "value": 45.58,
         "weight": 15,
-        "detail": "突破 55 | 破低 470"
+        "detail": "突破 58 | 破低 465"
       },
       "vix_inverse": {
         "value": 65.0,
