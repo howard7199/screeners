@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T15:42:09",
+  "updated_at": "2027-01-01T15:42:03",
   "daily": {
-    "temperature": 42.39,
+    "temperature": 44.9,
     "label": "中性",
     "components": {
       "premium_distribution": {
@@ -10,19 +10,19 @@
         "detail": "平均折溢價 0.00%"
       },
       "above_ma": {
-        "value": 43.45,
+        "value": 44.73,
         "weight": 20,
-        "detail": "站上前鋒 161 / 中軍 121 / 後衛 126"
+        "detail": "站上前鋒 168 / 中軍 124 / 後衛 128"
       },
       "institutional_net": {
         "value": 0,
         "weight": 20,
-        "detail": "法人淨買超 -78,564,585 股"
+        "detail": "法人淨買超 -55,147,824 股"
       },
       "yield_percentile_inverse": {
-        "value": 70.84,
+        "value": 85.75,
         "weight": 15,
-        "detail": "平均殖利率位階 29.2"
+        "detail": "平均殖利率位階 14.2"
       },
       "macd_positive": {
         "value": 57.83,
@@ -30,14 +30,14 @@
         "detail": "MACD正向 181/313"
       },
       "turtle_net": {
-        "value": 47.92,
+        "value": 48.08,
         "weight": 10,
-        "detail": "突破 18 / 破低 31"
+        "detail": "突破 14 / 破低 26"
       }
     }
   },
   "1h": {
-    "temperature": 41.06,
+    "temperature": 43.3,
     "label": "中性",
     "components": {
       "premium_distribution": {
@@ -53,12 +53,12 @@
       "institutional_net": {
         "value": 0,
         "weight": 20,
-        "detail": "法人淨買超 -78,564,585 股"
+        "detail": "法人淨買超 -55,147,824 股"
       },
       "yield_percentile_inverse": {
-        "value": 70.84,
+        "value": 85.75,
         "weight": 15,
-        "detail": "平均殖利率位階 29.2"
+        "detail": "平均殖利率位階 14.2"
       },
       "macd_positive": {
         "value": 43.93,
