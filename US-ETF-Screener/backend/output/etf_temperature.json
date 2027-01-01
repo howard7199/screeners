@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:06:42",
+  "updated_at": "2027-01-02T02:07:28",
   "daily": {
     "temperature": 53.59,
     "label": "中性",
@@ -32,7 +32,7 @@
     }
   },
   "1h": {
-    "temperature": 40.76,
+    "temperature": 40.77,
     "label": "中性",
     "components": {
       "above_ma": {
@@ -41,9 +41,9 @@
         "detail": ">20: 821 | >60: 1171 | >240: 859"
       },
       "macd_positive": {
-        "value": 21.34,
+        "value": 21.36,
         "weight": 20,
-        "detail": "MACD+ 1074/5032"
+        "detail": "MACD+ 1075/5032"
       },
       "turtle_net": {
         "value": 46.81,
