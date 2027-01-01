@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T06:02:17",
+  "updated_at": "2027-01-01T22:08:55",
   "daily": {
-    "temperature": 51.62,
+    "temperature": 51.63,
     "label": "中性",
     "components": {
       "army_alignment": {
@@ -25,9 +25,9 @@
         "detail": "VIX 17.69"
       },
       "turtle_net": {
-        "value": 47.62,
+        "value": 47.72,
         "weight": 10,
-        "detail": "突破 4 · 破低 28"
+        "detail": "突破 4 · 破低 27"
       },
       "pc_ratio_inverse": {
         "value": 65.0,
